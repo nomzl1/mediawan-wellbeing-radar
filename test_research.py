@@ -28,6 +28,19 @@ class ResearchTests(unittest.TestCase):
     self.assertEqual(result['cohort'],5)
    self.assertEqual(u.summary('absent')['signal'],'insufficient')
 
+class HistoryTests(unittest.TestCase):
+ def test_partial_months_not_drawn_as_collapses(self):
+  import datetime as dt
+  rows=[{'day':'2025-01-31','value':1}]+[{'day':str(dt.date(2025,2,1)+dt.timedelta(days=i)),'value':1} for i in range(28)]+[{'day':'2025-03-01','value':1}]
+  c=t.case_from(t.CATALOG[6],{'wikimedia':{'rows':rows,'url':'https://example.org','collected':t.stamp()}})
+  self.assertEqual(c['histories']['long']['series'],[{'label':'2025-02','value':28}])
+ def test_general_sleep_page_is_context_not_specific_trend(self):
+  import datetime as dt
+  rows=[{'day':str(dt.date(2024,1,1)+dt.timedelta(days=i)),'value':1 if i<365 else 2} for i in range(730)]
+  c=t.case_from(t.CATALOG[1],{'wikimedia':{'rows':rows,'url':'https://example.org','collected':t.stamp()}})
+  self.assertFalse(c['engine']['long']['eligible'])
+  self.assertIn('générale',c['engine']['long']['reason'])
+
 class RecoveryTests(unittest.TestCase):
  def test_clean_host_keeps_dated_public_case_when_provider_fails(self):
   import json

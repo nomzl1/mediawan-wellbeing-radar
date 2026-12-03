@@ -1,6 +1,7 @@
 from contextlib import contextmanager
 """Daily, evidence-first wellbeing radar. Public APIs, no scraping or invented history."""
 import argparse
+import calendar
 import concurrent.futures
 import datetime as dt
 import hashlib
@@ -220,8 +221,11 @@ def case_from(topic,payloads):
             p['decision']=('Tester un entretien ou un pilote numérique autour de « '+label+' », puis mesurer la réception.' if lane=='short' else 'Étudier un documentaire ou une série autour de « '+label+' », puis tester le concept auprès du public.')
     p['reference']='https://www.mediawan.com/en/mediawan'
     monthly={}
-    for row in wiki.get('rows',[]):monthly[row['day'][:7]]=monthly.get(row['day'][:7],0)+row['value']
-    long_series=[{'label':k,'value':v} for k,v in sorted(monthly.items())]
+    for row in wiki.get('rows',[]):
+        month=row['day'][:7];bucket=monthly.setdefault(month,{})
+        bucket[row['day']]=row['value']
+    # Exclude first/last partial months: don't manufacture a monthly collapse.
+    long_series=[{'label':k,'value':sum(v.values())} for k,v in sorted(monthly.items()) if len(v)==calendar.monthrange(*map(int,k.split('-')))[1]]
     if lane=='long':
         series=long_series
     return {'id':'live-'+tid,'axes':[axis],'lane':lane,'title':label,'summary':a['reason'],
