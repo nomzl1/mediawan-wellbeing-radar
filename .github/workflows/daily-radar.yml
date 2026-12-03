@@ -1,0 +1,32 @@
+name: Daily wellbeing radar
+on:
+  schedule:
+    - cron: '15 6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: daily-wellbeing-radar
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Validate data rules
+        run: python -m unittest test_trend_engine test_research -q
+      - name: Collect public APIs and rebuild evidence
+        run: python -u trend_engine.py --collect
+      - name: Publish dated public snapshot only
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add output/engine-live.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Refresh dated public radar evidence'
+            git push
+          fi

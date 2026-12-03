@@ -71,3 +71,7 @@ Photos d’ambiance Unsplash : crédits dans `output/assets/photos/credits.html`
 L’application ouvre directement le radar. La présentation animée se trouve dans le bouton **Présentation** et ses scripts graphiques ne sont chargés qu’à l’ouverture. Les sources, le classement et les calculs restent identiques.
 
 Polissage effectué avec [Unslop](https://github.com/heydamir/unslop), par **Damir Sokolovsky (@heydamir)**, sous **CC BY 4.0** : rythme des espacements, trois rôles de texte, sélection discrète, graphique principal et suppression des cadres imbriqués. Adaptation au radar Mediawan ; Manrope, palette et visuels précédemment validés conservés. Le skill est un outil de travail, pas une dépendance nécessaire pour lancer l’application.
+
+Le radar comprend désormais une **découverte mesurée** de nouveaux sujets, une **recherche locale dans les preuves**, deux historiques consultables et un calcul d’utilité marginale à partir de relevés anonymes. Le suivi des talents conserve les compteurs quotidiens ; avant sept jours, aucun taux de croissance n’est inventé.
+
+La collecte automatique GitHub est dans **Actions → Daily wellbeing radar**. La collecte locale fonctionne tant que le serveur est ouvert. Les nouveaux chiffres apparaissent après une collecte terminée ; le dernier relevé réussi reste disponible en cas d’échec. La recherche est extractive et sourcée, sans modèle génératif payant. Voir METHODS.md pour les seuils et limites.

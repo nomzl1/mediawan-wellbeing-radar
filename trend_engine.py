@@ -12,6 +12,8 @@ import re
 import sqlite3
 import threading
 import time
+import radar_research
+import utility_evidence
 from urllib.parse import quote, urlencode
 from urllib.request import Request, urlopen
 
@@ -193,7 +195,10 @@ def project(axis,lane):
 def case_from(topic,payloads):
     tid,label,query,tag,page,axis=topic
     windows=payloads.get('bluesky',{}).get('windows',[]); a=analyze_windows(windows)
-    wiki=payloads.get('wikimedia',{}); long=long_evidence(wiki); m=mastodon_confirmation(payloads.get('mastodon',{}))
+    wiki=payloads.get('wikimedia',{}); long=long_evidence(wiki)
+    exact_page=tid in {'creatine','magnesium','cold-plunge','peptides','asmr','breathwork'}
+    if wiki and not exact_page:long={**long,'eligible':False,'reason':'Page plus générale que le sujet : contexte uniquement, exclu du classement long.'}
+    m=mastodon_confirmation(payloads.get('mastodon',{}))
     confirmations=(int(bool(m and m['growth'] is not None and m['growth']>0))+int(bool(long.get('eligible'))))
     lane='long' if a['eligible'] and long.get('eligible') and confirmations else 'short' if a['eligible'] else 'watch'
     collected=payloads.get('_collected',{}).get('bluesky')
@@ -207,14 +212,26 @@ def case_from(topic,payloads):
     sources.extend({'title':p['handle']+' · '+p['text'][:110],'url':p['url'],'date':p['day']} for p in posts[:8])
     series=[{'label':w['start'],'value':w['count']} for w in windows]
     p=project(axis,lane)
+    if lane!='watch':
+        if axis=='consumption':
+            p['decision']=('Tester une capsule qui confronte les promesses autour de « '+label+' » aux pratiques et aux preuves, avec un intervenant qualifié.' if lane=='short' else 'Étudier une enquête documentaire sur les usages de « '+label+' », les promesses commerciales et leurs limites.')
+        else:
+            p['decision']=('Tester un entretien ou un pilote numérique autour de « '+label+' », puis mesurer la réception.' if lane=='short' else 'Étudier un documentaire ou une série autour de « '+label+' », puis tester le concept auprès du public.')
+    p['reference']='https://www.mediawan.com/en/mediawan'
+    monthly={}
+    for row in wiki.get('rows',[]):monthly[row['day'][:7]]=monthly.get(row['day'][:7],0)+row['value']
+    long_series=[{'label':k,'value':v} for k,v in sorted(monthly.items())]
+    if lane=='long':
+        series=long_series
     return {'id':'live-'+tid,'axes':[axis],'lane':lane,'title':label,'summary':a['reason'],
       'badge':badge,'observation':'4 semaines closes, requête identique ; comptes uniques et jours actifs vérifiés.',
-      'unit':'Publications Bluesky indexées reçues par semaine · requête précise, tous pays',
+      'unit':'Consultations Wikipédia par mois · page anglaise' if lane=='long' else 'Publications Bluesky indexées reçues par semaine · requête précise, tous pays',
+      'histories':{'short':{'unit':'Publications Bluesky par semaine','series':[{'label':w['start'],'value':w['count']} for w in windows]},'long':{'unit':'Consultations Wikipédia par mois · page anglaise '+str(page),'note':'Page générale : contexte uniquement, pas la demande pour ce sujet.' if not exact_page else 'Historique du sujet ; la durée future reste inconnue.','series':long_series}},
       'series':series,'sources':sources,'project':p,'proposal':None,'comparison':None,
       'caution':'Échantillon de recherche, pas tout le réseau ni le public français. Intérêt ≠ achat, efficacité médicale ou demande de programme.',
       'engine':{'short':a,'long':long,'mastodon':m,'confirmations':confirmations,'query':query,'updated':collected,'source_dates':payloads.get('_collected',{}),'stale':stale},'score':a['score'],'youtube':payloads.get('youtube',{}).get('videos',[]),'science_refs':payloads.get('science',{}).get('references',[])}
 
-def discover(posts):
+def discover_legacy(posts):
     tags={}
     generic={'wellness','health','fitness','selfcare','mentalhealth','news','love','life','holidays','healthcare','wellnesswednesday','motivation','lifestyle','christmas','celebrities','showbiz','sports','crypto','politics','breakingnews'}|{t[3].lower() for t in CATALOG}
     for p in posts:
@@ -223,9 +240,40 @@ def discover(posts):
             bucket=tags.setdefault(tag,{});bucket[p['author']]=p['url']
     return [{'id':hashlib.sha256(k.encode()).hexdigest()[:12],'label':'#'+k,'query':k,'authors':len(v),'evidence':list(v.values())[:5]} for k,v in tags.items() if len(v)>=3]
 
+# Discovery terms describe wellbeing, not presumed trends. New phrases must be
+# supported by independent authors before measurement and human validation.
+WELLBEING = re.compile(r'wellness|wellbeing|well-being|bien.être|sleep|sommeil|meditat|mindful|yoga|nutrition|somatic|breath|stress|longevity|selfcare|mental health',re.I)
+PRODUCT = re.compile(r'creatine|magnesium|peptide|supplement|probiotic|collagen|fiber|fibre|protein|melatonin|bpc|sauna|cold.?plunge|red.?light',re.I)
+FORMATS = re.compile(r'podcast|asmr|sleep.?stor|journaling|meditat|breathwork|somatic|sleepmax|sound.?bath|routine|yoga|pilates|mindful',re.I)
+STOP = set('the and for with this that your you are have from about more will can not but our all just like how new get its into what when who they their has was les des une pour dans avec sur est pas plus tout vous nous qui que aux bien etre wellness health selfcare mental fitness news lifestyle christmas sale buy link shop discount crypto politics taking take com apple out back'.split())
+
+def discover(posts):
+    buckets={}
+    known={t[2].strip('"').lower() for t in CATALOG}|{t[3].lower() for t in CATALOG}
+    for p in posts:
+        text=p.get('text','')
+        if not WELLBEING.search(text):continue
+        phrases=set(re.findall(r'#([\w]{4,35})',text.lower()))
+        words=re.findall(r"[a-zA-ZÀ-ÿ][a-zA-ZÀ-ÿ-]{2,}",re.sub(r'https?://\S+','',text.lower()))
+        for n in (2,3):
+            phrases.update(' '.join(words[i:i+n]) for i in range(len(words)-n+1) if all(w not in STOP for w in words[i:i+n]))
+        for phrase in phrases:
+            if phrase in known or phrase in STOP or phrase in {'meditation','mindfulness','yoga'}:continue
+            # A lexical domain gate bounds discovery noise; axis is tentative.
+            if not (PRODUCT.search(phrase) or FORMATS.search(phrase)):continue
+            bucket=buckets.setdefault(phrase,{})
+            canonical=re.sub(r'https?://\S+|#\w+','',text.lower())
+            canonical=re.sub(r'\s+',' ',canonical).strip()
+            bucket[p['author']]=(p['url'],canonical)
+    result=[]
+    for phrase,authors in buckets.items():
+        if len(authors)<3 or len({v[1] for v in authors.values()})<3:continue
+        result.append({'id':hashlib.sha256(phrase.encode()).hexdigest()[:12], 'label':phrase, 'query':phrase,'authors':len(authors),'evidence':[v[0] for v in authors.values()][:5], 'axis':'consumption' if PRODUCT.search(phrase) else 'content'})
+    return sorted(result,key=lambda c:(-c['authors'],c['label']))[:24]
+
 def catalog():
-    with connect() as db:rows=db.execute('SELECT id,label,query FROM candidates WHERE tracked IN (1,2) ORDER BY discovered LIMIT 8').fetchall()
-    return CATALOG+[(r['id'],r['label'],r['query'],r['query'],None,'content' if db_axis(r['id'])==1 else 'consumption') for r in rows]
+    with connect() as db:rows=db.execute('SELECT id,label,query FROM candidates WHERE tracked IN (1,2) ORDER BY discovered DESC LIMIT 12').fetchall()
+    return CATALOG+[(r['id'],r['label'],r['query'],r['query'].replace(' ',''),None,'content' if db_axis(r['id'])==1 else 'consumption') for r in rows if not set(r['query'].lower().split())&{'taking','take','com','apple','out','back'} and r['query'].lower().lstrip('#') not in {'meditation','mindfulness','yoga','wellness'}]
 
 def db_axis(tid):
     with connect() as db:return db.execute('SELECT tracked FROM candidates WHERE id=?',(tid,)).fetchone()[0]
@@ -272,8 +320,31 @@ def talent_profiles(posts):
         except Exception:continue
     return result
 
+def restore_public_history():
+    """Restore only previously published, dated follower counts on a clean host.
+    No survey records, secrets, or inferred history enter the cloud job.
+    """
+    path=ROOT/'output/engine-live.json'
+    if not path.exists():return
+    try:seed=json.loads(path.read_text(encoding='utf-8'))
+    except (ValueError,OSError):return
+    with connect() as db:
+        for c in seed.get('cases',[]):
+            profile=c.get('engine',{}).get('profile')
+            if not profile:continue
+            for row in c.get('series',[]):
+                day=row['label'][:10]
+                try:dt.date.fromisoformat(day)
+                except ValueError:continue
+                value={**profile,'followersCount':row['value'],'collected':day+'T00:00:00+00:00','restored_date_precision':'day'}
+                db.execute('INSERT OR IGNORE INTO profiles VALUES(?,?,?)',(day,profile['did'],json.dumps(value)))
+        for c in seed.get('discoveries',[]):
+            if not c.get('tracked'):continue
+            db.execute('INSERT OR IGNORE INTO candidates VALUES(?,?,?,?,?,?,?)',(c['id'],c['label'],c['query'],c['authors'],json.dumps(c['evidence']),c['discovered'],c['tracked']))
+
 def collect():
     if not LOCK.acquire(False):return False
+    restore_public_history()
     topics=catalog()
     JOB.update(running=True,done=0,total=len(topics)+2,message='Collecte des API publiques…')
     try:
@@ -289,7 +360,7 @@ def collect():
         try:
             s=now().date()-dt.timedelta(days=14)
             broad={'posts':[],'start':str(s),'end':str(now().date()),'query':'wellness / bien-être / selfcare','capped':True}
-            for term in ['wellness','bien-être','selfcare']:
+            for term in ['wellness','bien-être','selfcare','sleep podcast','guided meditation','longevity','somatic exercise','supplements']:
                 broad['posts']+=bsky_window(term,s,now().date())['posts']
             broad['posts']=list({p['id']:p for p in broad['posts']}.values())
             related=[]
@@ -301,6 +372,17 @@ def collect():
                 for c in candidates:db.execute('INSERT INTO candidates VALUES(?,?,?,?,?,?,0) ON CONFLICT(id) DO UPDATE SET authors=excluded.authors,evidence=excluded.evidence',(c['id'],c['label'],c['query'],c['authors'],json.dumps(c['evidence']),stamp()))
                 for p in profiles:db.execute('INSERT OR REPLACE INTO profiles VALUES(?,?,?)',(str(now().date()),p['did'],json.dumps(p)))
                 db.execute('INSERT OR REPLACE INTO observations VALUES(?,?,?,?)',(rid,'discovery','bluesky',json.dumps(broad)))
+            # Automatically measure the best new candidates in this same run.
+            measured={t[0] for t in topics}
+            fresh=[c for c in candidates if c['id'] not in measured][:6]
+            JOB['total']+=len(fresh)
+            for c in fresh:
+                JOB['message']='Nouveau signal · '+c['label']
+                results,errors=collect_topic((c['id'],c['label'],c['query'],c['query'].replace(' ',''),None,c['axis']),rid)
+                with connect() as db:db.execute('UPDATE candidates SET tracked=? WHERE id=?',(1 if c['axis']=='content' else 2,c['id']))
+                for source in results:success[source]=success.get(source,0)+1
+                for source,error in errors:failures[source]=failures.get(source,0)+1
+                JOB['done']+=1
         except Exception:failures['discovery']=1
         with connect() as db:
             for source in set(success)|set(failures):save_health(db,source,'ok' if not failures.get(source) else 'partial' if success.get(source) else 'error',f"{success.get(source,0)} sujets reçus ; {failures.get(source,0)} échecs. Dernier relevé réussi conservé, jamais remplacé par zéro.")
@@ -343,6 +425,21 @@ def snapshot():
                     payloads.setdefault('_collected',{})[source]=row['ended']
             if payloads:cases.append(case_from(t,payloads))
         cases+=talent_cases(db)
+        for c in cases:
+            u=utility_evidence.summary(c['id'])
+            c['utility']={k:u[k] for k in ('participants','paired_reports','signal','retention','interpretation')}
+            # Utility informs the decision, never fabricates a collective lifetime.
+            if u['signal']=='fast_decay':
+                c['project']['decision']='Privilégier un test court : le panel déclare une lassitude rapide. '+c['project']['decision']
+                if c['lane']=='long':
+                    c['lane']='watch';c['project']=project(c['axes'][0],'watch')
+                    c['summary']='Historique durable mais lassitude rapide du panel : contradiction à examiner.'
+        documents=[]
+        for row in db.execute("SELECT o.topic,o.payload FROM observations o JOIN runs r ON r.id=o.run WHERE o.source='bluesky' AND r.ended IS NOT NULL AND r.started>?",((now()-dt.timedelta(days=30)).isoformat(),)):
+            payload=json.loads(row['payload'])
+            for window in payload.get('windows',[]):
+                documents.extend((row['topic'],p) for p in window.get('posts',[]))
+        research_count=radar_research.rebuild(cases,documents)
         cases.sort(key=lambda c:(c['lane']=='watch',-(c.get('score') or 0),c['title']))
         run=db.execute('SELECT * FROM runs ORDER BY id DESC LIMIT 1').fetchone()
         seed_path=ROOT/'output/engine-live.json'
@@ -359,7 +456,7 @@ def snapshot():
             except (ValueError,TypeError):pass
         return {'cases':cases,'run':dict(run) if run else None,'job':dict(JOB),'health':[dict(r) for r in db.execute('SELECT * FROM health')],
           'discoveries':[{**dict(r),'evidence':json.loads(r['evidence'])} for r in db.execute('SELECT * FROM candidates ORDER BY authors DESC LIMIT 12')],
-          'generated_at':stamp(),'next_check':'Toutes les 24 heures tant que le serveur fonctionne. Rattrapage au redémarrage si le dernier relevé a plus de 24 heures.',
+          'research':{'documents':research_count,'method':'BM25 · synthèse extractive sourcée, sans LLM payant'},'generated_at':stamp(),'next_check':'Toutes les 24 heures tant que le serveur fonctionne. Rattrapage au redémarrage si le dernier relevé a plus de 24 heures.',
           'docs':DOCS,'method':'Indice de priorité, pas probabilité : croissance40%, accélération15%, jours actifs25%, auteurs20%, normalisés entre0 et1. Échantillon plafonné ou base<3 : pas de score. Court terme si +30%, au moins8 posts,5 auteurs,3 jours actifs ; long terme seulement avec progression sociale et historique Wikimedia≥2 ans en hausse≥10%.',
           'definitions':{'content':'Thèmes, univers et formats du bien-être','consumption':'Produits et pratiques de bien-être discutés ; aucun achat mesuré','talents':'Créateurs publics à examiner ; progression suivie sur plusieurs relevés'},
           'limits':['Pas de prédiction certaine ni de probabilité de succès.','Bluesky et une instance Mastodon ne représentent pas TikTok, la France ou tout Internet.','Wikimedia sert de contexte long, jamais de preuve d’achat.','Les données scientifiques ne déterminent pas le score.','Les sujets sans progression restent en veille, pas présentés comme nouvelles tendances.']}

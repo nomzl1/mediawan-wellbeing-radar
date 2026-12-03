@@ -44,3 +44,19 @@ Une baisse de ΔU peut expliquer une lassitude individuelle ; de nouveaux arriva
 Les réseaux suivis ont leurs propres publics et index ; le panel ne représente pas la France, TikTok ou tous les consommateurs. Les posts commerciaux, bots et homonymes nécessitent une revue. Une hausse de messages peut correspondre à une polémique ou à un danger. Les références scientifiques ne prouvent ni popularité ni sécurité.
 
 La capacité prédictive n’est pas encore validée hors échantillon. Les exécutions datées et observations sont conservées pour comparer les alertes aux volumes àJ+7 etJ+28, sans reconstruire artificiellement les décisions passées. La première version sert à repérer et documenter des signaux, pas à affirmer avec certitude quelles tendances vont réussir.
+
+## Découverte, recherche et actualisation quotidienne
+
+Le moteur mesure les sujets surveillés, explore huit requêtes larges bien-être, extrait des expressions et hashtags, puis mesure automatiquement jusqu’à six nouveaux candidats par passage. Il exige trois auteurs et trois textes distincts pour le repérage lexical. L’axe proposé est une règle lexicale à vérifier, pas une classification experte. Un candidat ne devient pas automatiquement une tendance. Les recherches sont échantillonnées et plafonnées ; une période plafonnée n’obtient pas de score de croissance.
+
+La recherche « Rechercher dans les preuves collectées » utilise SQLite FTS5/BM25. Elle retrouve des extraits et produit une synthèse extractive avec références, durée observée et recommandation provenant du moteur. Il n’y a pas de LLM génératif ni d’embeddings : nous ne la présentons pas comme un RAG sémantique ou un prédicteur. Sources techniques : https://www.sqlite.org/fts5.html et https://docs.bsky.app/.
+
+Le serveur actualise toutes les 24 h lorsqu’il fonctionne. Le workflow `.github/workflows/daily-radar.yml` programme aussi une collecte à 06:15 UTC et permet un lancement manuel. Il publie uniquement le JSON public daté ; jamais la base du questionnaire ni les clés. Les relevés d’abonnés publics déjà datés sont repris du JSON pour poursuivre le suivi sur une machine neuve. GitHub peut retarder un déclenchement planifié ; un déploiement professionnel nécessitera supervision, alertes et hébergement dédié.
+
+## Durée et utilité marginale
+
+Le graphique propose les quatre semaines sociales et l’historique Wikipédia mensuel disponible. Ce sont deux unités différentes, jamais additionnées. Le temps long exige au moins deux ans d’historique, sa progression et un signal social ; aucun historique ne garantit la demande pendant la fabrication d’un film.
+
+Le questionnaire permet le calcul apparié ΔU(q)=U(q+1)−U(q). Sur au moins cinq personnes ayant quatre relevés consécutifs, on compare le gain final au premier gain positif pour les mêmes personnes : ratio moyen <50 % = lassitude rapide ; ≥80 % = bénéfice maintenu ; entre les deux = indéterminé. Ce sont des seuils exploratoires déclarés, sans validation prédictive. Une lassitude rapide bloque une recommandation longue contradictoire et favorise un test court. Un bénéfice maintenu est une corroboration, jamais une conversion en mois de demande. Sans panel : « non mesuré ». La note 0–100 est déclarative ; aucune utilité cardinale universelle ni effet causal n’est supposé.
+
+Les formats suggérés sont adaptés aux activités documentaire, séries, cinéma et digital de Mediawan (https://www.mediawan.com/en/mediawan). Les délais sont nos hypothèses de fabrication à valider avec le client, pas des délais officiels du groupe. Les sujets santé sont des angles d’enquête ; le radar ne recommande pas la consommation de produits.

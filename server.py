@@ -7,6 +7,7 @@ from pathlib import Path
 from urllib.parse import urlsplit,parse_qs
 import trend_engine
 import utility_evidence
+import radar_research
 ROOT=Path(__file__).resolve().parent
 ORIGINS={'http://127.0.0.1:8504','http://localhost:8504'}
 
@@ -18,6 +19,12 @@ class Handler(SimpleHTTPRequestHandler):
         self.send_response(status);self.send_header('Content-Type','application/json; charset=utf-8');self.send_header('Content-Length',str(len(raw)));self.end_headers();self.wfile.write(raw)
     def do_GET(self):
         path=urlsplit(self.path).path
+        if path=='/api/engine/research':
+            args=parse_qs(urlsplit(self.path).query)
+            result=radar_research.search(args.get('q',[''])[0][:300],args.get('axis',['all'])[0])
+            value=trend_engine.snapshot()
+            result['findings']=[{'id':c['id'],'title':c['title'],'horizon':{'short':'Signal récent · test rapide','long':'Historique durable · projet long à étudier','watch':'Durée non établie'}[c['lane']],'reason':c['summary'],'recommendation':c['project']['format']+' : '+c['project']['decision']} for c in value['cases'] if c['id'] in result['topics']]
+            self.reply(200,result);return
         if path=='/api/engine':self.reply(200,trend_engine.snapshot());return
         if path=='/api/engine/utility':self.reply(200,utility_evidence.summary(parse_qs(urlsplit(self.path).query).get('topic',[''])[0]));return
         if self.path=='/':self.path='/app.html'

@@ -26,3 +26,13 @@ body.enterprise-shell{--ui-primary:#f1f4f6;--ui-secondary:#bdc7cf;--ui-muted:#96
 /* Functional horizon stays below the subject title, never as an eyebrow. */
 .enterprise-shell .analysis-topline{display:flex;justify-content:space-between;align-items:flex-start;gap:24px;margin-bottom:12px}.enterprise-shell .analysis-topline .analysis-title{flex:1;min-width:0;margin:0!important}.enterprise-shell .analysis-topline .text-button{flex-shrink:0}.enterprise-shell .analysis-summary{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}.enterprise-shell .horizon-state:before{display:none}.enterprise-shell .horizon-state:after{content:'·';margin-left:8px;color:var(--ui-muted)}
 @media(max-width:600px){.enterprise-shell .analysis-topline{gap:12px}.enterprise-shell .analysis-topline .detail-label{display:none}.enterprise-shell .analysis-topline .text-button{width:36px;min-height:36px;justify-content:center}.enterprise-shell .analysis-summary{display:block}.enterprise-shell .analysis-summary .horizon-state{display:block;margin-bottom:4px}.enterprise-shell .horizon-state:after{display:none}}
+.enterprise-shell .research-panel{margin:0 0 24px;padding:16px 0;border-bottom:1px solid #ffffff20;color:#d4dde3}
+.enterprise-shell .research-panel summary{cursor:pointer;font-size:14px}
+.enterprise-shell .research-panel form{margin-top:20px}
+.enterprise-shell .research-controls{display:flex;align-items:center;gap:12px;margin:8px 0 20px}
+.enterprise-shell .research-controls input{flex:1;min-width:0;margin:0}
+.enterprise-shell .research-panel .source{padding:12px 0;border-bottom:1px solid #ffffff12}
+.enterprise-shell .research-finding{padding:16px 0}
+.enterprise-shell .history-switch{display:flex;gap:16px;margin:12px 0}
+.enterprise-shell .history-switch button[aria-pressed=true]{color:#83cdeb;text-decoration:underline}
+@media(max-width:600px){.enterprise-shell .research-controls{align-items:stretch;flex-direction:column}}

@@ -42,6 +42,17 @@ def summary(topic):
     for measures in people.values():
         for q,u in measures.items():
             if q+1 in measures:gains.setdefault(q,[]).append(measures[q+1]-u)
-    return {'participants':len(people),'observations':len(rows),'paired_reports':sum(map(len,gains.values())),
+    series=[{'q':q,'gain':sum(v)/len(v),'n':len(v)} for q,v in sorted(gains.items())]
+    # Compare identical participant cohorts over at least three consecutive gains.
+    cohort=[]
+    for m in people.values():
+        qs=sorted(m)
+        if len(qs)>=4 and all(b-a==1 for a,b in zip(qs,qs[1:])):
+            deltas=[m[b]-m[a] for a,b in zip(qs,qs[1:])]
+            if deltas[0]>0:cohort.append((deltas[0],deltas[-1]))
+    retention=sum(b/a for a,b in cohort)/len(cohort) if len(cohort)>=5 else None
+    signal='insufficient' if retention is None else 'fast_decay' if retention<.5 else 'maintained' if retention>=.8 else 'mixed'
+    interpretation={'insufficient':'Au moins 5 participants avec 4 relevés consécutifs nécessaires.','fast_decay':'Gain final inférieur à la moitié du gain initial : lassitude rapide dans ce panel. Favorise un test court.','maintained':'Au moins 80 % du gain initial conservé : bénéfice maintenu dans ce panel. Soutient l’hypothèse durable, à croiser avec les historiques.','mixed':'Érosion intermédiaire : durée indéterminée.'}[signal]
+    return {'signal':signal,'retention':retention,'cohort':len(cohort),'interpretation':interpretation,'participants':len(people),'observations':len(rows),'paired_reports':sum(map(len,gains.values())),
       'series':[{'q':q,'gain':sum(v)/len(v),'n':len(v)} for q,v in sorted(gains.items())],
       'note':'Gain déclaré par la même personne entre q et q+1 répétitions. Échelle subjective 0–100, comparaisons exploratoires. Aucun effet causal ni horizon de tendance déduit.'}
