@@ -65,3 +65,9 @@ Tests : fenêtres manquantes, plafonds, base nulle, diffusion entre auteurs, nor
 `server.py` : serveur local. `trend_engine.py` : collecte, historique, sélection. `utility_evidence.py` : relevés volontaires. `output/` : interface et assets. `data/` : bases locales, ignorées par Git. Aucune donnée personnelle de questionnaire, clé, PDF d’école ou historique privé n’est inclus.
 
 Photos d’ambiance Unsplash : crédits dans `output/assets/photos/credits.html`. Les visuels détourés et le lettrage chrome sont générés ; ils ne représentent pas des collaborateurs Mediawan. Les scènes utilisent une profondeur WebGL/CSS et une simulation fluide WebGL ; pas une caméra filmée sous tous les angles. Licences des bibliothèques et de Manrope dans `output/assets/`. Interface inspirée de Tenzio, sans réutilisation de ses photos ou modèles.
+
+## Interface entreprise · Unslop
+
+L’application ouvre directement le radar. La présentation animée se trouve dans le bouton **Présentation** et ses scripts graphiques ne sont chargés qu’à l’ouverture. Les sources, le classement et les calculs restent identiques.
+
+Polissage effectué avec [Unslop](https://github.com/heydamir/unslop), par **Damir Sokolovsky (@heydamir)**, sous **CC BY 4.0** : rythme des espacements, trois rôles de texte, sélection discrète, graphique principal et suppression des cadres imbriqués. Adaptation au radar Mediawan ; Manrope, palette et visuels précédemment validés conservés. Le skill est un outil de travail, pas une dépendance nécessaire pour lancer l’application.
