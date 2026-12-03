@@ -68,12 +68,19 @@ Photos d’ambiance Unsplash : crédits dans `output/assets/photos/credits.html`
 
 ## Interface entreprise · Unslop
 
-L’application ouvre directement le radar. La présentation animée se trouve dans le bouton **Présentation** et ses scripts graphiques ne sont chargés qu’à l’ouverture. Les sources, le classement et les calculs restent identiques.
+L’application ouvre **Accueil**. Le menu sépare **Présentation** (scène animée chargée à la demande) et **Radar** (outil de décision). La vue radar garde les sujets, la courbe, l’orientation éditoriale et le projet proposé ; les sources sont à un clic.
 
 Polissage effectué avec [Unslop](https://github.com/heydamir/unslop), par **Damir Sokolovsky (@heydamir)**, sous **CC BY 4.0** : rythme des espacements, trois rôles de texte, sélection discrète, graphique principal et suppression des cadres imbriqués. Adaptation au radar Mediawan ; Manrope, palette et visuels précédemment validés conservés. Le skill est un outil de travail, pas une dépendance nécessaire pour lancer l’application.
 
-Le radar comprend désormais une **découverte mesurée** de nouveaux sujets, une **recherche locale dans les preuves**, deux historiques consultables et un calcul d’utilité marginale à partir de relevés anonymes. Le suivi des talents conserve les compteurs quotidiens ; avant sept jours, aucun taux de croissance n’est inventé.
+Le radar comprend désormais une **découverte mesurée** de nouveaux sujets, une **recherche locale dans les preuves en arrière-plan**, des historiques consultables et un calcul d’utilité marginale à partir de relevés anonymes. Le suivi des talents conserve les compteurs quotidiens ; avant sept jours, aucun taux de croissance n’est inventé.
 
 La collecte automatique GitHub est dans **Actions → Daily wellbeing radar**. La collecte locale fonctionne tant que le serveur est ouvert. Les nouveaux chiffres apparaissent après une collecte terminée ; le dernier relevé réussi reste disponible en cas d’échec. La recherche est extractive et sourcée, sans modèle génératif payant. Voir METHODS.md pour les seuils et limites.
 
 La vue principale est désormais centrée sur **l’utilité marginale estimée** : exemples documentés uniquement, classement court/long présenté comme estimation et média conseillé. Les données et les discussions exactes s’ouvrent en un clic. Les forums sont un repérage manuel ; leurs messages ne sont pas convertis en fausses notes de satisfaction. Les mesures d’étude sont recalculées via `python public_benefit.py --download`. Le suivi API reste actif en arrière-plan. Un axe sans exemple documenté reste vide.
+
+
+## Fonctionnalité phare : courbe → horizon → projet
+
+Dans Radar, ouvrir un sujet puis choisir **Mesures** ou **Modèle**. Le mode Mesures affiche l’indicateur réellement observé ; le mode Modèle est une simulation explicitement signalée. **Baisse rapide** / **Baisse lente** changent immédiatement la courbe, l’orientation court/long et un projet concret adapté au sujet. Ce n’est pas un système qui prouve une durée future. Sources et calculs ouvrent les références et les hypothèses du modèle.
+
+Les nouveaux agrégats de clips émotionnels sont reproduits par `python chills_benefit.py --download`. Voir METHODS.md pour l’écart entre le nombre de lignes de l’archive et l’échantillon décrit par l’article.

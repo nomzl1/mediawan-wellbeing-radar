@@ -868,10 +868,10 @@
         }
       ],
       "project": {
-        "format": "Capsule d’enquête ou entretien contradictoire",
-        "duration": "2 à 10 jours, estimation",
-        "decision": "Tester un sujet sur les promesses et les expériences divergentes autour du magnésium, avec une personne qualifiée.",
-        "condition": "Format court de vérification ; aucune recommandation de consommation ni durée de tendance démontrée."
+        "format": "Enquête numérique · 8 minutes",
+        "duration": "2 à 3 semaines",
+        "decision": "Une journaliste confronte les promesses du magnésium à trois expériences opposées et aux explications d’un pharmacologue.",
+        "condition": "Proposition originale pour Mediawan, à valider éditorialement. Les délais sont estimatifs ; les mesures d’usage ne garantissent pas l’audience future."
       },
       "proposal": null,
       "comparison": null,
@@ -1000,7 +1000,12 @@
         "source": "https://www.reddit.com/r/Supplements/comments/1xukkd0/magnesium_glycinate_gave_me_horrible_insomnia/",
         "locator": "Message initial · paragraphes 1 à 3"
       },
-      "duration_hypothesis": true
+      "duration_hypothesis": true,
+      "editorial_concept": {
+        "title": "Le sommeil en gélule ?",
+        "format": "Enquête numérique · 8 minutes",
+        "pitch": "Une journaliste confronte les promesses du magnésium à trois expériences opposées et aux explications d’un pharmacologue."
+      }
     },
     {
       "id": "live-853faf32464c",
@@ -1931,18 +1936,26 @@
           "date": "2026-12-01"
         },
         {
-          "title": "Données anonymisées · Balban et al.",
+          "title": "Données du calcul",
           "url": "https://zenodo.org/records/7531489",
-          "date": "2023 · CC0-1.0",
+          "date": "Archive publique · voir protocole",
           "locator": "Classeur Sheet1 · colonnes B (jour), C (groupe), D/F (PANAS avant/après), J (minutes).",
           "kind": "dataset"
+        },
+        {
+          "title": "NCCIH · pratique de la méditation aux États-Unis, 2002–2022",
+          "url": "https://www.nccih.nih.gov/research/national-health-interview-survey-2022/graph-titled-meditation-use-20-year-trends",
+          "date": "Enquête NHIS 2022",
+          "locator": "Description du graphique · valeurs 2002 et 2022",
+          "excerpt": "7,5 % en 2002 et 17,3 % en 2022. Contexte de diffusion de la pratique, pas audience française ni demande pour ce film.",
+          "kind": "context"
         }
       ],
       "project": {
-        "format": "Pilote documentaire, puis étude d’un projet long",
-        "duration": "Pilote : 2 à 4 semaines, estimation",
-        "decision": "Tester un sujet sur « Méditation de pleine conscience » et vérifier sa réception avant de financer un développement long.",
-        "condition": "Hypothèse à vérifier : 28 jours ne garantissent pas l’intérêt pendant les 2–3 ans d’un film."
+        "format": "Fiction · long métrage de 90 minutes",
+        "duration": "18 à 30 mois · développement conditionnel",
+        "decision": "Une comédienne devient la voix vedette d’une application de sommeil. Tandis qu’elle apaise les nuits des autres, sa propre vie se désagrège.",
+        "condition": "Proposition originale pour Mediawan, à valider éditorialement. Les délais sont estimatifs ; les mesures d’usage ne garantissent pas l’audience future."
       },
       "proposal": null,
       "comparison": null,
@@ -2080,7 +2093,130 @@
           "excerpt": "Récit opposé : bénéfices initialement ressentis puis perdus, avec changement de fréquence de pratique.",
           "trajectory": "context"
         }
-      ]
+      ],
+      "editorial_concept": {
+        "title": "Les nuits des autres",
+        "format": "Fiction · long métrage de 90 minutes",
+        "pitch": "Une comédienne devient la voix vedette d’une application de sommeil. Tandis qu’elle apaise les nuits des autres, sa propre vie se désagrège."
+      }
+    },
+    {
+      "id": "live-box-breathing",
+      "axes": [
+        "consumption"
+      ],
+      "lane": "long",
+      "title": "Respiration carrée",
+      "summary": "Bénéfice par séance observé pendant 28 jours ; durée collective non prédite.",
+      "badge": "Relevé absent ou ancien : actualisation nécessaire",
+      "observation": "4 semaines closes, requête identique ; comptes uniques et jours actifs vérifiés.",
+      "unit": "Publications Bluesky indexées reçues par semaine · requête précise, tous pays",
+      "histories": {
+        "short": {
+          "unit": "Publications Bluesky par semaine",
+          "series": []
+        },
+        "long": {
+          "unit": "Consultations Wikipédia par mois · page anglaise None",
+          "note": "Page générale : contexte uniquement, pas la demande pour ce sujet.",
+          "series": []
+        }
+      },
+      "series": [],
+      "sources": [
+        {
+          "title": "Données du calcul",
+          "url": "https://zenodo.org/records/7531489",
+          "date": "Archive publique · voir protocole",
+          "locator": "Classeur Sheet1 · colonnes B (jour), C (groupe), D/F (PANAS avant/après), J (minutes).",
+          "kind": "dataset"
+        }
+      ],
+      "project": {
+        "format": "Enquête documentaire · 52 minutes",
+        "duration": "6 à 9 mois, après validation",
+        "decision": "Des applications aux coachs et objets connectés : suivre la façon dont les routines respiratoires deviennent des produits et vérifier leurs promesses.",
+        "condition": "Proposition originale pour Mediawan, à valider éditorialement. Les délais sont estimatifs ; les mesures d’usage ne garantissent pas l’audience future."
+      },
+      "proposal": null,
+      "comparison": null,
+      "caution": "Échantillon de recherche, pas tout le réseau ni le public français. Intérêt ≠ achat, efficacité médicale ou demande de programme.",
+      "engine": {
+        "short": {
+          "eligible": false,
+          "reason": "Relevé absent ou ancien : actualisation nécessaire",
+          "score": null
+        },
+        "long": {
+          "eligible": false,
+          "months": 0,
+          "reason": "Moins de deux ans disponibles"
+        },
+        "mastodon": null,
+        "confirmations": 0,
+        "query": "\"box breathing\"",
+        "updated": null,
+        "source_dates": {},
+        "stale": true
+      },
+      "score": null,
+      "youtube": [],
+      "science_refs": [],
+      "utility": {
+        "participants": 0,
+        "paired_reports": 0,
+        "signal": "insufficient",
+        "retention": null,
+        "interpretation": "Au moins 5 participants avec 4 relevés consécutifs nécessaires."
+      },
+      "utility_evidence": {
+        "kind": "benefit_proxy",
+        "label": "Utilité marginale estimée",
+        "pattern": "Bénéfice moyen maintenu · incertain",
+        "unit": "Points PANAS positifs gagnés après une séance",
+        "series": [
+          {
+            "label": "S1",
+            "value": 2.354761904761905
+          },
+          {
+            "label": "S2",
+            "value": 2.0595238095238093
+          },
+          {
+            "label": "S3",
+            "value": 2.668452380952381
+          },
+          {
+            "label": "S4",
+            "value": 2.6666666666666665
+          }
+        ],
+        "participants": 12,
+        "observed": "28 jours",
+        "confidence": "Exploratoire ; cohorte sélectionnée, sans validation prédictive",
+        "hypothesis": "long",
+        "hypothesis_label": "Long terme · estimation",
+        "initial": 2.354761904761905,
+        "final": 2.6666666666666665,
+        "ci95": [
+          -1.201984126984127,
+          2.0694444444444446
+        ],
+        "method": "Post PANAS − pré PANAS pour chaque séance ; moyenne individuelle par semaine puis moyenne sur les mêmes personnes dans les quatre semaines. Min. deux séances de ≥4 minutes par semaine. IC95 exploratoire : bootstrap apparié de 2000 tirages par participant.",
+        "limit": "Indicateur approché de bénéfice ressenti, pas une utilité économique mesurée ni une prédiction de durée. Panel sélectionné sur la complétude, observance déclarative/timer et étude de 2023 : pas un échantillon du public Mediawan. Aucun résultat au-delà de 28 jours.",
+        "source": "https://zenodo.org/records/7531489",
+        "paper": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947/",
+        "locator": "Classeur Sheet1 · colonnes B (jour), C (groupe), D/F (PANAS avant/après), J (minutes).",
+        "source_group": "Box Breathing"
+      },
+      "duration_hypothesis": true,
+      "forums": [],
+      "editorial_concept": {
+        "title": "Le marché du calme",
+        "format": "Enquête documentaire · 52 minutes",
+        "pitch": "Des applications aux coachs et objets connectés : suivre la façon dont les routines respiratoires deviennent des produits et vérifier leurs promesses."
+      }
     },
     {
       "id": "live-cyclic-sighing",
@@ -2209,18 +2345,18 @@
           "date": "2026-11-08"
         },
         {
-          "title": "Données anonymisées · Balban et al.",
+          "title": "Données du calcul",
           "url": "https://zenodo.org/records/7531489",
-          "date": "2023 · CC0-1.0",
+          "date": "Archive publique · voir protocole",
           "locator": "Classeur Sheet1 · colonnes B (jour), C (groupe), D/F (PANAS avant/après), J (minutes).",
           "kind": "dataset"
         }
       ],
       "project": {
-        "format": "Pilote documentaire, puis étude d’un projet long",
-        "duration": "Pilote : 2 à 4 semaines, estimation",
-        "decision": "Tester un sujet sur « Soupir cyclique » et vérifier sa réception avant de financer un développement long.",
-        "condition": "Hypothèse à vérifier : 28 jours ne garantissent pas l’intérêt pendant les 2–3 ans d’un film."
+        "format": "Documentaire de société · 52 minutes",
+        "duration": "6 à 9 mois, après validation",
+        "decision": "Trois personnes racontent leurs routines contre le stress. Une enquête suit l’écart entre promesses virales, pratiques quotidiennes et recherches.",
+        "condition": "Proposition originale pour Mediawan, à valider éditorialement. Les délais sont estimatifs ; les mesures d’usage ne garantissent pas l’audience future."
       },
       "proposal": null,
       "comparison": null,
@@ -2344,7 +2480,143 @@
           "excerpt": "Question et discussion sur la persistance des bénéfices ; aucun chiffre d’utilité n’en est extrait.",
           "trajectory": "context"
         }
-      ]
+      ],
+      "editorial_concept": {
+        "title": "À bout de souffle",
+        "format": "Documentaire de société · 52 minutes",
+        "pitch": "Trois personnes racontent leurs routines contre le stress. Une enquête suit l’écart entre promesses virales, pratiques quotidiennes et recherches."
+      }
+    },
+    {
+      "id": "live-emotional-clips",
+      "axes": [
+        "content"
+      ],
+      "lane": "short",
+      "title": "Vidéos à frissons",
+      "summary": "L’appréciation moyenne s’érode au fil des six visionnages.",
+      "badge": "Relevé absent ou ancien : actualisation nécessaire",
+      "observation": "4 semaines closes, requête identique ; comptes uniques et jours actifs vérifiés.",
+      "unit": "Publications Bluesky indexées reçues par semaine · requête précise, tous pays",
+      "histories": {
+        "short": {
+          "unit": "Publications Bluesky par semaine",
+          "series": []
+        },
+        "long": {
+          "unit": "Consultations Wikipédia par mois · page anglaise None",
+          "note": "Page générale : contexte uniquement, pas la demande pour ce sujet.",
+          "series": []
+        }
+      },
+      "series": [],
+      "sources": [
+        {
+          "title": "Données du calcul",
+          "url": "https://doi.org/10.6084/m9.figshare.25000364.v1",
+          "date": "Archive publique · voir protocole",
+          "locator": "CSV · FL_24_DO (ordre réel), colonnes « [code] video like ».",
+          "kind": "dataset"
+        }
+      ],
+      "project": {
+        "format": "Collection sociale · 6 × 60 secondes",
+        "duration": "1 à 2 semaines",
+        "decision": "Tester six récits émotionnels autonomes, avec une seule montée narrative par épisode. Comparer complétion et envie de revoir, plutôt que multiplier les stimuli dans une même vidéo.",
+        "condition": "Proposition originale pour Mediawan, à valider éditorialement. Les délais sont estimatifs ; les mesures d’usage ne garantissent pas l’audience future."
+      },
+      "proposal": null,
+      "comparison": null,
+      "caution": "Échantillon de recherche, pas tout le réseau ni le public français. Intérêt ≠ achat, efficacité médicale ou demande de programme.",
+      "engine": {
+        "short": {
+          "eligible": false,
+          "reason": "Relevé absent ou ancien : actualisation nécessaire",
+          "score": null
+        },
+        "long": {
+          "eligible": false,
+          "months": 0,
+          "reason": "Moins de deux ans disponibles"
+        },
+        "mastodon": null,
+        "confirmations": 0,
+        "query": "\"emotional videos\"",
+        "updated": null,
+        "source_dates": {},
+        "stale": true
+      },
+      "score": null,
+      "youtube": [],
+      "science_refs": [],
+      "utility": {
+        "participants": 0,
+        "paired_reports": 0,
+        "signal": "insufficient",
+        "retention": null,
+        "interpretation": "Au moins 5 participants avec 4 relevés consécutifs nécessaires."
+      },
+      "utility_evidence": {
+        "participants": 90,
+        "series": [
+          {
+            "label": "Vidéo 1",
+            "value": 5.5777777777777775
+          },
+          {
+            "label": "Vidéo 2",
+            "value": 5.4222222222222225
+          },
+          {
+            "label": "Vidéo 3",
+            "value": 5.555555555555555
+          },
+          {
+            "label": "Vidéo 4",
+            "value": 5.177777777777778
+          },
+          {
+            "label": "Vidéo 5",
+            "value": 5.2
+          },
+          {
+            "label": "Vidéo 6",
+            "value": 4.522222222222222
+          }
+        ],
+        "initial": 5.5777777777777775,
+        "final": 4.522222222222222,
+        "drop": 0.18924302788844616,
+        "fit": {
+          "a": 5.716042937597226,
+          "k": 0.03556852758139193,
+          "half_life_uses": 19.48765461189833,
+          "utility_limit": 163.58003997902662
+        },
+        "observed": "6 vidéos dans une séance",
+        "unit": "Appréciation déclarée de la vidéo (0–10)",
+        "source": "https://doi.org/10.6084/m9.figshare.25000364.v1",
+        "paper": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11964268/",
+        "license": "CC BY 4.0 · Schoeller et al.",
+        "locator": "CSV · FL_24_DO (ordre réel), colonnes « [code] video like ».",
+        "method": "Moyenne des notes par rang de visionnage, mêmes personnes aux six rangs. Ordre contrebalancé, vidéos différentes. Ajustement exponentiel aux six moyennes.",
+        "limit": "L’archive comporte 91 lignes et 90 séries complètes de notes ; l’article décrit 58 participants. Cette analyse porte sur la version publique et ne reproduit donc pas l’échantillon publié. Appréciation de clips ≠ utilité économique ni durée du marché. Les vidéos changent à chaque rang.",
+        "sha256": "92a75d289b03a80e338bd954de708be6ceaf3caaa58d18b51be33dd88c425ae3",
+        "kind": "benefit_proxy",
+        "label": "Utilité marginale estimée",
+        "pattern": "Appréciation en baisse de 19%",
+        "hypothesis": "short",
+        "hypothesis_label": "Court terme · estimation",
+        "confidence": "90 séries complètes · six vidéos",
+        "source_group": "Archive Figshare · analyse indépendante"
+      },
+      "duration_hypothesis": true,
+      "forums": [],
+      "editorial_concept": {
+        "title": "Encore un frisson",
+        "format": "Collection sociale · 6 × 60 secondes",
+        "pitch": "Tester six récits émotionnels autonomes, avec une seule montée narrative par épisode. Comparer complétion et envie de revoir, plutôt que multiplier les stimuli dans une même vidéo."
+      }
     },
     {
       "id": "live-breathwork",
@@ -4911,7 +5183,7 @@
       ],
       "lane": "watch",
       "title": "Christine Serfozo | Peony Somatic Dance",
-      "summary": "Créateur déclaré dans sa biographie publique. Adéquation bien-être à vérifier sur ses créations.",
+      "summary": "Créateur identifié dans sa biographie publique ; progression de notoriété encore à suivre.",
       "badge": "265 abonnés · premier repérage",
       "unit": "Abonnés Bluesky relevés quotidiennement",
       "series": [
@@ -4930,10 +5202,10 @@
         }
       ],
       "project": {
-        "format": "Entretien ou test de collaboration",
-        "duration": "Test de 1 à 3 semaines, estimation",
-        "decision": "Examiner ses créations, puis contacter le talent après revue humaine.",
-        "condition": "L’audience ne prouve ni le talent artistique ni son adéquation à Mediawan."
+        "format": "Portrait documentaire · 8 minutes",
+        "duration": "2 à 4 semaines",
+        "decision": "Filmer une séance de création dansée et un entretien sur son approche somatique. Évaluer sa présence à l’écran et sa capacité de récit.",
+        "condition": "Proposition d’essai, pas une collaboration annoncée. L’utilité du talent et sa progression ne sont pas encore mesurées."
       },
       "proposal": null,
       "comparison": null,
@@ -4959,7 +5231,13 @@
         "retention": null,
         "interpretation": "Au moins 5 participants avec 4 relevés consécutifs nécessaires."
       },
-      "forums": []
+      "forums": [],
+      "talent_candidate": true,
+      "editorial_concept": {
+        "title": "Le corps prend la parole",
+        "format": "Portrait documentaire · 8 minutes",
+        "pitch": "Filmer une séance de création dansée et un entretien sur son approche somatique. Évaluer sa présence à l’écran et sa capacité de récit."
+      }
     },
     {
       "id": "live-creatine",
@@ -6184,7 +6462,7 @@
       ],
       "lane": "watch",
       "title": "Podcasts by Beth",
-      "summary": "Créateur déclaré dans sa biographie publique. Adéquation bien-être à vérifier sur ses créations.",
+      "summary": "Créateur identifié dans sa biographie publique ; progression de notoriété encore à suivre.",
       "badge": "1,279 abonnés · premier repérage",
       "unit": "Abonnés Bluesky relevés quotidiennement",
       "series": [
@@ -6203,10 +6481,10 @@
         }
       ],
       "project": {
-        "format": "Entretien ou test de collaboration",
-        "duration": "Test de 1 à 3 semaines, estimation",
-        "decision": "Examiner ses créations, puis contacter le talent après revue humaine.",
-        "condition": "L’audience ne prouve ni le talent artistique ni son adéquation à Mediawan."
+        "format": "Audition audio · 3 × 5 minutes",
+        "duration": "1 à 2 semaines",
+        "decision": "Tester trois textes originaux de relaxation, comparer l’écoute complète et demander si le public souhaite réécouter.",
+        "condition": "Proposition d’essai, pas une collaboration annoncée. L’utilité du talent et sa progression ne sont pas encore mesurées."
       },
       "proposal": null,
       "comparison": null,
@@ -6232,7 +6510,13 @@
         "retention": null,
         "interpretation": "Au moins 5 participants avec 4 relevés consécutifs nécessaires."
       },
-      "forums": []
+      "forums": [],
+      "talent_candidate": true,
+      "editorial_concept": {
+        "title": "La voix qui apaise",
+        "format": "Audition audio · 3 × 5 minutes",
+        "pitch": "Tester trois textes originaux de relaxation, comparer l’écoute complète et demander si le public souhaite réécouter."
+      }
     },
     {
       "id": "live-sleepmaxxing",
@@ -6646,7 +6930,7 @@
       ],
       "lane": "watch",
       "title": "Stephanie Bonheur & Bien-être",
-      "summary": "Créateur déclaré dans sa biographie publique. Adéquation bien-être à vérifier sur ses créations.",
+      "summary": "Créateur identifié dans sa biographie publique ; progression de notoriété encore à suivre.",
       "badge": "218 abonnés · premier repérage",
       "unit": "Abonnés Bluesky relevés quotidiennement",
       "series": [
@@ -6665,10 +6949,10 @@
         }
       ],
       "project": {
-        "format": "Entretien ou test de collaboration",
-        "duration": "Test de 1 à 3 semaines, estimation",
-        "decision": "Examiner ses créations, puis contacter le talent après revue humaine.",
-        "condition": "L’audience ne prouve ni le talent artistique ni son adéquation à Mediawan."
+        "format": "Essai de narration · 3 minutes",
+        "duration": "1 à 2 semaines",
+        "decision": "Proposer un test de voix sur un récit original du soir ; vérifier diction, rythme, droits et réception du public.",
+        "condition": "Proposition d’essai, pas une collaboration annoncée. L’utilité du talent et sa progression ne sont pas encore mesurées."
       },
       "proposal": null,
       "comparison": null,
@@ -6694,7 +6978,13 @@
         "retention": null,
         "interpretation": "Au moins 5 participants avec 4 relevés consécutifs nécessaires."
       },
-      "forums": []
+      "forums": [],
+      "talent_candidate": true,
+      "editorial_concept": {
+        "title": "Une voix pour la nuit",
+        "format": "Essai de narration · 3 minutes",
+        "pitch": "Proposer un test de voix sur un récit original du soir ; vérifier diction, rythme, droits et réception du public."
+      }
     },
     {
       "id": "live-ddb3ebc12529",
@@ -8298,10 +8588,10 @@
     }
   ],
   "research": {
-    "documents": 4895,
+    "documents": 4898,
     "method": "BM25 · synthèse extractive sourcée, sans LLM payant"
   },
-  "generated_at": "2026-12-03T21:06:48.499759+00:00",
+  "generated_at": "2026-12-03T21:24:23.909475+00:00",
   "next_check": "Local : toutes les 24 h avec le serveur ouvert, rattrapage au redémarrage. GitHub : collecte programmée chaque jour à 06:15 UTC (déclenchement possiblement retardé), dernier JSON dans le dépôt.",
   "docs": {
     "bluesky": "https://docs.bsky.app/docs/api/app-bsky-feed-search-posts",

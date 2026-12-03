@@ -75,4 +75,17 @@ class PublicBenefitTests(unittest.TestCase):
   self.assertNotIn('initial',u)
   self.assertTrue(any(r['trajectory']=='maintained' for r in case['forums']))
 
+class ChillsTests(unittest.TestCase):
+ def test_actual_counterbalanced_order_used(self):
+  import chills_benefit as b
+  codes=['A07','A4','A6','A16','A17','AD'];rows=[]
+  for i in range(6):
+   order=codes[i:]+codes[:i];r={'FL_24_DO':'|'.join(order)}
+   r.update({code+' video like':str(10-q) for q,code in enumerate(order)})
+   rows.append(r)
+  v=b.analyze(rows)
+  self.assertEqual([x['value'] for x in v['series']],[10,9,8,7,6,5])
+  self.assertEqual(v['drop'],.5)
+  self.assertGreater(v['fit']['k'],0)
+
 if __name__=='__main__':unittest.main()

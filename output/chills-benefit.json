@@ -1,0 +1,47 @@
+{
+  "participants": 90,
+  "series": [
+    {
+      "label": "Vidéo 1",
+      "value": 5.5777777777777775
+    },
+    {
+      "label": "Vidéo 2",
+      "value": 5.4222222222222225
+    },
+    {
+      "label": "Vidéo 3",
+      "value": 5.555555555555555
+    },
+    {
+      "label": "Vidéo 4",
+      "value": 5.177777777777778
+    },
+    {
+      "label": "Vidéo 5",
+      "value": 5.2
+    },
+    {
+      "label": "Vidéo 6",
+      "value": 4.522222222222222
+    }
+  ],
+  "initial": 5.5777777777777775,
+  "final": 4.522222222222222,
+  "drop": 0.18924302788844616,
+  "fit": {
+    "a": 5.716042937597226,
+    "k": 0.03556852758139193,
+    "half_life_uses": 19.48765461189833,
+    "utility_limit": 163.58003997902662
+  },
+  "observed": "6 vidéos dans une séance",
+  "unit": "Appréciation déclarée de la vidéo (0–10)",
+  "source": "https://doi.org/10.6084/m9.figshare.25000364.v1",
+  "paper": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11964268/",
+  "license": "CC BY 4.0 · Schoeller et al.",
+  "locator": "CSV · FL_24_DO (ordre réel), colonnes « [code] video like ».",
+  "method": "Moyenne des notes par rang de visionnage, mêmes personnes aux six rangs. Ordre contrebalancé, vidéos différentes. Ajustement exponentiel aux six moyennes.",
+  "limit": "L’archive comporte 91 lignes et 90 séries complètes de notes ; l’article décrit 58 participants. Cette analyse porte sur la version publique et ne reproduit donc pas l’échantillon publié. Appréciation de clips ≠ utilité économique ni durée du marché. Les vidéos changent à chaque rang.",
+  "sha256": "92a75d289b03a80e338bd954de708be6ceaf3caaa58d18b51be33dd88c425ae3"
+}

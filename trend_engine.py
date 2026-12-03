@@ -27,6 +27,8 @@ JOB = {'running': False, 'done': 0, 'total': 0, 'message': 'Premier relevé à l
 SESSION_KEY = None
 # These are queries to test, not a list of proclaimed trends.
 CATALOG = [
+ ('emotional-clips','Vidéos à frissons','"emotional videos"','aestheticchills',None,'content'),
+ ('box-breathing','Respiration carrée','"box breathing"','boxbreathing',None,'consumption'),
  ('cyclic-sighing','Soupir cyclique','"cyclic sighing"','cyclicsighing',None,'consumption'),
  ('meditation-guided','Méditation de pleine conscience','"mindfulness meditation"','guidedmeditation',None,'content'),
  ('sleepmaxxing','Sleepmaxxing','sleepmaxxing','sleepmaxxing','Sleep','content'),
@@ -437,7 +439,7 @@ def snapshot():
                 if row:
                     payloads[source]=json.loads(row['payload'])
                     payloads.setdefault('_collected',{})[source]=row['ended']
-            if payloads or t[0] in ('cyclic-sighing','meditation-guided'):cases.append(case_from(t,payloads))
+            if payloads or t[0] in ('cyclic-sighing','meditation-guided','emotional-clips','box-breathing'):cases.append(case_from(t,payloads))
         # A fresh cloud runner may lose one provider. Preserve dated public
         # cases missing from this run instead of silently erasing them.
         previous_path=ROOT/'output/engine-live.json'
