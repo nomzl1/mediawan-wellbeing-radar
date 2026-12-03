@@ -1,0 +1,2863 @@
+{
+  "cases": [
+    {
+      "id": "live-fibermaxxing",
+      "axes": [
+        "consumption"
+      ],
+      "lane": "short",
+      "title": "Fibermaxxing",
+      "summary": "Progression répartie entre plusieurs auteurs",
+      "badge": "+70% de publications indexées en 7 jours",
+      "observation": "4 semaines closes, requête identique ; comptes uniques et jours actifs vérifiés.",
+      "unit": "Publications Bluesky indexées reçues par semaine · requête précise, tous pays",
+      "series": [
+        {
+          "label": "2026-11-05",
+          "value": 23
+        },
+        {
+          "label": "2026-11-12",
+          "value": 14
+        },
+        {
+          "label": "2026-11-19",
+          "value": 10
+        },
+        {
+          "label": "2026-11-26",
+          "value": 17
+        }
+      ],
+      "sources": [
+        {
+          "title": "Bluesky · 2026-11-05 au 2026-11-12 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=fibermaxxing&sort=latest&since=2026-11-05T00%3A00%3A00Z&until=2026-11-12T00%3A00%3A00Z&limit=100",
+          "date": "23 publications reçues · réponse non plafonnée"
+        },
+        {
+          "title": "Bluesky · 2026-11-12 au 2026-11-19 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=fibermaxxing&sort=latest&since=2026-11-12T00%3A00%3A00Z&until=2026-11-19T00%3A00%3A00Z&limit=100",
+          "date": "14 publications reçues · réponse non plafonnée"
+        },
+        {
+          "title": "Bluesky · 2026-11-19 au 2026-11-26 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=fibermaxxing&sort=latest&since=2026-11-19T00%3A00%3A00Z&until=2026-11-26T00%3A00%3A00Z&limit=100",
+          "date": "10 publications reçues · réponse non plafonnée"
+        },
+        {
+          "title": "Bluesky · 2026-11-26 au 2026-12-03 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=fibermaxxing&sort=latest&since=2026-11-26T00%3A00%3A00Z&until=2026-12-03T00%3A00%3A00Z&limit=100",
+          "date": "17 publications reçues · réponse non plafonnée"
+        },
+        {
+          "title": "Wikimedia · Dietary_fiber",
+          "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Dietary_fiber/daily/2023120200/2026120100",
+          "date": "2026-12-03T16:01:26.195460+00:00"
+        },
+        {
+          "title": "Mastodon · #fibermaxxing",
+          "url": "https://mastodon.social/tags/fibermaxxing",
+          "date": "Historique renvoyé par mastodon.social"
+        },
+        {
+          "title": "abc.es · Fibermaxxing, la tendencia de consumir más fibra",
+          "url": "https://bsky.app/profile/abc.es/post/3n3o7nivdy327",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "rifenio.bsky.social · casos, el fibermaxxing no es para la persona y hay que trabajarlo con un profesional. Para la población sana, ",
+          "url": "https://bsky.app/profile/rifenio.bsky.social/post/3n3nkaspqxl2f",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "rifenio.bsky.social · La tendencia de alimentación conocida como «fibermaxxing» consiste en maximizar el consumo de fibra a partir d",
+          "url": "https://bsky.app/profile/rifenio.bsky.social/post/3n3nkaq4oqv2e",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "cookiebitz5.blacksky.app · i need to get in some water. i been fibermaxxing and it ain't been nothing nice tryna keep up with water.",
+          "url": "https://bsky.app/profile/cookiebitz5.blacksky.app/post/3n3mqomblbs2f",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "sarahkillsplants.bsky.social · Sooo tmi but I have had tummy issues since Thanksgiving and they had to resolve themselves TODAY while I am at",
+          "url": "https://bsky.app/profile/sarahkillsplants.bsky.social/post/3n3l57sjk7k2j",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "nicolelamarco.bsky.social · Add Fiber (And Flavor) To Greek Yogurt With This Classic Canned Ingredient\n\nRead More: www.chowhound.com/23209",
+          "url": "https://bsky.app/profile/nicolelamarco.bsky.social/post/3n3khn4t4mc2s",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "sensediary.bsky.social ·  I couldn’t fit everything in this post 👀\nThe full breakdown (with examples + practical steps) is here:\n🔗 👉  h",
+          "url": "https://bsky.app/profile/sensediary.bsky.social/post/3n3joprvq3e2i",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "sensediary.bsky.social · Ever wonder why everyone’s suddenly talking about fibermaxxing? It’s not just another wellness fad—it’s the ea",
+          "url": "https://bsky.app/profile/sensediary.bsky.social/post/3n3jopr5hk72p",
+          "date": "2026-11-30"
+        }
+      ],
+      "project": {
+        "format": "Capsule sociale ou entretien court",
+        "duration": "2 à 10 jours de fabrication, estimation",
+        "decision": "Proposer un test éditorial rapide avant que le signal ne retombe.",
+        "condition": "Hausse récente observée ; sa durée future reste incertaine."
+      },
+      "proposal": null,
+      "comparison": null,
+      "caution": "Échantillon de recherche, pas tout le réseau ni le public français. Intérêt ≠ achat, efficacité médicale ou demande de programme.",
+      "engine": {
+        "short": {
+          "eligible": true,
+          "reason": "Progression répartie entre plusieurs auteurs",
+          "score": 68,
+          "growth": 0.7,
+          "acceleration": 11,
+          "active_days": 7,
+          "authors": 14,
+          "persistent_weeks": 4,
+          "vector": [
+            0.35,
+            1,
+            1.0,
+            0.7
+          ],
+          "comparable": true,
+          "counts": [
+            23,
+            14,
+            10,
+            17
+          ]
+        },
+        "long": {
+          "eligible": false,
+          "growth": -0.29963460797027797,
+          "months": 36,
+          "reason": "Attention observée sur deux ans ; durée future inconnue",
+          "annual_recent": 159857,
+          "annual_prior": 228248
+        },
+        "mastodon": {
+          "prior": 0,
+          "recent": 0,
+          "growth": null,
+          "period": "3 jours clos contre 3 jours précédents"
+        },
+        "confirmations": 0,
+        "query": "fibermaxxing",
+        "updated": "2026-12-03T20:04:58.358821+00:00",
+        "source_dates": {
+          "bluesky": "2026-12-03T20:04:58.358821+00:00",
+          "mastodon": "2026-12-03T20:04:58.358821+00:00",
+          "wikimedia": "2026-12-03T20:04:58.358821+00:00",
+          "science": "2026-12-03T20:04:58.358821+00:00"
+        },
+        "stale": false
+      },
+      "score": 68,
+      "youtube": [],
+      "science_refs": [
+        {
+          "title": "Is Your Gut Ready for Fibermaxxing?: We are rightfully told to eat more fiber. But our depleted gut microbiomes may not benefit from superhigh levels.",
+          "url": "https://europepmc.org/article/MED/42610868",
+          "date": "2026-09-01",
+          "doi": "10.1038/scientificamerican092026-5ptyfdijnlbqto5i3whboh"
+        },
+        {
+          "title": "Inulin supplementation in well-controlled HIV patients with acquired metabolic disorders is associated with increased zonulin levels- an indirect biomarker of gut permeability.",
+          "url": "https://europepmc.org/article/MED/43041541",
+          "date": "2026-11-02",
+          "doi": "10.3389/fmmed.2026.1877763"
+        }
+      ]
+    },
+    {
+      "id": "live-sleep-stories",
+      "axes": [
+        "content"
+      ],
+      "lane": "short",
+      "title": "Histoires pour dormir",
+      "summary": "Progression répartie entre plusieurs auteurs",
+      "badge": "+36% de publications indexées en 7 jours",
+      "observation": "4 semaines closes, requête identique ; comptes uniques et jours actifs vérifiés.",
+      "unit": "Publications Bluesky indexées reçues par semaine · requête précise, tous pays",
+      "series": [
+        {
+          "label": "2026-11-05",
+          "value": 4
+        },
+        {
+          "label": "2026-11-12",
+          "value": 7
+        },
+        {
+          "label": "2026-11-19",
+          "value": 11
+        },
+        {
+          "label": "2026-11-26",
+          "value": 15
+        }
+      ],
+      "sources": [
+        {
+          "title": "Bluesky · 2026-11-05 au 2026-11-12 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22sleep+stories%22&sort=latest&since=2026-11-05T00%3A00%3A00Z&until=2026-11-12T00%3A00%3A00Z&limit=100",
+          "date": "4 publications reçues · réponse non plafonnée"
+        },
+        {
+          "title": "Bluesky · 2026-11-12 au 2026-11-19 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22sleep+stories%22&sort=latest&since=2026-11-12T00%3A00%3A00Z&until=2026-11-19T00%3A00%3A00Z&limit=100",
+          "date": "7 publications reçues · réponse non plafonnée"
+        },
+        {
+          "title": "Bluesky · 2026-11-19 au 2026-11-26 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22sleep+stories%22&sort=latest&since=2026-11-19T00%3A00%3A00Z&until=2026-11-26T00%3A00%3A00Z&limit=100",
+          "date": "11 publications reçues · réponse non plafonnée"
+        },
+        {
+          "title": "Bluesky · 2026-11-26 au 2026-12-03 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22sleep+stories%22&sort=latest&since=2026-11-26T00%3A00%3A00Z&until=2026-12-03T00%3A00%3A00Z&limit=100",
+          "date": "15 publications reçues · réponse non plafonnée"
+        },
+        {
+          "title": "Wikimedia · Sleep",
+          "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Sleep/daily/2023120200/2026120100",
+          "date": "2026-12-03T16:01:14.162788+00:00"
+        },
+        {
+          "title": "Mastodon · #sleepstories",
+          "url": "https://mastodon.social/tags/sleepstories",
+          "date": "Historique renvoyé par mastodon.social"
+        },
+        {
+          "title": "sunnydasis.bsky.social · If you like listening to sleep stories to sleep 😴 😴 🥱 😴 ✌🏻 \n\nyoutube.com/@halfpastwei...",
+          "url": "https://bsky.app/profile/sunnydasis.bsky.social/post/3n3p7gsrb5c22",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "breedy95.bsky.social · Also shoutout to the wonderful @retroblastpod.com as ever for making it into my top 5 podcasts again!",
+          "url": "https://bsky.app/profile/breedy95.bsky.social/post/3n3ovtuidhs2r",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "motherofbears.bsky.social · \"year of folklore and comfort\" and it shows that thumbnail of Arthur and Jack",
+          "url": "https://bsky.app/profile/motherofbears.bsky.social/post/3n3ofeiiiw22y",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "tcronin50.bsky.social · I listen to science based sleep stories at night and learned (while I was drifting off to sleep) that the mole",
+          "url": "https://bsky.app/profile/tcronin50.bsky.social/post/3n3kyepevhs2f",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "disabilitystor1.bsky.social · \"Adult sleep stories have become one of the most popular genres of writing over the past decade, with nearly h",
+          "url": "https://bsky.app/profile/disabilitystor1.bsky.social/post/3n3kh75bhnc2m",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "publicbooks.bsky.social · “I have been baptized in the disappointments of adulthood … . Maybe it is okay to escape in the solace of a st",
+          "url": "https://bsky.app/profile/publicbooks.bsky.social/post/3n3kh4ercfc27",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "neiu-cw.bsky.social · ",
+          "url": "https://bsky.app/profile/neiu-cw.bsky.social/post/3n3ka7dwcws2e",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "publicbooks.bsky.social · “When you try to make it across a dark room, you reach out your hand, feeling for a stable table or chair. Now",
+          "url": "https://bsky.app/profile/publicbooks.bsky.social/post/3n3hpcppfvl2l",
+          "date": "2026-11-29"
+        }
+      ],
+      "project": {
+        "format": "Capsule sociale ou entretien court",
+        "duration": "2 à 10 jours de fabrication, estimation",
+        "decision": "Proposer un test éditorial rapide avant que le signal ne retombe.",
+        "condition": "Hausse récente observée ; sa durée future reste incertaine."
+      },
+      "proposal": null,
+      "comparison": null,
+      "caution": "Échantillon de recherche, pas tout le réseau ni le public français. Intérêt ≠ achat, efficacité médicale ou demande de programme.",
+      "engine": {
+        "short": {
+          "eligible": true,
+          "reason": "Progression répartie entre plusieurs auteurs",
+          "score": 42,
+          "growth": 0.36363636363636354,
+          "acceleration": 0,
+          "active_days": 7,
+          "authors": 10,
+          "persistent_weeks": 4,
+          "vector": [
+            0.18181818181818177,
+            0,
+            1.0,
+            0.5
+          ],
+          "comparable": true,
+          "counts": [
+            4,
+            7,
+            11,
+            15
+          ]
+        },
+        "long": {
+          "eligible": false,
+          "growth": -0.17215171742057467,
+          "months": 36,
+          "reason": "Attention observée sur deux ans ; durée future inconnue",
+          "annual_recent": 288977,
+          "annual_prior": 349070
+        },
+        "mastodon": {
+          "prior": 0,
+          "recent": 0,
+          "growth": null,
+          "period": "3 jours clos contre 3 jours précédents"
+        },
+        "confirmations": 0,
+        "query": "\"sleep stories\"",
+        "updated": "2026-12-03T20:04:58.358821+00:00",
+        "source_dates": {
+          "bluesky": "2026-12-03T20:04:58.358821+00:00",
+          "mastodon": "2026-12-03T20:04:58.358821+00:00",
+          "wikimedia": "2026-12-03T20:04:58.358821+00:00",
+          "science": "2026-12-03T20:04:58.358821+00:00"
+        },
+        "stale": false
+      },
+      "score": 42,
+      "youtube": [],
+      "science_refs": [
+        {
+          "title": "Effect of neurofeedback-assisted mindfulness training on migraine severity, associated disability, sleep quality, and emotional distress: protocol for a randomized controlled trial.",
+          "url": "https://europepmc.org/article/MED/43005432",
+          "date": "2026-10-26",
+          "doi": "10.3389/fdgth.2026.1962535"
+        },
+        {
+          "title": "Between sound and sleep: a perspective on Sonic Sleep Aids.",
+          "url": "https://europepmc.org/article/MED/41056369",
+          "date": "2025-11-01",
+          "doi": "10.1093/sleep/zsaf275"
+        },
+        {
+          "title": "Handling Editor: Monica AndersenA global perspective of parent engagement with digital sleep health interventions for young children: A scoping review.",
+          "url": "https://europepmc.org/article/MED/41478062",
+          "date": "2025-12-13",
+          "doi": "10.1016/j.smrv.2025.102226"
+        }
+      ]
+    },
+    {
+      "id": "live-magnesium",
+      "axes": [
+        "consumption"
+      ],
+      "lane": "watch",
+      "title": "Magnésium glycinate",
+      "summary": "Progression ou diffusion insuffisante",
+      "badge": "+19% de publications indexées en 7 jours",
+      "observation": "4 semaines closes, requête identique ; comptes uniques et jours actifs vérifiés.",
+      "unit": "Publications Bluesky indexées reçues par semaine · requête précise, tous pays",
+      "series": [
+        {
+          "label": "2026-11-05",
+          "value": 29
+        },
+        {
+          "label": "2026-11-12",
+          "value": 35
+        },
+        {
+          "label": "2026-11-19",
+          "value": 26
+        },
+        {
+          "label": "2026-11-26",
+          "value": 31
+        }
+      ],
+      "sources": [
+        {
+          "title": "Bluesky · 2026-11-05 au 2026-11-12 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22magnesium+glycinate%22&sort=latest&since=2026-11-05T00%3A00%3A00Z&until=2026-11-12T00%3A00%3A00Z&limit=100",
+          "date": "29 publications reçues · réponse non plafonnée"
+        },
+        {
+          "title": "Bluesky · 2026-11-12 au 2026-11-19 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22magnesium+glycinate%22&sort=latest&since=2026-11-12T00%3A00%3A00Z&until=2026-11-19T00%3A00%3A00Z&limit=100",
+          "date": "35 publications reçues · réponse non plafonnée"
+        },
+        {
+          "title": "Bluesky · 2026-11-19 au 2026-11-26 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22magnesium+glycinate%22&sort=latest&since=2026-11-19T00%3A00%3A00Z&until=2026-11-26T00%3A00%3A00Z&limit=100",
+          "date": "26 publications reçues · réponse non plafonnée"
+        },
+        {
+          "title": "Bluesky · 2026-11-26 au 2026-12-03 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22magnesium+glycinate%22&sort=latest&since=2026-11-26T00%3A00%3A00Z&until=2026-12-03T00%3A00%3A00Z&limit=100",
+          "date": "31 publications reçues · réponse non plafonnée"
+        },
+        {
+          "title": "Wikimedia · Magnesium_glycinate",
+          "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Magnesium_glycinate/daily/2023120200/2026120100",
+          "date": "2026-12-03T16:01:21.985506+00:00"
+        },
+        {
+          "title": "Mastodon · #magnesium",
+          "url": "https://mastodon.social/tags/magnesium",
+          "date": "Historique renvoyé par mastodon.social"
+        },
+        {
+          "title": "glitchdeals.bsky.social · 90 Count New Chapter Magnesium Glycinate 325mg + Ashwagandha Tablets + Coupon only $15.18 (Reg $30.97) or $13.",
+          "url": "https://bsky.app/profile/glitchdeals.bsky.social/post/3n3pvei2cfl2y",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "katie.bzky.team · generally speaking i believe magnesium glycinate is recommended as organic salts are absorbed better, whereas ",
+          "url": "https://bsky.app/profile/katie.bzky.team/post/3n3pr3n5zpm2y",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "suzuraune.bsky.social · Same. I'm using magnesium glycinate to help with sleep, but I think I need a stronger dose.",
+          "url": "https://bsky.app/profile/suzuraune.bsky.social/post/3n3pkxzvx422b",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "pjdmusic.bsky.social · $80 for this",
+          "url": "https://bsky.app/profile/pjdmusic.bsky.social/post/3n3pdehs3g22z",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "zenhaus.bsky.social · 🌙 An evening wind-down set, in one capsule:\n\nMagnesium glycinate 25 mg + magnesium taurate 15 mg + GABA 30 mg ",
+          "url": "https://bsky.app/profile/zenhaus.bsky.social/post/3n3pb2mwo6t2p",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "fycdeals.bsky.social · Originally $19.99\nMagnesium Glycinate Gummies\n\nCopy / use this code `ASJHGJLJ` at checkout\n\nFinal Price $9.xx\n",
+          "url": "https://bsky.app/profile/fycdeals.bsky.social/post/3n3p4pr6eyo2m",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "fitnessfreakusa.bsky.social · buy-quiet-nerve-today-nerve-health.blogspot.com",
+          "url": "https://bsky.app/profile/fitnessfreakusa.bsky.social/post/3n3ol32gpck27",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "abcbtommi.bsky.social · I've recently tried magnesium glycinate or magnesium bisglycinate, both are good the latter is a little more e",
+          "url": "https://bsky.app/profile/abcbtommi.bsky.social/post/3n3ofsbwvtk2w",
+          "date": "2026-12-02"
+        }
+      ],
+      "project": {
+        "format": "Veille et vérification",
+        "duration": "Pas de calendrier de production recommandé",
+        "decision": "Attendre une progression vérifiable ou une seconde source concordante.",
+        "condition": "Un sujet populaire, scientifique ou ancien ne suffit pas à démontrer une nouvelle tendance."
+      },
+      "proposal": null,
+      "comparison": null,
+      "caution": "Échantillon de recherche, pas tout le réseau ni le public français. Intérêt ≠ achat, efficacité médicale ou demande de programme.",
+      "engine": {
+        "short": {
+          "eligible": false,
+          "reason": "Progression ou diffusion insuffisante",
+          "score": 57,
+          "growth": 0.1923076923076923,
+          "acceleration": 14,
+          "active_days": 7,
+          "authors": 27,
+          "persistent_weeks": 4,
+          "vector": [
+            0.09615384615384615,
+            0.5384615384615384,
+            1.0,
+            1
+          ],
+          "comparable": true,
+          "counts": [
+            29,
+            35,
+            26,
+            31
+          ]
+        },
+        "long": {
+          "eligible": false,
+          "growth": -0.5935059201472874,
+          "months": 36,
+          "reason": "Attention observée sur deux ans ; durée future inconnue",
+          "annual_recent": 173099,
+          "annual_prior": 425834
+        },
+        "mastodon": {
+          "prior": 0,
+          "recent": 0,
+          "growth": null,
+          "period": "3 jours clos contre 3 jours précédents"
+        },
+        "confirmations": 0,
+        "query": "\"magnesium glycinate\"",
+        "updated": "2026-12-03T20:04:58.358821+00:00",
+        "source_dates": {
+          "bluesky": "2026-12-03T20:04:58.358821+00:00",
+          "mastodon": "2026-12-03T20:04:58.358821+00:00",
+          "wikimedia": "2026-12-03T20:04:58.358821+00:00",
+          "science": "2026-12-03T20:04:58.358821+00:00"
+        },
+        "stale": false
+      },
+      "score": 57,
+      "youtube": [],
+      "science_refs": [
+        {
+          "title": "Magnesium glycinate-controlled isothermal assembly of DNA-functionalized nanoparticle superlattice.",
+          "url": "https://europepmc.org/article/MED/43075674",
+          "date": "2026-11-24",
+          "doi": "10.1039/d6cc05586a"
+        },
+        {
+          "title": "Efficacy and safety of magnesium glycinate as add on therapy in hypomagnesemic asthma and chronic obstructive pulmonary disease patients: A randomised controlled study assessing inflammatory biomarkers.",
+          "url": "https://europepmc.org/article/MED/42633850",
+          "date": "2026-08-23",
+          "doi": "10.1016/j.pupt.2026.102440"
+        },
+        {
+          "title": "Hypomagnesemia from malabsorption and renal magnesium wasting treated with high-dose magnesium glycinate: A case report.",
+          "url": "https://europepmc.org/article/MED/42567449",
+          "date": "2026-08-07",
+          "doi": "10.1016/j.japh.2026.103496"
+        }
+      ]
+    },
+    {
+      "id": "live-breathwork",
+      "axes": [
+        "content"
+      ],
+      "lane": "watch",
+      "title": "Respiration guidée",
+      "summary": "Progression ou diffusion insuffisante",
+      "badge": "+8% de publications indexées en 7 jours",
+      "observation": "4 semaines closes, requête identique ; comptes uniques et jours actifs vérifiés.",
+      "unit": "Publications Bluesky indexées reçues par semaine · requête précise, tous pays",
+      "series": [
+        {
+          "label": "2026-11-05",
+          "value": 75
+        },
+        {
+          "label": "2026-11-12",
+          "value": 62
+        },
+        {
+          "label": "2026-11-19",
+          "value": 72
+        },
+        {
+          "label": "2026-11-26",
+          "value": 78
+        }
+      ],
+      "sources": [
+        {
+          "title": "Bluesky · 2026-11-05 au 2026-11-12 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=breathwork&sort=latest&since=2026-11-05T00%3A00%3A00Z&until=2026-11-12T00%3A00%3A00Z&limit=100",
+          "date": "75 publications reçues · réponse non plafonnée"
+        },
+        {
+          "title": "Bluesky · 2026-11-12 au 2026-11-19 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=breathwork&sort=latest&since=2026-11-12T00%3A00%3A00Z&until=2026-11-19T00%3A00%3A00Z&limit=100",
+          "date": "62 publications reçues · réponse non plafonnée"
+        },
+        {
+          "title": "Bluesky · 2026-11-19 au 2026-11-26 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=breathwork&sort=latest&since=2026-11-19T00%3A00%3A00Z&until=2026-11-26T00%3A00%3A00Z&limit=100",
+          "date": "72 publications reçues · réponse non plafonnée"
+        },
+        {
+          "title": "Bluesky · 2026-11-26 au 2026-12-03 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=breathwork&sort=latest&since=2026-11-26T00%3A00%3A00Z&until=2026-12-03T00%3A00%3A00Z&limit=100",
+          "date": "78 publications reçues · réponse non plafonnée"
+        },
+        {
+          "title": "Wikimedia · Breathwork",
+          "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Breathwork/daily/2023120200/2026120100",
+          "date": "2026-12-03T16:01:18.290565+00:00"
+        },
+        {
+          "title": "Mastodon · #breathwork",
+          "url": "https://mastodon.social/tags/breathwork",
+          "date": "Historique renvoyé par mastodon.social"
+        },
+        {
+          "title": "humanisingmen.bsky.social · Locked Up Living Emily Wisdom (Audio); Can Wealth and Wellbeing Coexist? @lockedupliving",
+          "url": "https://bsky.app/profile/humanisingmen.bsky.social/post/3n3pw7ejxdo2s",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "stopthestigma.bsky.social · Locked Up Living Emily Wisdom (Audio); Can Wealth and Wellbeing Coexist? @lockedupliving",
+          "url": "https://bsky.app/profile/stopthestigma.bsky.social/post/3n3pgtdkrrn2d",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "tydavis0399.bsky.social · 5/5\n#Breathwork #Recovery #HumanPerformance #StressManagement #MenOver40 #HealthyAging",
+          "url": "https://bsky.app/profile/tydavis0399.bsky.social/post/3n3pgfegfx42d",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "mindbodysymphony.bsky.social · 🧘‍♀️🌿 Did you know breathing patterns can influence back pain and spinal movement? Explore the connection betw",
+          "url": "https://bsky.app/profile/mindbodysymphony.bsky.social/post/3n3ogtykkss22",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "holder.cloud · What to ask on a breathwork registration form, and why each question is there. Contact details, experience, he",
+          "url": "https://bsky.app/profile/holder.cloud/post/3n3ofrsepsw2x",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "nwgl-news.bsky.social · Brent Cross Town 全新 sauna garden：Slomo 帶來桑拿、冷水 plunge pool、breathwork 及冥想，由 Rob and Josie da Bank 打造節慶式身心健康空間。",
+          "url": "https://bsky.app/profile/nwgl-news.bsky.social/post/3n3oc46fughhg",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "humanisingmen.bsky.social · Locked Up Living Emily Wisdom (Video); Can Wealth and Wellbeing Coexist? @lockedupliving",
+          "url": "https://bsky.app/profile/humanisingmen.bsky.social/post/3n3oaxnmkyp2o",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "stopthestigma.bsky.social · Locked Up Living Emily Wisdom (Video); Can Wealth and Wellbeing Coexist? @lockedupliving",
+          "url": "https://bsky.app/profile/stopthestigma.bsky.social/post/3n3o6mpay7i2z",
+          "date": "2026-12-02"
+        }
+      ],
+      "project": {
+        "format": "Veille et vérification",
+        "duration": "Pas de calendrier de production recommandé",
+        "decision": "Attendre une progression vérifiable ou une seconde source concordante.",
+        "condition": "Un sujet populaire, scientifique ou ancien ne suffit pas à démontrer une nouvelle tendance."
+      },
+      "proposal": null,
+      "comparison": null,
+      "caution": "Échantillon de recherche, pas tout le réseau ni le public français. Intérêt ≠ achat, efficacité médicale ou demande de programme.",
+      "engine": {
+        "short": {
+          "eligible": false,
+          "reason": "Progression ou diffusion insuffisante",
+          "score": 47,
+          "growth": 0.08333333333333326,
+          "acceleration": -4,
+          "active_days": 7,
+          "authors": 57,
+          "persistent_weeks": 4,
+          "vector": [
+            0.04166666666666663,
+            0,
+            1.0,
+            1
+          ],
+          "comparable": true,
+          "counts": [
+            75,
+            62,
+            72,
+            78
+          ]
+        },
+        "long": {
+          "eligible": false,
+          "growth": -0.3879042572629271,
+          "months": 36,
+          "reason": "Attention observée sur deux ans ; durée future inconnue",
+          "annual_recent": 3350,
+          "annual_prior": 5473
+        },
+        "mastodon": {
+          "prior": 0,
+          "recent": 2,
+          "growth": null,
+          "period": "3 jours clos contre 3 jours précédents"
+        },
+        "confirmations": 0,
+        "query": "breathwork",
+        "updated": "2026-12-03T20:04:58.358821+00:00",
+        "source_dates": {
+          "bluesky": "2026-12-03T20:04:58.358821+00:00",
+          "mastodon": "2026-12-03T20:04:58.358821+00:00",
+          "wikimedia": "2026-12-03T20:04:58.358821+00:00",
+          "science": "2026-12-03T20:04:58.358821+00:00"
+        },
+        "stale": false
+      },
+      "score": 47,
+      "youtube": [],
+      "science_refs": [
+        {
+          "title": "Informed Consent for Breath-Induced Altered States of Consciousness: A Community Case Study on the Participatory Development of a Breathwork Safety Disclaimer",
+          "url": "https://europepmc.org/article/PPR/PPR1380467",
+          "date": "2026-11-28",
+          "doi": "10.31234/osf.io/9q65n_v1"
+        },
+        {
+          "title": "From Mindfulness-based to Breathwork-based Stress Reduction: Towards a standardised framework in breathwork",
+          "url": "https://europepmc.org/article/PPR/PPR1373430",
+          "date": "2026-11-20",
+          "doi": "10.31234/osf.io/qs7tv"
+        },
+        {
+          "title": "From Mindfulness-based to Breathwork-based Stress Reduction: Towards a standardised framework in breathwork",
+          "url": "https://europepmc.org/article/PPR/PPR1373431",
+          "date": "2026-11-20",
+          "doi": "10.31234/osf.io/qs7tv_v1"
+        }
+      ]
+    },
+    {
+      "id": "live-peptides",
+      "axes": [
+        "consumption"
+      ],
+      "lane": "watch",
+      "title": "Peptides BPC-157",
+      "summary": "Progression ou diffusion insuffisante",
+      "badge": "-37% de publications indexées en 7 jours",
+      "observation": "4 semaines closes, requête identique ; comptes uniques et jours actifs vérifiés.",
+      "unit": "Publications Bluesky indexées reçues par semaine · requête précise, tous pays",
+      "series": [
+        {
+          "label": "2026-11-05",
+          "value": 25
+        },
+        {
+          "label": "2026-11-12",
+          "value": 29
+        },
+        {
+          "label": "2026-11-19",
+          "value": 52
+        },
+        {
+          "label": "2026-11-26",
+          "value": 33
+        }
+      ],
+      "sources": [
+        {
+          "title": "Bluesky · 2026-11-05 au 2026-11-12 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22BPC-157%22&sort=latest&since=2026-11-05T00%3A00%3A00Z&until=2026-11-12T00%3A00%3A00Z&limit=100",
+          "date": "25 publications reçues · réponse non plafonnée"
+        },
+        {
+          "title": "Bluesky · 2026-11-12 au 2026-11-19 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22BPC-157%22&sort=latest&since=2026-11-12T00%3A00%3A00Z&until=2026-11-19T00%3A00%3A00Z&limit=100",
+          "date": "29 publications reçues · réponse non plafonnée"
+        },
+        {
+          "title": "Bluesky · 2026-11-19 au 2026-11-26 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22BPC-157%22&sort=latest&since=2026-11-19T00%3A00%3A00Z&until=2026-11-26T00%3A00%3A00Z&limit=100",
+          "date": "52 publications reçues · réponse non plafonnée"
+        },
+        {
+          "title": "Bluesky · 2026-11-26 au 2026-12-03 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22BPC-157%22&sort=latest&since=2026-11-26T00%3A00%3A00Z&until=2026-12-03T00%3A00%3A00Z&limit=100",
+          "date": "33 publications reçues · réponse non plafonnée"
+        },
+        {
+          "title": "Wikimedia · BPC-157",
+          "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/BPC-157/daily/2023120200/2026120100",
+          "date": "2026-12-03T16:05:48.741182+00:00"
+        },
+        {
+          "title": "Mastodon · #bpc157",
+          "url": "https://mastodon.social/tags/bpc157",
+          "date": "Historique renvoyé par mastodon.social"
+        },
+        {
+          "title": "popularpeptides.bsky.social · Hit snooze one too many times. Got fired by my golden retriever. No two weeks' notice. 🐕🛏️\n\nSleep questions? P",
+          "url": "https://bsky.app/profile/popularpeptides.bsky.social/post/3n3plb7hduh2s",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "chainwell.bio · Specs and pricing (FOUNDING15 applied): https://chainwell.bio/p/bpc-157?utm_source=bluesky&utm_medium=social&u",
+          "url": "https://bsky.app/profile/chainwell.bio/post/3n3padpl2qo2a",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "chainwell.bio · BPC-157: Pentadecapeptide · 15 aa.\n\nSequence: Gly-Glu-Pro-Pro-Pro-Gly-Lys-Pro-Ala-Asp-Asp-Ala-Gly-Leu-Val\n\nNew",
+          "url": "https://bsky.app/profile/chainwell.bio/post/3n3padpeep72x",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "peptidescanada.bsky.social · Accelerate physical recovery and mobility! Buy BPC-157 (10mg) for lab-tested, pharmaceutical-grade muscle repa",
+          "url": "https://bsky.app/profile/peptidescanada.bsky.social/post/3n3okhg5qvs2k",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "peptidelowdown.bsky.social · The \"Wolverine stack\" (BPC-157 + TB-500): we found no published controlled human study of the pair. One rat st",
+          "url": "https://bsky.app/profile/peptidelowdown.bsky.social/post/3n3ogtvngds2q",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "pressreleasecc.com · BPC-157 and TB-500 in Laboratory Research: Product Documentation and Handling Considerations",
+          "url": "https://bsky.app/profile/pressreleasecc.com/post/3n3nyrha6zm2x",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "popularpeptides.bsky.social · Canadian Peptide Myth Index, Dec 2026: 10 of November's loudest claims, 0 = real evidence, 10 = pure hype. Str",
+          "url": "https://bsky.app/profile/popularpeptides.bsky.social/post/3n3niazhzgw2z",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "chainwell.bio · A CAS Registry Number is a unique ID for one chemical substance. BPC-157 is 137525-51-0. It's the quickest way",
+          "url": "https://bsky.app/profile/chainwell.bio/post/3n3nan6xj7s2f",
+          "date": "2026-12-01"
+        }
+      ],
+      "project": {
+        "format": "Veille et vérification",
+        "duration": "Pas de calendrier de production recommandé",
+        "decision": "Attendre une progression vérifiable ou une seconde source concordante.",
+        "condition": "Un sujet populaire, scientifique ou ancien ne suffit pas à démontrer une nouvelle tendance."
+      },
+      "proposal": null,
+      "comparison": null,
+      "caution": "Échantillon de recherche, pas tout le réseau ni le public français. Intérêt ≠ achat, efficacité médicale ou demande de programme.",
+      "engine": {
+        "short": {
+          "eligible": false,
+          "reason": "Progression ou diffusion insuffisante",
+          "score": 42,
+          "growth": -0.3653846153846154,
+          "acceleration": -42,
+          "active_days": 7,
+          "authors": 17,
+          "persistent_weeks": 4,
+          "vector": [
+            0,
+            0,
+            1.0,
+            0.85
+          ],
+          "comparable": true,
+          "counts": [
+            25,
+            29,
+            52,
+            33
+          ]
+        },
+        "long": {
+          "eligible": false,
+          "growth": -0.1274771247872829,
+          "months": 36,
+          "reason": "Attention observée sur deux ans ; durée future inconnue",
+          "annual_recent": 301995,
+          "annual_prior": 346117
+        },
+        "mastodon": {
+          "prior": 0,
+          "recent": 0,
+          "growth": null,
+          "period": "3 jours clos contre 3 jours précédents"
+        },
+        "confirmations": 0,
+        "query": "\"BPC-157\"",
+        "updated": "2026-12-03T20:04:58.358821+00:00",
+        "source_dates": {
+          "bluesky": "2026-12-03T20:04:58.358821+00:00",
+          "mastodon": "2026-12-03T20:04:58.358821+00:00",
+          "wikimedia": "2026-12-03T20:04:58.358821+00:00",
+          "science": "2026-12-03T20:04:58.358821+00:00"
+        },
+        "stale": false
+      },
+      "score": 42,
+      "youtube": [],
+      "science_refs": [
+        {
+          "title": "Chatbots and Social Media-Embedded AI Assistants Provide Inconsistent Information on the Use of Unregulated Peptides Marketed for Musculoskeletal Recovery.",
+          "url": "https://europepmc.org/article/MED/43065586",
+          "date": "2026-11-19",
+          "doi": "10.1177/15563316261503920"
+        },
+        {
+          "title": "Rising documented use of unapproved BPC-157 and associated patient-reported outcomes curated from clinical notes.",
+          "url": "https://europepmc.org/article/MED/43122278",
+          "date": "2026-11-05",
+          "doi": "10.1093/biomethods/bpag061"
+        },
+        {
+          "title": "Patients Use Google to Ask Questions About the Structure, Function, and Risks of Peptide Use in Orthopaedic Surgery.",
+          "url": "https://europepmc.org/article/MED/43006127",
+          "date": "2026-11-09",
+          "doi": "10.1002/ars2.70084"
+        }
+      ]
+    },
+    {
+      "id": "live-nervous-system",
+      "axes": [
+        "content"
+      ],
+      "lane": "watch",
+      "title": "Réguler son système nerveux",
+      "summary": "Progression ou diffusion insuffisante",
+      "badge": "-36% de publications indexées en 7 jours",
+      "observation": "4 semaines closes, requête identique ; comptes uniques et jours actifs vérifiés.",
+      "unit": "Publications Bluesky indexées reçues par semaine · requête précise, tous pays",
+      "series": [
+        {
+          "label": "2026-11-05",
+          "value": 35
+        },
+        {
+          "label": "2026-11-12",
+          "value": 18
+        },
+        {
+          "label": "2026-11-19",
+          "value": 25
+        },
+        {
+          "label": "2026-11-26",
+          "value": 16
+        }
+      ],
+      "sources": [
+        {
+          "title": "Bluesky · 2026-11-05 au 2026-11-12 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22nervous+system+regulation%22&sort=latest&since=2026-11-05T00%3A00%3A00Z&until=2026-11-12T00%3A00%3A00Z&limit=100",
+          "date": "35 publications reçues · réponse non plafonnée"
+        },
+        {
+          "title": "Bluesky · 2026-11-12 au 2026-11-19 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22nervous+system+regulation%22&sort=latest&since=2026-11-12T00%3A00%3A00Z&until=2026-11-19T00%3A00%3A00Z&limit=100",
+          "date": "18 publications reçues · réponse non plafonnée"
+        },
+        {
+          "title": "Bluesky · 2026-11-19 au 2026-11-26 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22nervous+system+regulation%22&sort=latest&since=2026-11-19T00%3A00%3A00Z&until=2026-11-26T00%3A00%3A00Z&limit=100",
+          "date": "25 publications reçues · réponse non plafonnée"
+        },
+        {
+          "title": "Bluesky · 2026-11-26 au 2026-12-03 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22nervous+system+regulation%22&sort=latest&since=2026-11-26T00%3A00%3A00Z&until=2026-12-03T00%3A00%3A00Z&limit=100",
+          "date": "16 publications reçues · réponse non plafonnée"
+        },
+        {
+          "title": "Wikimedia · Autonomic_nervous_system",
+          "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Autonomic_nervous_system/daily/2023120200/2026120100",
+          "date": "2026-12-03T16:01:17.607746+00:00"
+        },
+        {
+          "title": "Mastodon · #nervoussystem",
+          "url": "https://mastodon.social/tags/nervoussystem",
+          "date": "Historique renvoyé par mastodon.social"
+        },
+        {
+          "title": "esl-supportline.bsky.social · Regulated doesn't mean calm all the time. It means you can come back.\n\nA regulated day still has stress in it.",
+          "url": "https://bsky.app/profile/esl-supportline.bsky.social/post/3n3nj2mjyak22",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "mindfullinked.bsky.social · Talking it out helps. Replaying it on loop keeps your body in the stress of it. Tell it once, then ask what yo",
+          "url": "https://bsky.app/profile/mindfullinked.bsky.social/post/3n3n7iuftr32h",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "achronicvoice.com · \" #Kids with strong [ #ExecutionFunction ] can picture the fruits of their labor before they begin. Many #chil",
+          "url": "https://bsky.app/profile/achronicvoice.com/post/3n3ljdd4yvv27",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "mindfullinked.bsky.social · Your working memory can only hold a few things at once. Past that, things slip, not because you're careless bu",
+          "url": "https://bsky.app/profile/mindfullinked.bsky.social/post/3n3krwvvl2u2n",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "healingwolf.bsky.social · For a limited time, single sessions at healingwolfcoaching.com have dropped below $100 so head to healingwolfc",
+          "url": "https://bsky.app/profile/healingwolf.bsky.social/post/3n3k4weyg4c2u",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "mindfullinked.bsky.social · Scrolling till midnight. A show you won’t remember. You wake up just as tired.\nThat’s numbness: your system du",
+          "url": "https://bsky.app/profile/mindfullinked.bsky.social/post/3n3hwvathkc25",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "blue-bunny-bun.bsky.social · i should be in a straight jacket because i have an addiction to being hugged and snuggled and cuddled and it i",
+          "url": "https://bsky.app/profile/blue-bunny-bun.bsky.social/post/3n3ebdlczsc2u",
+          "date": "2026-11-28"
+        },
+        {
+          "title": "ritudahiya.bsky.social · Relief Isn't the Same as Rewiring\n\nNervous system regulation brings relief, but relief alone isn't the same as",
+          "url": "https://bsky.app/profile/ritudahiya.bsky.social/post/3n3dtwdu2mc2m",
+          "date": "2026-11-28"
+        }
+      ],
+      "project": {
+        "format": "Veille et vérification",
+        "duration": "Pas de calendrier de production recommandé",
+        "decision": "Attendre une progression vérifiable ou une seconde source concordante.",
+        "condition": "Un sujet populaire, scientifique ou ancien ne suffit pas à démontrer une nouvelle tendance."
+      },
+      "proposal": null,
+      "comparison": null,
+      "caution": "Échantillon de recherche, pas tout le réseau ni le public français. Intérêt ≠ achat, efficacité médicale ou demande de programme.",
+      "engine": {
+        "short": {
+          "eligible": false,
+          "reason": "Progression ou diffusion insuffisante",
+          "score": 36,
+          "growth": -0.36,
+          "acceleration": -16,
+          "active_days": 7,
+          "authors": 11,
+          "persistent_weeks": 4,
+          "vector": [
+            0,
+            0,
+            1.0,
+            0.55
+          ],
+          "comparable": true,
+          "counts": [
+            35,
+            18,
+            25,
+            16
+          ]
+        },
+        "long": {
+          "eligible": false,
+          "growth": -0.3469029353687736,
+          "months": 36,
+          "reason": "Attention observée sur deux ans ; durée future inconnue",
+          "annual_recent": 152474,
+          "annual_prior": 233463
+        },
+        "mastodon": {
+          "prior": 4,
+          "recent": 1,
+          "growth": -0.75,
+          "period": "3 jours clos contre 3 jours précédents"
+        },
+        "confirmations": 0,
+        "query": "\"nervous system regulation\"",
+        "updated": "2026-12-03T20:04:58.358821+00:00",
+        "source_dates": {
+          "bluesky": "2026-12-03T20:04:58.358821+00:00",
+          "mastodon": "2026-12-03T20:04:58.358821+00:00",
+          "wikimedia": "2026-12-03T20:04:58.358821+00:00",
+          "science": "2026-12-03T20:04:58.358821+00:00"
+        },
+        "stale": false
+      },
+      "score": 36,
+      "youtube": [],
+      "science_refs": [
+        {
+          "title": "Utilising Continuous HRV Biofeedback Data for Autonomic Nervous System Regulation in ME/CFS Relapse Management",
+          "url": "https://europepmc.org/article/PPR/PPR1369732",
+          "date": "2026-11-17",
+          "doi": "10.21203/rs.3.rs-11448504/v3"
+        },
+        {
+          "title": "Autonomic Nervous System Regulation in Women: Electrophysiological Signatures of Stress Reactivity across the Female Lifespan.",
+          "url": "https://europepmc.org/article/MED/43122963",
+          "date": "2026-12-01",
+          "doi": "10.1159/000553294"
+        },
+        {
+          "title": "Effects of External Trigeminal Nerve Stimulation on Neurocognitive Functioning in Children and Adolescents With ADHD: A Phase 2b Multicenter Randomized Controlled Trial.",
+          "url": "https://europepmc.org/article/MED/42946688",
+          "date": "2026-10-28",
+          "doi": "10.1176/appi.ajp.20260002"
+        }
+      ]
+    },
+    {
+      "id": "live-asmr",
+      "axes": [
+        "content"
+      ],
+      "lane": "watch",
+      "title": "ASMR",
+      "summary": "Échantillon plafonné : croissance non comparable",
+      "badge": "Échantillon plafonné : croissance non comparable",
+      "observation": "4 semaines closes, requête identique ; comptes uniques et jours actifs vérifiés.",
+      "unit": "Publications Bluesky indexées reçues par semaine · requête précise, tous pays",
+      "series": [
+        {
+          "label": "2026-11-05",
+          "value": 90
+        },
+        {
+          "label": "2026-11-12",
+          "value": 87
+        },
+        {
+          "label": "2026-11-19",
+          "value": 95
+        },
+        {
+          "label": "2026-11-26",
+          "value": 93
+        }
+      ],
+      "sources": [
+        {
+          "title": "Bluesky · 2026-11-05 au 2026-11-12 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=ASMR&sort=latest&since=2026-11-05T00%3A00%3A00Z&until=2026-11-12T00%3A00%3A00Z&limit=100",
+          "date": "90 publications reçues · plafond atteint"
+        },
+        {
+          "title": "Bluesky · 2026-11-12 au 2026-11-19 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=ASMR&sort=latest&since=2026-11-12T00%3A00%3A00Z&until=2026-11-19T00%3A00%3A00Z&limit=100",
+          "date": "87 publications reçues · plafond atteint"
+        },
+        {
+          "title": "Bluesky · 2026-11-19 au 2026-11-26 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=ASMR&sort=latest&since=2026-11-19T00%3A00%3A00Z&until=2026-11-26T00%3A00%3A00Z&limit=100",
+          "date": "95 publications reçues · plafond atteint"
+        },
+        {
+          "title": "Bluesky · 2026-11-26 au 2026-12-03 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=ASMR&sort=latest&since=2026-11-26T00%3A00%3A00Z&until=2026-12-03T00%3A00%3A00Z&limit=100",
+          "date": "93 publications reçues · plafond atteint"
+        },
+        {
+          "title": "Wikimedia · ASMR",
+          "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/ASMR/daily/2023120200/2026120100",
+          "date": "2026-12-03T16:01:18.584282+00:00"
+        },
+        {
+          "title": "Mastodon · #asmr",
+          "url": "https://mastodon.social/tags/asmr",
+          "date": "Historique renvoyé par mastodon.social"
+        },
+        {
+          "title": "razledazlee.bsky.social · Sal does asmr 😲, ngl kinda interesting",
+          "url": "https://bsky.app/profile/razledazlee.bsky.social/post/3n3pxpjcymk2j",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "vivanloslocos.eurosky.social · Yo lo dejé de usar hace tiempo, en el momento que ya no podía usarlo en marinero.\n\nIgualmente, como no he enco",
+          "url": "https://bsky.app/profile/vivanloslocos.eurosky.social/post/3n3pxjpxzm22i",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "simi0o0.bsky.social · ✨The Dynamic ASMR Duo cause eepies!\n\nJoin us every Wednesday🫶🏻over 2+ yrs of Dynamic ASMR Duo Collabs with Man",
+          "url": "https://bsky.app/profile/simi0o0.bsky.social/post/3n3pwpjhb622r",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "iamkylex.bsky.social · What a day",
+          "url": "https://bsky.app/profile/iamkylex.bsky.social/post/3n3pwpeqf222q",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "paryemate.mastodon.social.ap.brid.gy · Does @potterybyosa have an ASMR channel yet? That Coil Building #Pottery with Micaceous #Clay video is better ",
+          "url": "https://bsky.app/profile/paryemate.mastodon.social.ap.brid.gy/post/3n3pwn7qhiyj2",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "doujinsaleradar-en.bsky.social · 🔻 All-time low · 90% OFF ¥165 (was ¥1,650)\n“Aoba Kaise wants to be yours and yours alone.”\nVoice / ASMR by うるり",
+          "url": "https://bsky.app/profile/doujinsaleradar-en.bsky.social/post/3n3pwmwayiv2r",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "neontetras.bsky.social · \"perfect...chinese baby asmr\"",
+          "url": "https://bsky.app/profile/neontetras.bsky.social/post/3n3pwkfkk4c24",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "candibaja.bsky.social · Getting fucking degraded loser.\n\nyoutu.be/xPXSevE0vDs\n\n#vtuber",
+          "url": "https://bsky.app/profile/candibaja.bsky.social/post/3n3pwbmtruk2h",
+          "date": "2026-12-02"
+        }
+      ],
+      "project": {
+        "format": "Veille et vérification",
+        "duration": "Pas de calendrier de production recommandé",
+        "decision": "Attendre une progression vérifiable ou une seconde source concordante.",
+        "condition": "Un sujet populaire, scientifique ou ancien ne suffit pas à démontrer une nouvelle tendance."
+      },
+      "proposal": null,
+      "comparison": null,
+      "caution": "Échantillon de recherche, pas tout le réseau ni le public français. Intérêt ≠ achat, efficacité médicale ou demande de programme.",
+      "engine": {
+        "short": {
+          "eligible": false,
+          "reason": "Échantillon plafonné : croissance non comparable",
+          "score": null,
+          "growth": -0.021052631578947323,
+          "acceleration": -10,
+          "active_days": 1,
+          "authors": 74,
+          "persistent_weeks": 4,
+          "vector": [
+            0,
+            0,
+            0.14285714285714285,
+            1
+          ],
+          "comparable": false,
+          "counts": [
+            90,
+            87,
+            95,
+            93
+          ]
+        },
+        "long": {
+          "eligible": false,
+          "growth": -0.3409816289470814,
+          "months": 36,
+          "reason": "Attention observée sur deux ans ; durée future inconnue",
+          "annual_recent": 513517,
+          "annual_prior": 779215
+        },
+        "mastodon": {
+          "prior": 32,
+          "recent": 46,
+          "growth": 0.4375,
+          "period": "3 jours clos contre 3 jours précédents"
+        },
+        "confirmations": 1,
+        "query": "ASMR",
+        "updated": "2026-12-03T20:04:58.358821+00:00",
+        "source_dates": {
+          "bluesky": "2026-12-03T20:04:58.358821+00:00",
+          "mastodon": "2026-12-03T20:04:58.358821+00:00",
+          "wikimedia": "2026-12-03T20:04:58.358821+00:00",
+          "science": "2026-12-03T20:04:58.358821+00:00"
+        },
+        "stale": false
+      },
+      "score": null,
+      "youtube": [],
+      "science_refs": [
+        {
+          "title": "Functional Brain Connectivity During ASMR Trigger and White-Noise Listening in Older and Young Adults.",
+          "url": "https://europepmc.org/article/MED/43088295",
+          "date": "2026-10-29",
+          "doi": "10.3390/brainsci16111181"
+        },
+        {
+          "title": "Burden and temporal trends of four major road traffic injuries in Asia-Pacific, 1990-2023: A GBD-based study.",
+          "url": "https://europepmc.org/article/MED/42969862",
+          "date": "2026-11-02",
+          "doi": "10.1080/15389588.2026.2750857"
+        },
+        {
+          "title": "Primary, atrial secondary, and ventricular secondary mitral regurgitation in the general population.",
+          "url": "https://europepmc.org/article/MED/42944773",
+          "date": "2026-10-27",
+          "doi": "10.1007/s00392-026-03046-7"
+        }
+      ]
+    },
+    {
+      "id": "talent-b017e5f2130a",
+      "axes": [
+        "talents"
+      ],
+      "lane": "watch",
+      "title": "Alissa Morgan",
+      "summary": "Créateur déclaré dans sa biographie publique. Adéquation bien-être à vérifier sur ses créations.",
+      "badge": "10,614 abonnés · premier repérage",
+      "unit": "Abonnés Bluesky relevés quotidiennement",
+      "series": [
+        {
+          "label": "2026-12-03",
+          "value": 10614
+        }
+      ],
+      "observation": "1 relevés, 0 jours. Au moins 7 jours nécessaires pour qualifier une progression.",
+      "caution": "Une bio déclarative ne valide ni une expertise santé ni une qualité artistique. Revue humaine avant contact.",
+      "sources": [
+        {
+          "title": "yogagoddess.bsky.social",
+          "url": "https://bsky.app/profile/yogagoddess.bsky.social",
+          "date": "2026-12-03T20:07:00.210399+00:00"
+        }
+      ],
+      "project": {
+        "format": "Entretien ou test de collaboration",
+        "duration": "Test de 1 à 3 semaines, estimation",
+        "decision": "Examiner ses créations, puis contacter le talent après revue humaine.",
+        "condition": "L’audience ne prouve ni le talent artistique ni son adéquation à Mediawan."
+      },
+      "proposal": null,
+      "comparison": null,
+      "score": null,
+      "engine": {
+        "profile": {
+          "did": "did:plc:2ugqhr35ur2een2pu54e3g4s",
+          "handle": "yogagoddess.bsky.social",
+          "displayName": "Alissa Morgan",
+          "description": "Yogini, Curator, Collector, Critic, Writer.\n\nMy interests lie in well-being for not only myself, but for the world in which we live, the creatures with whom we share it, and yes that includes you.\n\nNo tolerance for fascists, MAGA or unkind people.\n\n",
+          "followersCount": 10614,
+          "postsCount": 253,
+          "url": "https://bsky.app/profile/yogagoddess.bsky.social",
+          "collected": "2026-12-03T20:07:00.210399+00:00"
+        },
+        "tracking_days": 0,
+        "updated": "2026-12-03T20:07:00.210399+00:00"
+      }
+    },
+    {
+      "id": "talent-a70c9ad88e9d",
+      "axes": [
+        "talents"
+      ],
+      "lane": "watch",
+      "title": "Andrea Grabovac MD",
+      "summary": "Créateur déclaré dans sa biographie publique. Adéquation bien-être à vérifier sur ses créations.",
+      "badge": "1,482 abonnés · premier repérage",
+      "unit": "Abonnés Bluesky relevés quotidiennement",
+      "series": [
+        {
+          "label": "2026-12-03",
+          "value": 1482
+        }
+      ],
+      "observation": "1 relevés, 0 jours. Au moins 7 jours nécessaires pour qualifier une progression.",
+      "caution": "Une bio déclarative ne valide ni une expertise santé ni une qualité artistique. Revue humaine avant contact.",
+      "sources": [
+        {
+          "title": "meditationmama.bsky.social",
+          "url": "https://bsky.app/profile/meditationmama.bsky.social",
+          "date": "2026-12-03T20:06:59.828015+00:00"
+        }
+      ],
+      "project": {
+        "format": "Entretien ou test de collaboration",
+        "duration": "Test de 1 à 3 semaines, estimation",
+        "decision": "Examiner ses créations, puis contacter le talent après revue humaine.",
+        "condition": "L’audience ne prouve ni le talent artistique ni son adéquation à Mediawan."
+      },
+      "proposal": null,
+      "comparison": null,
+      "score": null,
+      "engine": {
+        "profile": {
+          "did": "did:plc:ijd5dgvfe6yke6kymxycyp73",
+          "handle": "meditationmama.bsky.social",
+          "displayName": "Andrea Grabovac MD",
+          "description": "Psychiatrist  |  MD Wellness  |  Author\nMindfulness-integrated CBT and Mindfulness Based CT Trainer \nViews Mine & Not Meditation Advice ; )  🪷 🙏🏼 ✨\nEquanimity Explorer \n\nPleased to share my new MiCBT workbook!   \nhttps://bit.ly/micbt-workbook",
+          "followersCount": 1482,
+          "postsCount": 20,
+          "url": "https://bsky.app/profile/meditationmama.bsky.social",
+          "collected": "2026-12-03T20:06:59.828015+00:00"
+        },
+        "tracking_days": 0,
+        "updated": "2026-12-03T20:06:59.828015+00:00"
+      }
+    },
+    {
+      "id": "live-cold-plunge",
+      "axes": [
+        "consumption"
+      ],
+      "lane": "watch",
+      "title": "Bains froids",
+      "summary": "Échantillon plafonné : croissance non comparable",
+      "badge": "Échantillon plafonné : croissance non comparable",
+      "observation": "4 semaines closes, requête identique ; comptes uniques et jours actifs vérifiés.",
+      "unit": "Publications Bluesky indexées reçues par semaine · requête précise, tous pays",
+      "series": [
+        {
+          "label": "2026-11-05",
+          "value": 51
+        },
+        {
+          "label": "2026-11-12",
+          "value": 54
+        },
+        {
+          "label": "2026-11-19",
+          "value": 59
+        },
+        {
+          "label": "2026-11-26",
+          "value": 85
+        }
+      ],
+      "sources": [
+        {
+          "title": "Bluesky · 2026-11-05 au 2026-11-12 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22cold+plunge%22&sort=latest&since=2026-11-05T00%3A00%3A00Z&until=2026-11-12T00%3A00%3A00Z&limit=100",
+          "date": "51 publications reçues · plafond atteint"
+        },
+        {
+          "title": "Bluesky · 2026-11-12 au 2026-11-19 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22cold+plunge%22&sort=latest&since=2026-11-12T00%3A00%3A00Z&until=2026-11-19T00%3A00%3A00Z&limit=100",
+          "date": "54 publications reçues · plafond atteint"
+        },
+        {
+          "title": "Bluesky · 2026-11-19 au 2026-11-26 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22cold+plunge%22&sort=latest&since=2026-11-19T00%3A00%3A00Z&until=2026-11-26T00%3A00%3A00Z&limit=100",
+          "date": "59 publications reçues · plafond atteint"
+        },
+        {
+          "title": "Bluesky · 2026-11-26 au 2026-12-03 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22cold+plunge%22&sort=latest&since=2026-11-26T00%3A00%3A00Z&until=2026-12-03T00%3A00%3A00Z&limit=100",
+          "date": "85 publications reçues · réponse non plafonnée"
+        },
+        {
+          "title": "Wikimedia · Cold_water_immersion",
+          "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Cold_water_immersion/daily/2023120200/2026120100",
+          "date": "2026-12-03T16:01:22.902798+00:00"
+        },
+        {
+          "title": "Mastodon · #coldplunge",
+          "url": "https://mastodon.social/tags/coldplunge",
+          "date": "Historique renvoyé par mastodon.social"
+        },
+        {
+          "title": "honmonojpen.bsky.social · On the grounds of Ichibata Yakushi temple in Izumo, Shimane Prefecture, at an elevation of 200 meters, sits…\n📍",
+          "url": "https://bsky.app/profile/honmonojpen.bsky.social/post/3n3pdhb3in22i",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "honmonojpen.bsky.social · Kaze no Sauna is a fully reservation-based, private-rental Finnish sauna set on a…\n📍 おながわ海岸広場 SAUNA & CABINS 風",
+          "url": "https://bsky.app/profile/honmonojpen.bsky.social/post/3n3pdgtxu4s2i",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "joshgondelman.bsky.social · I'm telling jokes on Kurt Braunohler's show Cold Plunge at Union Hall tonight!!!",
+          "url": "https://bsky.app/profile/joshgondelman.bsky.social/post/3n3pa7i7nms2c",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "mstoodley.bsky.social · Good morning, Susan.💞 Wishing you and the #BlueBrew #CoffeeHouse a day to remember for its gentle treatment. ☕",
+          "url": "https://bsky.app/profile/mstoodley.bsky.social/post/3n3orfa7rvk25",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "saunalogic.bsky.social · We wrote this up — Portable Cold Plunge vs Chest Freezer Plunge: Real Cost https://saunalogic.com/blog/portabl",
+          "url": "https://bsky.app/profile/saunalogic.bsky.social/post/3n3omamryvf2m",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "honmonojpen.bsky.social · Nestled in greenery in the Isawa Onsen area of Fuefuki…\n📍 MATKA private outdoor sauna, Yamanashi\nScore 69/100.",
+          "url": "https://bsky.app/profile/honmonojpen.bsky.social/post/3n3odiqvqlg2l",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "honmonojpen.bsky.social · A three-minute walk from Kuramae Station, this is one of the few private saunas in Tokyo that couples and…\n📍 S",
+          "url": "https://bsky.app/profile/honmonojpen.bsky.social/post/3n3odiencwb2d",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "thesewphist.bsky.social · One for hot water, one for a cold plunge afterwards?",
+          "url": "https://bsky.app/profile/thesewphist.bsky.social/post/3n3nz2ozxbc2z",
+          "date": "2026-12-02"
+        }
+      ],
+      "project": {
+        "format": "Veille et vérification",
+        "duration": "Pas de calendrier de production recommandé",
+        "decision": "Attendre une progression vérifiable ou une seconde source concordante.",
+        "condition": "Un sujet populaire, scientifique ou ancien ne suffit pas à démontrer une nouvelle tendance."
+      },
+      "proposal": null,
+      "comparison": null,
+      "caution": "Échantillon de recherche, pas tout le réseau ni le public français. Intérêt ≠ achat, efficacité médicale ou demande de programme.",
+      "engine": {
+        "short": {
+          "eligible": false,
+          "reason": "Échantillon plafonné : croissance non comparable",
+          "score": null,
+          "growth": 0.44067796610169485,
+          "acceleration": 21,
+          "active_days": 7,
+          "authors": 43,
+          "persistent_weeks": 4,
+          "vector": [
+            0.22033898305084743,
+            0.3559322033898305,
+            1.0,
+            1
+          ],
+          "comparable": false,
+          "counts": [
+            51,
+            54,
+            59,
+            85
+          ]
+        },
+        "long": {
+          "eligible": false,
+          "reason": "Jours manquants"
+        },
+        "mastodon": {
+          "prior": 0,
+          "recent": 0,
+          "growth": null,
+          "period": "3 jours clos contre 3 jours précédents"
+        },
+        "confirmations": 0,
+        "query": "\"cold plunge\"",
+        "updated": "2026-12-03T20:04:58.358821+00:00",
+        "source_dates": {
+          "bluesky": "2026-12-03T20:04:58.358821+00:00",
+          "mastodon": "2026-12-03T20:04:58.358821+00:00",
+          "wikimedia": "2026-12-03T20:04:58.358821+00:00",
+          "science": "2026-12-03T20:04:58.358821+00:00"
+        },
+        "stale": false
+      },
+      "score": null,
+      "youtube": [],
+      "science_refs": [
+        {
+          "title": "Patients’ Perceptions of Using Cold Plunge Therapy to Treat opioid use disorder",
+          "url": "https://europepmc.org/article/PMC/PMC13444011",
+          "date": "2026-09-04",
+          "doi": null
+        },
+        {
+          "title": "The Relationship Between Substance Use, Academic Performance and Self-Esteem Among Nursing Students",
+          "url": "https://europepmc.org/article/PMC/PMC13443790",
+          "date": "2026-09-04",
+          "doi": null
+        },
+        {
+          "title": "Associations Between Nicotine Dependence and Health-Promoting Lifestyle Behaviors Among Nursing Students",
+          "url": "https://europepmc.org/article/PMC/PMC13441999",
+          "date": "2026-09-04",
+          "doi": null
+        }
+      ]
+    },
+    {
+      "id": "talent-6958b19ae4e2",
+      "axes": [
+        "talents"
+      ],
+      "lane": "watch",
+      "title": "Christine Serfozo | Peony Somatic Dance",
+      "summary": "Créateur déclaré dans sa biographie publique. Adéquation bien-être à vérifier sur ses créations.",
+      "badge": "265 abonnés · premier repérage",
+      "unit": "Abonnés Bluesky relevés quotidiennement",
+      "series": [
+        {
+          "label": "2026-12-03",
+          "value": 265
+        }
+      ],
+      "observation": "1 relevés, 0 jours. Au moins 7 jours nécessaires pour qualifier une progression.",
+      "caution": "Une bio déclarative ne valide ni une expertise santé ni une qualité artistique. Revue humaine avant contact.",
+      "sources": [
+        {
+          "title": "peonysomaticdance.bsky.social",
+          "url": "https://bsky.app/profile/peonysomaticdance.bsky.social",
+          "date": "2026-12-03T20:07:01.230748+00:00"
+        }
+      ],
+      "project": {
+        "format": "Entretien ou test de collaboration",
+        "duration": "Test de 1 à 3 semaines, estimation",
+        "decision": "Examiner ses créations, puis contacter le talent après revue humaine.",
+        "condition": "L’audience ne prouve ni le talent artistique ni son adéquation à Mediawan."
+      },
+      "proposal": null,
+      "comparison": null,
+      "score": null,
+      "engine": {
+        "profile": {
+          "did": "did:plc:wtrvmjwitsruwv2dmvc6blqf",
+          "handle": "peonysomaticdance.bsky.social",
+          "displayName": "Christine Serfozo | Peony Somatic Dance",
+          "description": "I dance. I get other people to dance. And to yell. Because we need it. Creator of Peony Somatic Dance and the Lillian Rose Movement Project. She/her",
+          "followersCount": 265,
+          "postsCount": 405,
+          "url": "https://bsky.app/profile/peonysomaticdance.bsky.social",
+          "collected": "2026-12-03T20:07:01.230748+00:00"
+        },
+        "tracking_days": 0,
+        "updated": "2026-12-03T20:07:01.230748+00:00"
+      }
+    },
+    {
+      "id": "live-creatine",
+      "axes": [
+        "consumption"
+      ],
+      "lane": "watch",
+      "title": "Créatine",
+      "summary": "Échantillon plafonné : croissance non comparable",
+      "badge": "Échantillon plafonné : croissance non comparable",
+      "observation": "4 semaines closes, requête identique ; comptes uniques et jours actifs vérifiés.",
+      "unit": "Publications Bluesky indexées reçues par semaine · requête précise, tous pays",
+      "series": [
+        {
+          "label": "2026-11-05",
+          "value": 98
+        },
+        {
+          "label": "2026-11-12",
+          "value": 97
+        },
+        {
+          "label": "2026-11-19",
+          "value": 95
+        },
+        {
+          "label": "2026-11-26",
+          "value": 99
+        }
+      ],
+      "sources": [
+        {
+          "title": "Bluesky · 2026-11-05 au 2026-11-12 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=creatine&sort=latest&since=2026-11-05T00%3A00%3A00Z&until=2026-11-12T00%3A00%3A00Z&limit=100",
+          "date": "98 publications reçues · plafond atteint"
+        },
+        {
+          "title": "Bluesky · 2026-11-12 au 2026-11-19 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=creatine&sort=latest&since=2026-11-12T00%3A00%3A00Z&until=2026-11-19T00%3A00%3A00Z&limit=100",
+          "date": "97 publications reçues · plafond atteint"
+        },
+        {
+          "title": "Bluesky · 2026-11-19 au 2026-11-26 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=creatine&sort=latest&since=2026-11-19T00%3A00%3A00Z&until=2026-11-26T00%3A00%3A00Z&limit=100",
+          "date": "95 publications reçues · plafond atteint"
+        },
+        {
+          "title": "Bluesky · 2026-11-26 au 2026-12-03 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=creatine&sort=latest&since=2026-11-26T00%3A00%3A00Z&until=2026-12-03T00%3A00%3A00Z&limit=100",
+          "date": "99 publications reçues · plafond atteint"
+        },
+        {
+          "title": "Wikimedia · Creatine",
+          "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Creatine/daily/2023120200/2026120100",
+          "date": "2026-12-03T16:01:22.045733+00:00"
+        },
+        {
+          "title": "Mastodon · #creatine",
+          "url": "https://mastodon.social/tags/creatine",
+          "date": "Historique renvoyé par mastodon.social"
+        },
+        {
+          "title": "nzherald.nzcow.com · 📢 Push Gummies refunded about $677,000, including $159,000 in NZ.",
+          "url": "https://bsky.app/profile/nzherald.nzcow.com/post/3n3pupicvv32x",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "zenaphobe.bsky.social · Whether I am actually AUDHD or not, I do know that taking creatine every morning has increased my ability to f",
+          "url": "https://bsky.app/profile/zenaphobe.bsky.social/post/3n3punqshzs2o",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "profanearg.bsky.social · Profane Argument - Ep#505: 'Absolutely Done' with Trump\nprofaneargument.com/episode-505/\nPaine Statue; Trump's",
+          "url": "https://bsky.app/profile/profanearg.bsky.social/post/3n3pqus5ibk22",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "promobit-promo.bsky.social · Creatine Creatina Monohydrate 300g VitaFor",
+          "url": "https://bsky.app/profile/promobit-promo.bsky.social/post/55wqhmks6xt5a",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "alexisalasket.bsky.social · I haven't had creatine in my morning orange juice since I left home about a week ago and I can tell 😵‍💫😴",
+          "url": "https://bsky.app/profile/alexisalasket.bsky.social/post/3n3ppovvki22e",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "glonzomourning.bsky.social · Hell yes Publix let’s get RIGHT #preworkout #pwo #gymsky",
+          "url": "https://bsky.app/profile/glonzomourning.bsky.social/post/3n3pokmlgy22q",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "healthspanpost.com · Does creatine add lean mass? With strength training, yes: a review of 63 studies in 1,489 people found more le",
+          "url": "https://bsky.app/profile/healthspanpost.com/post/3n3pns5li6a2r",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "healthspanpost.com · 1,489 people, 63 studies: a meta-analysis found training plus creatine added upper- and lower-body strength an",
+          "url": "https://bsky.app/profile/healthspanpost.com/post/3n3pns463ij2d",
+          "date": "2026-12-02"
+        }
+      ],
+      "project": {
+        "format": "Veille et vérification",
+        "duration": "Pas de calendrier de production recommandé",
+        "decision": "Attendre une progression vérifiable ou une seconde source concordante.",
+        "condition": "Un sujet populaire, scientifique ou ancien ne suffit pas à démontrer une nouvelle tendance."
+      },
+      "proposal": null,
+      "comparison": null,
+      "caution": "Échantillon de recherche, pas tout le réseau ni le public français. Intérêt ≠ achat, efficacité médicale ou demande de programme.",
+      "engine": {
+        "short": {
+          "eligible": false,
+          "reason": "Échantillon plafonné : croissance non comparable",
+          "score": null,
+          "growth": 0.042105263157894646,
+          "acceleration": 6,
+          "active_days": 3,
+          "authors": 81,
+          "persistent_weeks": 4,
+          "vector": [
+            0.021052631578947323,
+            0.06315789473684211,
+            0.42857142857142855,
+            1
+          ],
+          "comparable": false,
+          "counts": [
+            98,
+            97,
+            95,
+            99
+          ]
+        },
+        "long": {
+          "eligible": false,
+          "growth": -0.35245663238807523,
+          "months": 36,
+          "reason": "Attention observée sur deux ans ; durée future inconnue",
+          "annual_recent": 498712,
+          "annual_prior": 770160
+        },
+        "mastodon": {
+          "prior": 1,
+          "recent": 0,
+          "growth": null,
+          "period": "3 jours clos contre 3 jours précédents"
+        },
+        "confirmations": 0,
+        "query": "creatine",
+        "updated": "2026-12-03T20:04:58.358821+00:00",
+        "source_dates": {
+          "bluesky": "2026-12-03T20:04:58.358821+00:00",
+          "mastodon": "2026-12-03T20:04:58.358821+00:00",
+          "wikimedia": "2026-12-03T20:04:58.358821+00:00",
+          "science": "2026-12-03T20:04:58.358821+00:00"
+        },
+        "stale": false
+      },
+      "score": null,
+      "youtube": [],
+      "science_refs": [
+        {
+          "title": "Creatine metabolic network and host immune interplay: from molecular mechanisms to regulatory strategies.",
+          "url": "https://europepmc.org/article/MED/43075146",
+          "date": "2026-11-09",
+          "doi": "10.3389/fimmu.2026.1970266"
+        },
+        {
+          "title": "Creatine as a Neuroenergetic and Molecular Target in Depression: A Narrative Review of Mechanistic and Clinical Evidence.",
+          "url": "https://europepmc.org/article/MED/43088475",
+          "date": "2026-11-06",
+          "doi": "10.3390/cimb48111174"
+        },
+        {
+          "title": "Compensatory Creatine Secretion Protects Against Drug-Induced Liver Injury via Macrophage PHB1-K128 Desuccinylation: An NDRG1-Driven Metabolic – Immune Axis in APAP Hepatotoxicity",
+          "url": "https://europepmc.org/article/PPR/PPR1375334",
+          "date": "2026-11-23",
+          "doi": "10.64898/2026.11.15.766767"
+        }
+      ]
+    },
+    {
+      "id": "talent-db26410c9e00",
+      "axes": [
+        "talents"
+      ],
+      "lane": "watch",
+      "title": "Dr. Paula Bruno, Ph.D., L.Ac.",
+      "summary": "Créateur déclaré dans sa biographie publique. Adéquation bien-être à vérifier sur ses créations.",
+      "badge": "14,064 abonnés · premier repérage",
+      "unit": "Abonnés Bluesky relevés quotidiennement",
+      "series": [
+        {
+          "label": "2026-12-03",
+          "value": 14064
+        }
+      ],
+      "observation": "1 relevés, 0 jours. Au moins 7 jours nécessaires pour qualifier une progression.",
+      "caution": "Une bio déclarative ne valide ni une expertise santé ni une qualité artistique. Revue humaine avant contact.",
+      "sources": [
+        {
+          "title": "2heartswellness.bsky.social",
+          "url": "https://bsky.app/profile/2heartswellness.bsky.social",
+          "date": "2026-12-03T20:07:04.101687+00:00"
+        }
+      ],
+      "project": {
+        "format": "Entretien ou test de collaboration",
+        "duration": "Test de 1 à 3 semaines, estimation",
+        "decision": "Examiner ses créations, puis contacter le talent après revue humaine.",
+        "condition": "L’audience ne prouve ni le talent artistique ni son adéquation à Mediawan."
+      },
+      "proposal": null,
+      "comparison": null,
+      "score": null,
+      "engine": {
+        "profile": {
+          "did": "did:plc:exkglwhtw7o6h444ameffxib",
+          "handle": "2heartswellness.bsky.social",
+          "displayName": "Dr. Paula Bruno, Ph.D., L.Ac.",
+          "description": "Chinese medicine & health coaching from a former Spanish professor? Yes!  \n\nAuthor of *Chinese Medicine & the Management of Hypermobile Ehlers Danlos Syndrome*\n\ntwoheartswellness.com \nholistichealthandheds.com\n\n💙💙Wellness",
+          "followersCount": 14064,
+          "postsCount": 11821,
+          "url": "https://bsky.app/profile/2heartswellness.bsky.social",
+          "collected": "2026-12-03T20:07:04.101687+00:00"
+        },
+        "tracking_days": 0,
+        "updated": "2026-12-03T20:07:04.101687+00:00"
+      }
+    },
+    {
+      "id": "live-somatic",
+      "axes": [
+        "content"
+      ],
+      "lane": "watch",
+      "title": "Exercices somatiques",
+      "summary": "Base trop petite",
+      "badge": "Base trop petite",
+      "observation": "4 semaines closes, requête identique ; comptes uniques et jours actifs vérifiés.",
+      "unit": "Publications Bluesky indexées reçues par semaine · requête précise, tous pays",
+      "series": [
+        {
+          "label": "2026-11-05",
+          "value": 0
+        },
+        {
+          "label": "2026-11-12",
+          "value": 1
+        },
+        {
+          "label": "2026-11-19",
+          "value": 0
+        },
+        {
+          "label": "2026-11-26",
+          "value": 0
+        }
+      ],
+      "sources": [
+        {
+          "title": "Bluesky · 2026-11-05 au 2026-11-12 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22somatic+exercise%22&sort=latest&since=2026-11-05T00%3A00%3A00Z&until=2026-11-12T00%3A00%3A00Z&limit=100",
+          "date": "0 publications reçues · réponse non plafonnée"
+        },
+        {
+          "title": "Bluesky · 2026-11-12 au 2026-11-19 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22somatic+exercise%22&sort=latest&since=2026-11-12T00%3A00%3A00Z&until=2026-11-19T00%3A00%3A00Z&limit=100",
+          "date": "1 publications reçues · réponse non plafonnée"
+        },
+        {
+          "title": "Bluesky · 2026-11-19 au 2026-11-26 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22somatic+exercise%22&sort=latest&since=2026-11-19T00%3A00%3A00Z&until=2026-11-26T00%3A00%3A00Z&limit=100",
+          "date": "0 publications reçues · réponse non plafonnée"
+        },
+        {
+          "title": "Bluesky · 2026-11-26 au 2026-12-03 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22somatic+exercise%22&sort=latest&since=2026-11-26T00%3A00%3A00Z&until=2026-12-03T00%3A00%3A00Z&limit=100",
+          "date": "0 publications reçues · réponse non plafonnée"
+        },
+        {
+          "title": "Wikimedia · Somatics",
+          "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Somatics/daily/2023120200/2026120100",
+          "date": "2026-12-03T16:01:14.006252+00:00"
+        },
+        {
+          "title": "Mastodon · #somatic",
+          "url": "https://mastodon.social/tags/somatic",
+          "date": "Historique renvoyé par mastodon.social"
+        },
+        {
+          "title": "katyskylab.bsky.social · Yes, my Pilates teacher used to flow through the session seamlessly, including somatic exercise, until she'd s",
+          "url": "https://bsky.app/profile/katyskylab.bsky.social/post/3n2do2agis22r",
+          "date": "2026-11-15"
+        }
+      ],
+      "project": {
+        "format": "Veille et vérification",
+        "duration": "Pas de calendrier de production recommandé",
+        "decision": "Attendre une progression vérifiable ou une seconde source concordante.",
+        "condition": "Un sujet populaire, scientifique ou ancien ne suffit pas à démontrer une nouvelle tendance."
+      },
+      "proposal": null,
+      "comparison": null,
+      "caution": "Échantillon de recherche, pas tout le réseau ni le public français. Intérêt ≠ achat, efficacité médicale ou demande de programme.",
+      "engine": {
+        "short": {
+          "eligible": false,
+          "reason": "Base trop petite",
+          "score": null,
+          "growth": null,
+          "acceleration": 1,
+          "active_days": 0,
+          "authors": 0,
+          "persistent_weeks": 0,
+          "vector": [
+            0,
+            1,
+            0.0,
+            0.0
+          ],
+          "comparable": true,
+          "counts": [
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "long": {
+          "eligible": false,
+          "growth": -0.17075535446719747,
+          "months": 36,
+          "reason": "Attention observée sur deux ans ; durée future inconnue",
+          "annual_recent": 28225,
+          "annual_prior": 34037
+        },
+        "mastodon": {
+          "prior": 0,
+          "recent": 0,
+          "growth": null,
+          "period": "3 jours clos contre 3 jours précédents"
+        },
+        "confirmations": 0,
+        "query": "\"somatic exercise\"",
+        "updated": "2026-12-03T20:04:58.358821+00:00",
+        "source_dates": {
+          "bluesky": "2026-12-03T20:04:58.358821+00:00",
+          "mastodon": "2026-12-03T20:04:58.358821+00:00",
+          "wikimedia": "2026-12-03T20:04:58.358821+00:00",
+          "science": "2026-12-03T20:04:58.358821+00:00"
+        },
+        "stale": false
+      },
+      "score": null,
+      "youtube": [],
+      "science_refs": [
+        {
+          "title": "Supporting Nurse Leaders to Recognize and Intervene in Team Members' Suicidality.",
+          "url": "https://europepmc.org/article/MED/40116005",
+          "date": "2025-03-21",
+          "doi": "10.1111/jnu.70006"
+        },
+        {
+          "title": "Enhancing the Management of Non-Specific Neck Pain through Gamification: Design and Efficacy of a Health Application.",
+          "url": "https://europepmc.org/article/MED/39061722",
+          "date": "2024-06-23",
+          "doi": "10.3390/bioengineering11070640"
+        },
+        {
+          "title": "An exploratory study of breathwork-induced altered states of consciousness in experienced practitioners: the airways to alteration (A2A) trial.",
+          "url": "https://europepmc.org/article/MED/42359292",
+          "date": "2026-06-10",
+          "doi": "10.3389/fpsyg.2026.1851882"
+        }
+      ]
+    },
+    {
+      "id": "talent-78d82c16e698",
+      "axes": [
+        "talents"
+      ],
+      "lane": "watch",
+      "title": "Haysey_Draws Sleepy Teachers",
+      "summary": "Créateur déclaré dans sa biographie publique. Adéquation bien-être à vérifier sur ses créations.",
+      "badge": "37,519 abonnés · premier repérage",
+      "unit": "Abonnés Bluesky relevés quotidiennement",
+      "series": [
+        {
+          "label": "2026-12-03",
+          "value": 37519
+        }
+      ],
+      "observation": "1 relevés, 0 jours. Au moins 7 jours nécessaires pour qualifier une progression.",
+      "caution": "Une bio déclarative ne valide ni une expertise santé ni une qualité artistique. Revue humaine avant contact.",
+      "sources": [
+        {
+          "title": "haysey-draws.art",
+          "url": "https://bsky.app/profile/haysey-draws.art",
+          "date": "2026-12-03T20:07:01.506297+00:00"
+        }
+      ],
+      "project": {
+        "format": "Entretien ou test de collaboration",
+        "duration": "Test de 1 à 3 semaines, estimation",
+        "decision": "Examiner ses créations, puis contacter le talent après revue humaine.",
+        "condition": "L’audience ne prouve ni le talent artistique ni son adéquation à Mediawan."
+      },
+      "proposal": null,
+      "comparison": null,
+      "score": null,
+      "engine": {
+        "profile": {
+          "did": "did:plc:yj5vnhcckihajql2h6k7ey5q",
+          "handle": "haysey-draws.art",
+          "displayName": "Haysey_Draws Sleepy Teachers",
+          "description": "18+ He/him Part-time Self Taught Pin-Up/Chibi Drawing Nerd.\n\nNo genAI! All sleepy teachers are done by my own hand!\n\n#hayseydraws\n\nCommission info in pinned Post",
+          "followersCount": 37519,
+          "postsCount": 12976,
+          "url": "https://bsky.app/profile/haysey-draws.art",
+          "collected": "2026-12-03T20:07:01.506297+00:00"
+        },
+        "tracking_days": 0,
+        "updated": "2026-12-03T20:07:01.506297+00:00"
+      }
+    },
+    {
+      "id": "talent-029a264834fb",
+      "axes": [
+        "talents"
+      ],
+      "lane": "watch",
+      "title": "Infinity Health and Wellness ♾️",
+      "summary": "Créateur déclaré dans sa biographie publique. Adéquation bien-être à vérifier sur ses créations.",
+      "badge": "11,186 abonnés · premier repérage",
+      "unit": "Abonnés Bluesky relevés quotidiennement",
+      "series": [
+        {
+          "label": "2026-12-03",
+          "value": 11186
+        }
+      ],
+      "observation": "1 relevés, 0 jours. Au moins 7 jours nécessaires pour qualifier une progression.",
+      "caution": "Une bio déclarative ne valide ni une expertise santé ni une qualité artistique. Revue humaine avant contact.",
+      "sources": [
+        {
+          "title": "infinityhwc.com",
+          "url": "https://bsky.app/profile/infinityhwc.com",
+          "date": "2026-12-03T20:06:58.879919+00:00"
+        }
+      ],
+      "project": {
+        "format": "Entretien ou test de collaboration",
+        "duration": "Test de 1 à 3 semaines, estimation",
+        "decision": "Examiner ses créations, puis contacter le talent après revue humaine.",
+        "condition": "L’audience ne prouve ni le talent artistique ni son adéquation à Mediawan."
+      },
+      "proposal": null,
+      "comparison": null,
+      "score": null,
+      "engine": {
+        "profile": {
+          "did": "did:plc:gwxcsr6n6x76j2s6w4swq3ut",
+          "handle": "infinityhwc.com",
+          "displayName": "Infinity Health and Wellness ♾️",
+          "description": "Dava Harvey, NBC-HWC • Your No-Nonsense Lifestyle Positivity Coach Helping women reconnect with themselves and create sustainable change - without the pressure of perfection. 🌿\nBusiness & wellness DMs only.",
+          "followersCount": 11186,
+          "postsCount": 7972,
+          "url": "https://bsky.app/profile/infinityhwc.com",
+          "collected": "2026-12-03T20:06:58.879919+00:00"
+        },
+        "tracking_days": 0,
+        "updated": "2026-12-03T20:06:58.879919+00:00"
+      }
+    },
+    {
+      "id": "live-red-light",
+      "axes": [
+        "consumption"
+      ],
+      "lane": "watch",
+      "title": "Lumière rouge",
+      "summary": "Échantillon plafonné : croissance non comparable",
+      "badge": "Échantillon plafonné : croissance non comparable",
+      "observation": "4 semaines closes, requête identique ; comptes uniques et jours actifs vérifiés.",
+      "unit": "Publications Bluesky indexées reçues par semaine · requête précise, tous pays",
+      "series": [
+        {
+          "label": "2026-11-05",
+          "value": 54
+        },
+        {
+          "label": "2026-11-12",
+          "value": 71
+        },
+        {
+          "label": "2026-11-19",
+          "value": 62
+        },
+        {
+          "label": "2026-11-26",
+          "value": 90
+        }
+      ],
+      "sources": [
+        {
+          "title": "Bluesky · 2026-11-05 au 2026-11-12 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22red+light+therapy%22&sort=latest&since=2026-11-05T00%3A00%3A00Z&until=2026-11-12T00%3A00%3A00Z&limit=100",
+          "date": "54 publications reçues · plafond atteint"
+        },
+        {
+          "title": "Bluesky · 2026-11-12 au 2026-11-19 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22red+light+therapy%22&sort=latest&since=2026-11-12T00%3A00%3A00Z&until=2026-11-19T00%3A00%3A00Z&limit=100",
+          "date": "71 publications reçues · plafond atteint"
+        },
+        {
+          "title": "Bluesky · 2026-11-19 au 2026-11-26 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22red+light+therapy%22&sort=latest&since=2026-11-19T00%3A00%3A00Z&until=2026-11-26T00%3A00%3A00Z&limit=100",
+          "date": "62 publications reçues · plafond atteint"
+        },
+        {
+          "title": "Bluesky · 2026-11-26 au 2026-12-03 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22red+light+therapy%22&sort=latest&since=2026-11-26T00%3A00%3A00Z&until=2026-12-03T00%3A00%3A00Z&limit=100",
+          "date": "90 publications reçues · plafond atteint"
+        },
+        {
+          "title": "Wikimedia · Low-level_laser_therapy",
+          "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Low-level_laser_therapy/daily/2023120200/2026120100",
+          "date": "2026-12-03T16:01:26.500252+00:00"
+        },
+        {
+          "title": "Mastodon · #redlighttherapy",
+          "url": "https://mastodon.social/tags/redlighttherapy",
+          "date": "Historique renvoyé par mastodon.social"
+        },
+        {
+          "title": "glitchdeals.bsky.social · Moolan 4D Wireless Red Light Therapy Mask for Face, Dual NIR, 320 LEDs only $79.xx (Reg $169.99)\n1. Click Here",
+          "url": "https://bsky.app/profile/glitchdeals.bsky.social/post/3n3ptjzrkdn2h",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "snagad.bsky.social · Shark CryoGlow LED Face Mask, Red Light Therapy, Under-Eye Cooling, FW312SG\n$297.49 at Amazon, 15% off\nhttps:/",
+          "url": "https://bsky.app/profile/snagad.bsky.social/post/3n3phuys64o26",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "gardenthyme1988.bsky.social · So my gym has a red light therapy room and vibration plates?! \n\nWhat?!! \n\nI’ve had a membership there for at l",
+          "url": "https://bsky.app/profile/gardenthyme1988.bsky.social/post/3n3pgrunjds25",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "snagad.bsky.social · Shark CryoGlow LED Face Mask, Red Light Therapy, Under-Eye Cooling, FW312\n$299.00 at Amazon, 15% off\nhttps://s",
+          "url": "https://bsky.app/profile/snagad.bsky.social/post/3n3pd6xjfd22a",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "emmaberquist.bsky.social · looking at red light therapy masks",
+          "url": "https://bsky.app/profile/emmaberquist.bsky.social/post/3n3pcovuqsk2d",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "golfblogger.bsky.social · Here are a few Holiday gift suggestions for 2026. This one focuses on health, fitness and food products.",
+          "url": "https://bsky.app/profile/golfblogger.bsky.social/post/3n3p7h4qdha26",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "juicerdeals.bsky.social · 🍊 50% OFF — Red Light Therapy Mask, FDA-Cleared, Dual NIR, Birthday Gifts for Women\n\nWas $109.98 → Now ~$55\n\n👉",
+          "url": "https://bsky.app/profile/juicerdeals.bsky.social/post/3n3p524v5pd2a",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "sydneytalkstoys.bsky.social · testing the red light therapy vibrator from LELO seems only appropriate to do while wearing my red light thera",
+          "url": "https://bsky.app/profile/sydneytalkstoys.bsky.social/post/3n3p27s6yd22a",
+          "date": "2026-12-02"
+        }
+      ],
+      "project": {
+        "format": "Veille et vérification",
+        "duration": "Pas de calendrier de production recommandé",
+        "decision": "Attendre une progression vérifiable ou une seconde source concordante.",
+        "condition": "Un sujet populaire, scientifique ou ancien ne suffit pas à démontrer une nouvelle tendance."
+      },
+      "proposal": null,
+      "comparison": null,
+      "caution": "Échantillon de recherche, pas tout le réseau ni le public français. Intérêt ≠ achat, efficacité médicale ou demande de programme.",
+      "engine": {
+        "short": {
+          "eligible": false,
+          "reason": "Échantillon plafonné : croissance non comparable",
+          "score": null,
+          "growth": 0.4516129032258065,
+          "acceleration": 37,
+          "active_days": 5,
+          "authors": 58,
+          "persistent_weeks": 4,
+          "vector": [
+            0.22580645161290325,
+            0.5967741935483871,
+            0.7142857142857143,
+            1
+          ],
+          "comparable": false,
+          "counts": [
+            54,
+            71,
+            62,
+            90
+          ]
+        },
+        "long": {
+          "eligible": false,
+          "growth": -0.3854605276042381,
+          "months": 36,
+          "reason": "Attention observée sur deux ans ; durée future inconnue",
+          "annual_recent": 31379,
+          "annual_prior": 51061
+        },
+        "mastodon": {
+          "prior": 0,
+          "recent": 1,
+          "growth": null,
+          "period": "3 jours clos contre 3 jours précédents"
+        },
+        "confirmations": 0,
+        "query": "\"red light therapy\"",
+        "updated": "2026-12-03T20:04:58.358821+00:00",
+        "source_dates": {
+          "bluesky": "2026-12-03T20:04:58.358821+00:00",
+          "mastodon": "2026-12-03T20:04:58.358821+00:00",
+          "wikimedia": "2026-12-03T20:04:58.358821+00:00",
+          "science": "2026-12-03T20:04:58.358821+00:00"
+        },
+        "stale": false
+      },
+      "score": null,
+      "youtube": [],
+      "science_refs": [
+        {
+          "title": "Atropine, red-light therapy, and lenslet spectacles for premyopia: a systematic review and meta-analysis.",
+          "url": "https://europepmc.org/article/MED/42944868",
+          "date": "2026-10-27",
+          "doi": "10.1007/s00417-026-07575-9"
+        },
+        {
+          "title": "LED red light therapy for relief of primary dysmenorrhea: An open, single-group target value clinical trial.",
+          "url": "https://europepmc.org/article/MED/42678980",
+          "date": "2026-09-01",
+          "doi": "10.1371/journal.pone.0356618"
+        },
+        {
+          "title": "Thulium laser-assisted delivery of growth factors for treating androgenetic alopecia - a randomized, controlled, clinical study.",
+          "url": "https://europepmc.org/article/MED/42911445",
+          "date": "2026-10-22",
+          "doi": "10.1007/s10103-026-05066-1"
+        }
+      ]
+    },
+    {
+      "id": "live-sleepmaxxing",
+      "axes": [
+        "content"
+      ],
+      "lane": "watch",
+      "title": "Sleepmaxxing",
+      "summary": "Base trop petite",
+      "badge": "Base trop petite",
+      "observation": "4 semaines closes, requête identique ; comptes uniques et jours actifs vérifiés.",
+      "unit": "Publications Bluesky indexées reçues par semaine · requête précise, tous pays",
+      "series": [
+        {
+          "label": "2026-11-05",
+          "value": 6
+        },
+        {
+          "label": "2026-11-12",
+          "value": 1
+        },
+        {
+          "label": "2026-11-19",
+          "value": 2
+        },
+        {
+          "label": "2026-11-26",
+          "value": 5
+        }
+      ],
+      "sources": [
+        {
+          "title": "Bluesky · 2026-11-05 au 2026-11-12 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=sleepmaxxing&sort=latest&since=2026-11-05T00%3A00%3A00Z&until=2026-11-12T00%3A00%3A00Z&limit=100",
+          "date": "6 publications reçues · réponse non plafonnée"
+        },
+        {
+          "title": "Bluesky · 2026-11-12 au 2026-11-19 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=sleepmaxxing&sort=latest&since=2026-11-12T00%3A00%3A00Z&until=2026-11-19T00%3A00%3A00Z&limit=100",
+          "date": "1 publications reçues · réponse non plafonnée"
+        },
+        {
+          "title": "Bluesky · 2026-11-19 au 2026-11-26 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=sleepmaxxing&sort=latest&since=2026-11-19T00%3A00%3A00Z&until=2026-11-26T00%3A00%3A00Z&limit=100",
+          "date": "2 publications reçues · réponse non plafonnée"
+        },
+        {
+          "title": "Bluesky · 2026-11-26 au 2026-12-03 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=sleepmaxxing&sort=latest&since=2026-11-26T00%3A00%3A00Z&until=2026-12-03T00%3A00%3A00Z&limit=100",
+          "date": "5 publications reçues · réponse non plafonnée"
+        },
+        {
+          "title": "Wikimedia · Sleep",
+          "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Sleep/daily/2023120200/2026120100",
+          "date": "2026-12-03T16:01:14.162627+00:00"
+        },
+        {
+          "title": "Mastodon · #sleepmaxxing",
+          "url": "https://mastodon.social/tags/sleepmaxxing",
+          "date": "Historique renvoyé par mastodon.social"
+        },
+        {
+          "title": "quartz.xtal.net · sleepmaxxing and comfypilled",
+          "url": "https://bsky.app/profile/quartz.xtal.net/post/3n3n5xapdzc25",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "rainhadobrasil.bsky.social · Dando inspiração para as pessoas:\n\nyoutu.be/5St4aqfZZtI",
+          "url": "https://bsky.app/profile/rainhadobrasil.bsky.social/post/3n3ivgxf23s2e",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "meinbezirk.at.web.brid.gy · ",
+          "url": "https://bsky.app/profile/meinbezirk.at.web.brid.gy/post/3n3fjhrk7wrn2",
+          "date": "2026-11-28"
+        },
+        {
+          "title": "wuhuhu.bsky.social · ‘Maxxing’ Is Dictionary.com 2026 Word of the Year\n\n比較流行的是成為各種後綴\nproteinmaxxing - 健身達人會推薦的\nsleepmaxxing - 睡眠駭客\n",
+          "url": "https://bsky.app/profile/wuhuhu.bsky.social/post/3n3e6i5ftz22j",
+          "date": "2026-11-28"
+        },
+        {
+          "title": "balthazarbutch.bsky.social · J'ai vu passer une publication sur une autre plate-forme. Le \"sleepmaxxing\"...\n\nJ'ai fermé l'application. Puis",
+          "url": "https://bsky.app/profile/balthazarbutch.bsky.social/post/3n3cxoxvcpc2z",
+          "date": "2026-11-27"
+        },
+        {
+          "title": "elcomerciodigit.bsky.social · 'Sleepmaxxing', la técnica de moda para dormir que acaba en insomnio",
+          "url": "https://bsky.app/profile/elcomerciodigit.bsky.social/post/3n32e2kl5yp2u",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "elcorreobot.bsky.social · 'Sleepmaxxing', la técnica de moda para dormir que acaba en insomnio",
+          "url": "https://bsky.app/profile/elcorreobot.bsky.social/post/3n2zaxv7uku26",
+          "date": "2026-11-23"
+        },
+        {
+          "title": "zappydoesart.bsky.social · He's sleepmaxxing c:",
+          "url": "https://bsky.app/profile/zappydoesart.bsky.social/post/3n26buntrgk2r",
+          "date": "2026-11-13"
+        }
+      ],
+      "project": {
+        "format": "Veille et vérification",
+        "duration": "Pas de calendrier de production recommandé",
+        "decision": "Attendre une progression vérifiable ou une seconde source concordante.",
+        "condition": "Un sujet populaire, scientifique ou ancien ne suffit pas à démontrer une nouvelle tendance."
+      },
+      "proposal": null,
+      "comparison": null,
+      "caution": "Échantillon de recherche, pas tout le réseau ni le public français. Intérêt ≠ achat, efficacité médicale ou demande de programme.",
+      "engine": {
+        "short": {
+          "eligible": false,
+          "reason": "Base trop petite",
+          "score": null,
+          "growth": null,
+          "acceleration": 2,
+          "active_days": 4,
+          "authors": 5,
+          "persistent_weeks": 2,
+          "vector": [
+            0,
+            1,
+            0.5714285714285714,
+            0.25
+          ],
+          "comparable": true,
+          "counts": [
+            6,
+            1,
+            2,
+            5
+          ]
+        },
+        "long": {
+          "eligible": false,
+          "growth": -0.17215171742057467,
+          "months": 36,
+          "reason": "Attention observée sur deux ans ; durée future inconnue",
+          "annual_recent": 288977,
+          "annual_prior": 349070
+        },
+        "mastodon": {
+          "prior": 0,
+          "recent": 0,
+          "growth": null,
+          "period": "3 jours clos contre 3 jours précédents"
+        },
+        "confirmations": 0,
+        "query": "sleepmaxxing",
+        "updated": "2026-12-03T20:04:58.358821+00:00",
+        "source_dates": {
+          "bluesky": "2026-12-03T20:04:58.358821+00:00",
+          "mastodon": "2026-12-03T20:04:58.358821+00:00",
+          "wikimedia": "2026-12-03T20:04:58.358821+00:00",
+          "science": "2026-12-03T20:04:58.358821+00:00"
+        },
+        "stale": false
+      },
+      "score": null,
+      "youtube": [],
+      "science_refs": [
+        {
+          "title": "A Call to Action: Challenges and Future Directions for Sleep Health in Europe.",
+          "url": "https://europepmc.org/article/MED/42893830",
+          "date": "2026-10-18",
+          "doi": "10.1111/jsr.70467"
+        }
+      ]
+    },
+    {
+      "id": "talent-42ad5b07a890",
+      "axes": [
+        "talents"
+      ],
+      "lane": "watch",
+      "title": "Somatic Aliveness Art 🏳️‍🌈🏳️‍⚧️",
+      "summary": "Créateur déclaré dans sa biographie publique. Adéquation bien-être à vérifier sur ses créations.",
+      "badge": "1,907 abonnés · premier repérage",
+      "unit": "Abonnés Bluesky relevés quotidiennement",
+      "series": [
+        {
+          "label": "2026-12-03",
+          "value": 1907
+        }
+      ],
+      "observation": "1 relevés, 0 jours. Au moins 7 jours nécessaires pour qualifier une progression.",
+      "caution": "Une bio déclarative ne valide ni une expertise santé ni une qualité artistique. Revue humaine avant contact.",
+      "sources": [
+        {
+          "title": "somaticaliveness.bsky.social",
+          "url": "https://bsky.app/profile/somaticaliveness.bsky.social",
+          "date": "2026-12-03T20:07:00.832473+00:00"
+        }
+      ],
+      "project": {
+        "format": "Entretien ou test de collaboration",
+        "duration": "Test de 1 à 3 semaines, estimation",
+        "decision": "Examiner ses créations, puis contacter le talent après revue humaine.",
+        "condition": "L’audience ne prouve ni le talent artistique ni son adéquation à Mediawan."
+      },
+      "proposal": null,
+      "comparison": null,
+      "score": null,
+      "engine": {
+        "profile": {
+          "did": "did:plc:35pcifazkjmswxtm5eqx7epk",
+          "handle": "somaticaliveness.bsky.social",
+          "displayName": "Somatic Aliveness Art 🏳️‍🌈🏳️‍⚧️",
+          "description": "I am an Artist (https:somaticalivenessArt.etsy.com), \nWriter, Queer Psychotherapist (www.DrPayam.com), \nSomatic Practitioner, Tarot Card Reader, and cis Gay Man. \nArt has the power to transform any space and elevate the emotions of those who experience it.",
+          "followersCount": 1907,
+          "postsCount": 235,
+          "url": "https://bsky.app/profile/somaticaliveness.bsky.social",
+          "collected": "2026-12-03T20:07:00.832473+00:00"
+        },
+        "tracking_days": 0,
+        "updated": "2026-12-03T20:07:00.832473+00:00"
+      }
+    },
+    {
+      "id": "talent-0809ddb83f60",
+      "axes": [
+        "talents"
+      ],
+      "lane": "watch",
+      "title": "Stephanie Bonheur & Bien-être",
+      "summary": "Créateur déclaré dans sa biographie publique. Adéquation bien-être à vérifier sur ses créations.",
+      "badge": "218 abonnés · premier repérage",
+      "unit": "Abonnés Bluesky relevés quotidiennement",
+      "series": [
+        {
+          "label": "2026-12-03",
+          "value": 218
+        }
+      ],
+      "observation": "1 relevés, 0 jours. Au moins 7 jours nécessaires pour qualifier une progression.",
+      "caution": "Une bio déclarative ne valide ni une expertise santé ni une qualité artistique. Revue humaine avant contact.",
+      "sources": [
+        {
+          "title": "stephaniebonheur.bsky.social",
+          "url": "https://bsky.app/profile/stephaniebonheur.bsky.social",
+          "date": "2026-12-03T20:07:01.951551+00:00"
+        }
+      ],
+      "project": {
+        "format": "Entretien ou test de collaboration",
+        "duration": "Test de 1 à 3 semaines, estimation",
+        "decision": "Examiner ses créations, puis contacter le talent après revue humaine.",
+        "condition": "L’audience ne prouve ni le talent artistique ni son adéquation à Mediawan."
+      },
+      "proposal": null,
+      "comparison": null,
+      "score": null,
+      "engine": {
+        "profile": {
+          "did": "did:plc:qgnmib5ld7ns4z25btcivijq",
+          "handle": "stephaniebonheur.bsky.social",
+          "displayName": "Stephanie Bonheur & Bien-être",
+          "description": "Référence en Yoga Nidra certifiée · J'accompagne les femmes vers un état de conscience profond pour ancrer des intentions positives et vivre dans leur plein bonheur et bien-être.\n\nhttps://youtube.com/@stephaniebonheurbien-etre?si=mhaoyyMfRpWOKHHE",
+          "followersCount": 218,
+          "postsCount": 139,
+          "url": "https://bsky.app/profile/stephaniebonheur.bsky.social",
+          "collected": "2026-12-03T20:07:01.951551+00:00"
+        },
+        "tracking_days": 0,
+        "updated": "2026-12-03T20:07:01.951551+00:00"
+      }
+    },
+    {
+      "id": "talent-608cf4103418",
+      "axes": [
+        "talents"
+      ],
+      "lane": "watch",
+      "title": "wellnesscoachjenn.bsky.social",
+      "summary": "Créateur déclaré dans sa biographie publique. Adéquation bien-être à vérifier sur ses créations.",
+      "badge": "5,389 abonnés · premier repérage",
+      "unit": "Abonnés Bluesky relevés quotidiennement",
+      "series": [
+        {
+          "label": "2026-12-03",
+          "value": 5389
+        }
+      ],
+      "observation": "1 relevés, 0 jours. Au moins 7 jours nécessaires pour qualifier une progression.",
+      "caution": "Une bio déclarative ne valide ni une expertise santé ni une qualité artistique. Revue humaine avant contact.",
+      "sources": [
+        {
+          "title": "wellnesscoachjenn.bsky.social",
+          "url": "https://bsky.app/profile/wellnesscoachjenn.bsky.social",
+          "date": "2026-12-03T20:06:59.241701+00:00"
+        }
+      ],
+      "project": {
+        "format": "Entretien ou test de collaboration",
+        "duration": "Test de 1 à 3 semaines, estimation",
+        "decision": "Examiner ses créations, puis contacter le talent après revue humaine.",
+        "condition": "L’audience ne prouve ni le talent artistique ni son adéquation à Mediawan."
+      },
+      "proposal": null,
+      "comparison": null,
+      "score": null,
+      "engine": {
+        "profile": {
+          "did": "did:plc:4ebjozziat7aa5sd2tyf7dma",
+          "handle": "wellnesscoachjenn.bsky.social",
+          "displayName": "",
+          "description": "Holistic Wellness Coach, Nurse, Wife & Mom",
+          "followersCount": 5389,
+          "postsCount": 82,
+          "url": "https://bsky.app/profile/wellnesscoachjenn.bsky.social",
+          "collected": "2026-12-03T20:06:59.241701+00:00"
+        },
+        "tracking_days": 0,
+        "updated": "2026-12-03T20:06:59.241701+00:00"
+      }
+    },
+    {
+      "id": "talent-66c2433a0a1c",
+      "axes": [
+        "talents"
+      ],
+      "lane": "watch",
+      "title": "yoga berri weiss 🧘‍♂️⚾️📺",
+      "summary": "Créateur déclaré dans sa biographie publique. Adéquation bien-être à vérifier sur ses créations.",
+      "badge": "1,970 abonnés · premier repérage",
+      "unit": "Abonnés Bluesky relevés quotidiennement",
+      "series": [
+        {
+          "label": "2026-12-03",
+          "value": 1970
+        }
+      ],
+      "observation": "1 relevés, 0 jours. Au moins 7 jours nécessaires pour qualifier une progression.",
+      "caution": "Une bio déclarative ne valide ni une expertise santé ni une qualité artistique. Revue humaine avant contact.",
+      "sources": [
+        {
+          "title": "katie.hipopener.com",
+          "url": "https://bsky.app/profile/katie.hipopener.com",
+          "date": "2026-12-03T20:07:00.500772+00:00"
+        }
+      ],
+      "project": {
+        "format": "Entretien ou test de collaboration",
+        "duration": "Test de 1 à 3 semaines, estimation",
+        "decision": "Examiner ses créations, puis contacter le talent après revue humaine.",
+        "condition": "L’audience ne prouve ni le talent artistique ni son adéquation à Mediawan."
+      },
+      "proposal": null,
+      "comparison": null,
+      "score": null,
+      "engine": {
+        "profile": {
+          "did": "did:plc:apztdp7vgoxad2dmxgmw7spq",
+          "handle": "katie.hipopener.com",
+          "displayName": "yoga berri weiss 🧘‍♂️⚾️📺",
+          "description": "not a huge baseball fan, i’m just doing a bit\n\ni mean, i don't *dislike* baseball\n\nnevermind\n\nHello to Jason Isaacs\n\nyoga teacher me is @hipopener.com",
+          "followersCount": 1970,
+          "postsCount": 24819,
+          "url": "https://bsky.app/profile/katie.hipopener.com",
+          "collected": "2026-12-03T20:07:00.500772+00:00"
+        },
+        "tracking_days": 0,
+        "updated": "2026-12-03T20:07:00.500772+00:00"
+      }
+    }
+  ],
+  "run": {
+    "id": 3,
+    "started": "2026-12-03T20:04:11.101067+00:00",
+    "ended": "2026-12-03T20:04:58.358821+00:00",
+    "status": "ok"
+  },
+  "job": {
+    "running": false,
+    "done": 0,
+    "total": 0,
+    "message": "Premier relevé à lancer."
+  },
+  "health": [
+    {
+      "source": "science",
+      "status": "ok",
+      "detail": "12 sujets reçus ; 0 échecs. Dernier relevé réussi conservé, jamais remplacé par zéro.",
+      "checked": "2026-12-03T20:04:58.352465+00:00"
+    },
+    {
+      "source": "wikimedia",
+      "status": "ok",
+      "detail": "12 sujets reçus ; 0 échecs. Dernier relevé réussi conservé, jamais remplacé par zéro.",
+      "checked": "2026-12-03T20:04:58.352514+00:00"
+    },
+    {
+      "source": "mastodon",
+      "status": "ok",
+      "detail": "12 sujets reçus ; 0 échecs. Dernier relevé réussi conservé, jamais remplacé par zéro.",
+      "checked": "2026-12-03T20:04:58.352521+00:00"
+    },
+    {
+      "source": "bluesky",
+      "status": "ok",
+      "detail": "12 sujets reçus ; 0 échecs. Dernier relevé réussi conservé, jamais remplacé par zéro.",
+      "checked": "2026-12-03T20:04:58.352526+00:00"
+    },
+    {
+      "source": "youtube",
+      "status": "disconnected",
+      "detail": "Connecteur officiel disponible ; clé à fournir pour les relevés. Aucun score dérivé de YouTube sans autorisation dédiée.",
+      "checked": "2026-12-03T20:04:58.352540+00:00"
+    }
+  ],
+  "discoveries": [
+    {
+      "id": "6d19d7f84196",
+      "label": "#meditation",
+      "query": "meditation",
+      "authors": 10,
+      "evidence": [
+        "https://bsky.app/profile/magickme.bsky.social/post/3mzymytq3eg2c",
+        "https://bsky.app/profile/podcastsbybeth.bsky.social/post/3n2vevuf5pn2y",
+        "https://bsky.app/profile/sacredfrequency.bsky.social/post/3mzpk3vjask2g",
+        "https://bsky.app/profile/r-meditation.at.shendrick.net/post/3n2a5gkufc227",
+        "https://bsky.app/profile/sendensana.bsky.social/post/3n35jpaotis2z"
+      ],
+      "discovered": "2026-12-03T20:04:58.343963+00:00",
+      "tracked": 0
+    },
+    {
+      "id": "73aad88fc848",
+      "label": "#mindfulness",
+      "query": "mindfulness",
+      "authors": 8,
+      "evidence": [
+        "https://bsky.app/profile/jackbare.bsky.social/post/3mzsdpsopek2q",
+        "https://bsky.app/profile/baremind.health/post/3mzkvvi2yrs2x",
+        "https://bsky.app/profile/bicmmsc.bsky.social/post/3n2pntecbds2q",
+        "https://bsky.app/profile/sendensana.bsky.social/post/3n35jpaotis2z",
+        "https://bsky.app/profile/lightholistics.bsky.social/post/3n2wd3eoiy22w"
+      ],
+      "discovered": "2026-12-03T20:04:58.343974+00:00",
+      "tracked": 0
+    },
+    {
+      "id": "51ad004da7a2",
+      "label": "#vtuber",
+      "query": "vtuber",
+      "authors": 6,
+      "evidence": [
+        "https://bsky.app/profile/lucielovelle.net/post/3n22wcizdxs2g",
+        "https://bsky.app/profile/minxthetiger.bsky.social/post/3n2mlhe4qjk2w",
+        "https://bsky.app/profile/dubafett.bsky.social/post/3n35wnefgwk2i",
+        "https://bsky.app/profile/candibaja.bsky.social/post/3n3pwbmtruk2h",
+        "https://bsky.app/profile/aisuuchibivt.bsky.social/post/3n3plddqnns2w"
+      ],
+      "discovered": "2026-12-03T20:04:58.343825+00:00",
+      "tracked": 0
+    },
+    {
+      "id": "3a03dc4bfc95",
+      "label": "#sauna",
+      "query": "sauna",
+      "authors": 6,
+      "evidence": [
+        "https://bsky.app/profile/nwgl-news.bsky.social/post/3n3oc46fughhg",
+        "https://bsky.app/profile/elementspgh.bsky.social/post/3mzvrgyou2e2d",
+        "https://bsky.app/profile/saunazilla.bsky.social/post/3mzvat35cof2x",
+        "https://bsky.app/profile/indexasp.bsky.social/post/3n2mncqqqr22f",
+        "https://bsky.app/profile/honmonojpen.bsky.social/post/3n36tvnbxi725"
+      ],
+      "discovered": "2026-12-03T20:04:58.343984+00:00",
+      "tracked": 0
+    },
+    {
+      "id": "2603bfe81162",
+      "label": "#peptides",
+      "query": "peptides",
+      "authors": 6,
+      "evidence": [
+        "https://bsky.app/profile/usjournalmagazine.bsky.social/post/3n2cwtsszrk2x",
+        "https://bsky.app/profile/robertlufkinmd.bsky.social/post/3mznluw23ma24",
+        "https://bsky.app/profile/cavirpeps.bsky.social/post/3n2gxn5gj4z22",
+        "https://bsky.app/profile/kevinphomd.bsky.social/post/3n2cec7g7te25",
+        "https://bsky.app/profile/gmj-georgia.bsky.social/post/3n25mmlwtgi2g"
+      ],
+      "discovered": "2026-12-03T20:04:58.344010+00:00",
+      "tracked": 0
+    },
+    {
+      "id": "b5610de1f6ff",
+      "label": "#beauty",
+      "query": "beauty",
+      "authors": 5,
+      "evidence": [
+        "https://bsky.app/profile/travelingadvisor.bsky.social/post/3n3opfkvkav2d",
+        "https://bsky.app/profile/woottactics.bsky.social/post/3n3pjiak4yc2b",
+        "https://bsky.app/profile/vakw.bsky.social/post/3mzubay6vnu2f",
+        "https://bsky.app/profile/evesgardenofdeals.bsky.social/post/3n2egdrk6nk2b",
+        "https://bsky.app/profile/justpastemovies.bsky.social/post/3n34u77mwiq2v"
+      ],
+      "discovered": "2026-12-03T20:04:58.343849+00:00",
+      "tracked": 0
+    },
+    {
+      "id": "257c4a121ae5",
+      "label": "#nutrition",
+      "query": "nutrition",
+      "authors": 5,
+      "evidence": [
+        "https://bsky.app/profile/docteurfitness.bsky.social/post/3n2xrv7kn622t",
+        "https://bsky.app/profile/biohackingpathway.bsky.social/post/3n3p5c4lwdq2r",
+        "https://bsky.app/profile/2heartswellness.bsky.social/post/3n3oruea34e2i",
+        "https://bsky.app/profile/growhyzr.bsky.social/post/3mzqbbgxkvs23",
+        "https://bsky.app/profile/nicolelamarco.bsky.social/post/3n3fhmaruk22p"
+      ],
+      "discovered": "2026-12-03T20:04:58.343868+00:00",
+      "tracked": 0
+    },
+    {
+      "id": "e2c4015aa6dc",
+      "label": "#dlsite",
+      "query": "dlsite",
+      "authors": 5,
+      "evidence": [
+        "https://bsky.app/profile/game.doujin.biz/post/3n3pobmmoza2z",
+        "https://bsky.app/profile/dlsite.doujin.biz/post/3n3poz2eyio2o",
+        "https://bsky.app/profile/manga.doujin.biz/post/3n3prbxhxvp2m",
+        "https://bsky.app/profile/osusume-net.bsky.social/post/3n35yllw7l225",
+        "https://bsky.app/profile/ranking.doujin.biz/post/3n3povkwty225"
+      ],
+      "discovered": "2026-12-03T20:04:58.343909+00:00",
+      "tracked": 0
+    },
+    {
+      "id": "bb0ded3b72b4",
+      "label": "#roleplay",
+      "query": "roleplay",
+      "authors": 4,
+      "evidence": [
+        "https://bsky.app/profile/hypnotichanna.bsky.social/post/3n2mqe2x2b22k",
+        "https://bsky.app/profile/emilynnvo.bsky.social/post/3n36533wtr22r",
+        "https://bsky.app/profile/marcherwitch.bsky.social/post/3n3ptri7eg22d",
+        "https://bsky.app/profile/lilsleepyboi.bsky.social/post/3n3pswwoke22s"
+      ],
+      "discovered": "2026-12-03T20:04:58.343920+00:00",
+      "tracked": 0
+    },
+    {
+      "id": "ca3142d55e00",
+      "label": "#yoga",
+      "query": "yoga",
+      "authors": 4,
+      "evidence": [
+        "https://bsky.app/profile/lucenthealing.bsky.social/post/3mzut3ssm3s2d",
+        "https://bsky.app/profile/thsstudio.bsky.social/post/3n277lb4v3k2a",
+        "https://bsky.app/profile/lightholistics.bsky.social/post/3n2wd3eoiy22w",
+        "https://bsky.app/profile/vk94kl52.bsky.social/post/3n37worbkbc27"
+      ],
+      "discovered": "2026-12-03T20:04:58.343968+00:00",
+      "tracked": 0
+    },
+    {
+      "id": "5980843ecb9c",
+      "label": "#brea",
+      "query": "brea",
+      "authors": 4,
+      "evidence": [
+        "https://bsky.app/profile/prblg.bsky.social/post/3n2bn75csqs2o",
+        "https://bsky.app/profile/alisteningspace.bsky.social/post/3n336dymslk2u",
+        "https://bsky.app/profile/insightflowai.bsky.social/post/3n2sgfudg342p",
+        "https://bsky.app/profile/markjeromehughes.bsky.social/post/3n3hsjk4tvf25"
+      ],
+      "discovered": "2026-12-03T20:04:58.343979+00:00",
+      "tracked": 0
+    },
+    {
+      "id": "59558ac121fa",
+      "label": "#guthealth",
+      "query": "guthealth",
+      "authors": 3,
+      "evidence": [
+        "https://bsky.app/profile/raywong59.bsky.social/post/3n3pnyt2cus2q",
+        "https://bsky.app/profile/2heartswellness.bsky.social/post/3n3oruea34e2i",
+        "https://bsky.app/profile/growhyzr.bsky.social/post/3mzqbbgxkvs23"
+      ],
+      "discovered": "2026-12-03T20:04:58.330230+00:00",
+      "tracked": 0
+    }
+  ],
+  "generated_at": "2026-12-03T20:07:08.692468+00:00",
+  "next_check": "Toutes les 24 heures tant que le serveur fonctionne. Rattrapage au redémarrage si le dernier relevé a plus de 24 heures.",
+  "docs": {
+    "bluesky": "https://docs.bsky.app/docs/api/app-bsky-feed-search-posts",
+    "mastodon": "https://docs.joinmastodon.org/methods/tags/",
+    "wikimedia": "https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/reference/page-views.html",
+    "youtube": "https://developers.google.com/youtube/data/reference/search/list"
+  },
+  "method": "Indice de priorité, pas probabilité : croissance40%, accélération15%, jours actifs25%, auteurs20%, normalisés entre0 et1. Échantillon plafonné ou base<3 : pas de score. Court terme si +30%, au moins8 posts,5 auteurs,3 jours actifs ; long terme seulement avec progression sociale et historique Wikimedia≥2 ans en hausse≥10%.",
+  "definitions": {
+    "content": "Thèmes, univers et formats du bien-être",
+    "consumption": "Produits et pratiques de bien-être discutés ; aucun achat mesuré",
+    "talents": "Créateurs publics à examiner ; progression suivie sur plusieurs relevés"
+  },
+  "limits": [
+    "Pas de prédiction certaine ni de probabilité de succès.",
+    "Bluesky et une instance Mastodon ne représentent pas TikTok, la France ou tout Internet.",
+    "Wikimedia sert de contexte long, jamais de preuve d’achat.",
+    "Les données scientifiques ne déterminent pas le score.",
+    "Les sujets sans progression restent en veille, pas présentés comme nouvelles tendances."
+  ]
+}

@@ -1,0 +1,7 @@
+.git
+.qa
+.release
+__pycache__
+*.sqlite3*
+.env
+secrets

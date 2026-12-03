@@ -1,0 +1,1 @@
+(()=>{const cards=[...document.querySelectorAll('.process-step')];for(const card of cards){card.addEventListener('pointermove',ev=>{const r=card.getBoundingClientRect();card.style.setProperty('--glass-x',`${100*(ev.clientX-r.left)/r.width}%`);card.style.setProperty('--glass-y',`${100*(ev.clientY-r.top)/r.height}%`);});}})();

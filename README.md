@@ -1,0 +1,67 @@
+# Mediawan · Radar bien-être
+
+Prototype étudiant de veille éditoriale. Trois axes : **contenu**, **consommation**, **talents**. Les signaux sont calculés à partir de données publiques réelles. Un score est un outil de tri, pas une prédiction certaine.
+
+## Ouvrir le site sur son ordinateur
+
+1. Télécharger le dépôt avec **Code → Download ZIP**, puis décompresser tout le dossier.
+2. Installer Python **3.10 ou plus récent** si nécessaire : https://www.python.org/downloads/ . Sous Windows, cocher « Add Python to PATH ».
+3. Sous Windows, double-cliquer sur **Lancer-Radar.cmd**. Sinon ouvrir un terminal dans ce dossier et taper :
+
+```sh
+python launch.py
+# Sur Mac/Linux : python3 launch.py
+```
+
+Le navigateur ouvre http://127.0.0.1:8504/app.html . Garder le terminal ouvert. Aucune bibliothèque Python à installer. Les fichiers graphiques et polices sont inclus localement.
+
+## Ce qui fonctionne
+
+- Collecte publique Bluesky : quatre semaines closes comparées, publications et liens exacts, auteurs distincts, jours actifs.
+- Mastodon : historique des hashtags depuis mastodon.social, confirmation distincte sur trois jours contre trois jours.
+- Wikimedia : trois ans d’attention quotidienne, mise en contexte des sujets longs. Une page générale ne prouve pas une pratique précise.
+- Europe PMC : références bibliographiques séparées des preuves de tendance.
+- Découverte de mots/hashtags supplémentaires ; bouton pour les ajouter au suivi en contenu ou consommation. Revue humaine nécessaire.
+- Talents : recherche de profils professionnels déclarés, vérification de leur biographie bien-être et relevés quotidiens d’abonnés. **Au moins 7 jours et une base suffisante sont nécessaires avant de parler de progression.** Pas de faux historique.
+- Actualisation au démarrage puis toutes les 24 heures pendant que le serveur fonctionne. Bouton **Actualiser** pour lancer une collecte manuelle. Données et exécutions dans SQLite local.
+- Trois horizons : test rapide, projet long à étudier, veille. Un projet long exige des preuves longues et une progression sociale ; aucun feu vert automatique à un film de deux ans.
+- Utilité marginale : import de mesures anonymes répétées, comparaison appariée entre q et q+1. Aucun résultat de satisfaction n’est déduit des vues.
+
+## YouTube (facultatif)
+
+Dans **Sources et fonctionnement**, saisir une clé YouTube Data API v3. Elle reste seulement en mémoire jusqu’à l’arrêt du serveur. Cliquer ensuite sur Actualiser.
+
+Pour le suivi après redémarrage, la personne qui héberge peut définir `YOUTUBE_API_KEY` dans son propre environnement. Ne jamais déposer une clé dans le dépôt. Aucune clé n’est fournie dans ce projet.
+
+YouTube fournit les vidéos et compteurs officiels, **hors score du radar** : ses conditions limitent les métriques dérivées sans autorisation spécifique. Les données API non autorisées sont purgées au-delà de 30 jours. Documentation : https://developers.google.com/youtube/terms/developer-policies .
+
+## Comprendre les résultats
+
+Voir [METHODS.md](METHODS.md). Un échantillon plafonné, une source indisponible ou une base trop petite ne deviennent jamais une preuve de croissance. Une ancienne observation reste datée et passe en veille si elle est trop ancienne.
+
+Le premier lancement sur un nouvel ordinateur constitue une nouvelle base de suivi des talents. Les données d’un autre ordinateur ne sont pas automatiquement fusionnées. Le fichier `output/engine-live.json` est un relevé de démonstration daté, **pas une collecte à l’ouverture**. Les nouvelles observations sont téléchargées par le serveur.
+
+PC éteint / serveur arrêté : aucune collecte. Pour un suivi permanent, héberger le serveur sur une machine toujours allumée. Le lancement local utilise uniquement l’adresse loopback.
+
+## Docker (optionnel)
+
+```sh
+docker build -t mediawan-radar .
+docker run --rm -p 127.0.0.1:8504:8504 -v mediawan-radar-data:/app/data mediawan-radar
+```
+
+Puis ouvrir http://127.0.0.1:8504/app.html .
+
+## Vérifier le moteur
+
+```sh
+python -m unittest test_trend_engine.py
+```
+
+Tests : fenêtres manquantes, plafonds, base nulle, diffusion entre auteurs, normalisation, temps long, utilité appariée et validation de la clé. Aucun accès réseau pendant ces tests.
+
+## Fichiers et confidentialité
+
+`server.py` : serveur local. `trend_engine.py` : collecte, historique, sélection. `utility_evidence.py` : relevés volontaires. `output/` : interface et assets. `data/` : bases locales, ignorées par Git. Aucune donnée personnelle de questionnaire, clé, PDF d’école ou historique privé n’est inclus.
+
+Photos d’ambiance Unsplash : crédits dans `output/assets/photos/credits.html`. Les visuels détourés et le lettrage chrome sont générés ; ils ne représentent pas des collaborateurs Mediawan. Les scènes utilisent une profondeur WebGL/CSS et une simulation fluide WebGL ; pas une caméra filmée sous tous les angles. Licences des bibliothèques et de Manrope dans `output/assets/`. Interface inspirée de Tenzio, sans réutilisation de ses photos ou modèles.
