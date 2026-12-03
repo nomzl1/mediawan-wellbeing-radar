@@ -187,6 +187,7 @@ def mastodon_confirmation(value):
     return {'prior':old,'recent':new,'growth':new/old-1 if old>=3 else None,'period':'3 jours clos contre 3 jours précédents'}
 
 def project(axis,lane):
+    if axis=='talents' and lane=='long':return {'format':'Documentaire ou collaboration récurrente à étudier','duration':'3 à 12 mois, estimation à confirmer','decision':'Examiner ses créations et tester une collaboration avant tout développement long.','condition':'Six mois de progression observée ne garantissent pas la notoriété future ; aucun casting automatique.'}
     if axis=='talents':return {'format':'Entretien ou test de collaboration','duration':'Test de 1 à 3 semaines, estimation','decision':'Examiner ses créations, puis contacter le talent après revue humaine.','condition':'L’audience ne prouve ni le talent artistique ni son adéquation à Mediawan.'}
     if lane=='long':return {'format':'Documentaire ou développement de série','duration':'6 à 18 mois, estimation ; film 2–3 ans seulement après validation dédiée','decision':'Ouvrir une étude de développement, puis vérifier l’intérêt à chaque étape.','condition':'Deux ans de passé ne garantissent pas deux ans de demande future. Aucun feu vert de film automatique.'}
     if lane=='short':return {'format':'Capsule sociale ou entretien court','duration':'2 à 10 jours de fabrication, estimation','decision':'Proposer un test éditorial rapide avant que le signal ne retombe.','condition':'Hausse récente observée ; sa durée future reste incertaine.'}
@@ -404,8 +405,14 @@ def talent_cases(db):
         old_count=old.get('followersCount') or 0;new_count=p.get('followersCount') or 0
         growth=new_count/old_count-1 if old_count>=20 and days>=7 else None
         rising=growth is not None and growth>=.1 and new_count-old_count>=20
-        title=p.get('displayName') or p['handle'];pr=project('talents','short' if rising else 'watch')
-        values.append({'id':'talent-'+hashlib.sha256(p['did'].encode()).hexdigest()[:12],'axes':['talents'],'lane':'short' if rising else 'watch','title':title,'summary':'Créateur déclaré dans sa biographie publique. Adéquation bien-être à vérifier sur ses créations.','badge':f'{growth:+.0%} abonnés en {days} jours' if growth is not None else f'{new_count:,} abonnés · premier repérage',
+        stale=(now()-dt.datetime.fromisoformat(p['collected'])).total_seconds()>129600
+        if stale:rising=False
+        baseline=[r for r in rows if (dt.date.fromisoformat(rows[-1]['day'])-dt.date.fromisoformat(r['day'])).days>=90]
+        baseline_count=(json.loads(baseline[-1]['payload']).get('followersCount') or 0) if baseline else 0
+        durable=rising and days>=180 and len(rows)>=26 and baseline_count>=20 and new_count/baseline_count>=1.1
+        lane='long' if durable else 'short' if rising else 'watch'
+        title=p.get('displayName') or p['handle'];pr=project('talents',lane)
+        values.append({'id':'talent-'+hashlib.sha256(p['did'].encode()).hexdigest()[:12],'axes':['talents'],'lane':lane,'title':title,'summary':'Créateur déclaré dans sa biographie publique. Adéquation bien-être à vérifier sur ses créations.','badge':f'{growth:+.0%} abonnés en {days} jours' if growth is not None else f'{new_count:,} abonnés · premier repérage',
           'unit':'Abonnés Bluesky relevés quotidiennement','series':[{'label':r['day'],'value':json.loads(r['payload']).get('followersCount') or 0} for r in rows],
           'observation':f'{len(rows)} relevés, {days} jours. Au moins 7 jours nécessaires pour qualifier une progression.',
           'caution':'Une bio déclarative ne valide ni une expertise santé ni une qualité artistique. Revue humaine avant contact.',
@@ -424,6 +431,23 @@ def snapshot():
                     payloads[source]=json.loads(row['payload'])
                     payloads.setdefault('_collected',{})[source]=row['ended']
             if payloads:cases.append(case_from(t,payloads))
+        # A fresh cloud runner may lose one provider. Preserve dated public
+        # cases missing from this run instead of silently erasing them.
+        previous_path=ROOT/'output/engine-live.json'
+        if previous_path.exists():
+            try:
+                previous=json.loads(previous_path.read_text(encoding='utf-8'))
+                present={c['id'] for c in cases}
+                valid={'live-'+t[0] for t in catalog()}
+                for c in previous.get('cases',[]):
+                    if c['id'] not in present and c['id'] in valid:
+                        c['embedded_case']=True
+                        collected=c.get('engine',{}).get('updated')
+                        if not collected or (now()-dt.datetime.fromisoformat(collected)).total_seconds()>129600:
+                            c['lane']='watch';c['score']=None;c['project']=project(c['axes'][0],'watch')
+                            c['summary']='Dernier relevé réussi ancien : nouvelle mesure nécessaire.'
+                        cases.append(c)
+            except (ValueError,TypeError):pass
         cases+=talent_cases(db)
         for c in cases:
             u=utility_evidence.summary(c['id'])
@@ -432,7 +456,7 @@ def snapshot():
             if u['signal']=='fast_decay':
                 c['project']['decision']='Privilégier un test court : le panel déclare une lassitude rapide. '+c['project']['decision']
                 if c['lane']=='long':
-                    c['lane']='watch';c['project']=project(c['axes'][0],'watch')
+                    c['lane']='watch';c['score']=None;c['project']=project(c['axes'][0],'watch')
                     c['summary']='Historique durable mais lassitude rapide du panel : contradiction à examiner.'
         documents=[]
         for row in db.execute("SELECT o.topic,o.payload FROM observations o JOIN runs r ON r.id=o.run WHERE o.source='bluesky' AND r.ended IS NOT NULL AND r.started>?",((now()-dt.timedelta(days=30)).isoformat(),)):
@@ -456,7 +480,7 @@ def snapshot():
             except (ValueError,TypeError):pass
         return {'cases':cases,'run':dict(run) if run else None,'job':dict(JOB),'health':[dict(r) for r in db.execute('SELECT * FROM health')],
           'discoveries':[{**dict(r),'evidence':json.loads(r['evidence'])} for r in db.execute('SELECT * FROM candidates ORDER BY authors DESC LIMIT 12')],
-          'research':{'documents':research_count,'method':'BM25 · synthèse extractive sourcée, sans LLM payant'},'generated_at':stamp(),'next_check':'Toutes les 24 heures tant que le serveur fonctionne. Rattrapage au redémarrage si le dernier relevé a plus de 24 heures.',
+          'research':{'documents':research_count,'method':'BM25 · synthèse extractive sourcée, sans LLM payant'},'generated_at':stamp(),'next_check':'Local : toutes les 24 h avec le serveur ouvert, rattrapage au redémarrage. GitHub : collecte programmée chaque jour à 06:15 UTC (déclenchement possiblement retardé), dernier JSON dans le dépôt.',
           'docs':DOCS,'method':'Indice de priorité, pas probabilité : croissance40%, accélération15%, jours actifs25%, auteurs20%, normalisés entre0 et1. Échantillon plafonné ou base<3 : pas de score. Court terme si +30%, au moins8 posts,5 auteurs,3 jours actifs ; long terme seulement avec progression sociale et historique Wikimedia≥2 ans en hausse≥10%.',
           'definitions':{'content':'Thèmes, univers et formats du bien-être','consumption':'Produits et pratiques de bien-être discutés ; aucun achat mesuré','talents':'Créateurs publics à examiner ; progression suivie sur plusieurs relevés'},
           'limits':['Pas de prédiction certaine ni de probabilité de succès.','Bluesky et une instance Mastodon ne représentent pas TikTok, la France ou tout Internet.','Wikimedia sert de contexte long, jamais de preuve d’achat.','Les données scientifiques ne déterminent pas le score.','Les sujets sans progression restent en veille, pas présentés comme nouvelles tendances.']}

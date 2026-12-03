@@ -28,4 +28,17 @@ class ResearchTests(unittest.TestCase):
     self.assertEqual(result['cohort'],5)
    self.assertEqual(u.summary('absent')['signal'],'insufficient')
 
+class RecoveryTests(unittest.TestCase):
+ def test_clean_host_keeps_dated_public_case_when_provider_fails(self):
+  import json
+  with tempfile.TemporaryDirectory() as d:
+   root=Path(d);(root/'data').mkdir();(root/'output').mkdir()
+   case={'id':'live-sleep-stories','title':'Sleep stories','axes':['content'],'lane':'short','score':50,'engine':{'updated':t.stamp()},'sources':[],'project':t.project('content','short')}
+   (root/'output/engine-live.json').write_text(json.dumps({'cases':[case],'discoveries':[]}),encoding='utf-8')
+   with patch.object(t,'ROOT',root),patch.object(t,'DB',root/'data/t.db'),patch.object(u,'DB',root/'data/u.db'),patch.object(r,'DB',root/'data/r.db'):
+    value=t.snapshot()
+    saved=next(c for c in value['cases'] if c['id']==case['id'])
+    self.assertTrue(saved['embedded_case'])
+    self.assertEqual(saved['engine']['updated'],case['engine']['updated'])
+
 if __name__=='__main__':unittest.main()

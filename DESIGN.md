@@ -138,3 +138,6 @@ Méthode adaptée : **Unslop by Damir Sokolovsky**, [heydamir/unslop](https://gi
 - Don't présenter un relief texturé comme un modèle volumétrique complet ou une vue à 360°.
 
 Not canonized : les alias historiques de couleur et sélecteurs de téléphone inactifs, les petites légendes à 11px, les éventuels kickers décoratifs et les anciens comptes rendus contradictoires ne sont pas des motifs à étendre. Aucune correction UI ni modification des données dans cette passe documentaire.
+
+## Recherche et mesures (3 décembre)
+Le travail conserve la vue liste/analyse. Recherche documentaire repliée sous le filtre ; ouverture d’un résultat ferme la recherche et sélectionne son dossier dans le bon axe. Deux contrôles de période changent la courbe, sans mélanger les unités. Les justifications détaillées restent repliées ; l’utilité marginale expose un statut court et ouvre les mesures appariées. Ne pas remplacer un résultat absent par une simulation. Collecte quotidienne locale et workflow GitHub documentés dans METHODS.md.
