@@ -1,8 +1,11 @@
 # Mediawan · Radar bien-être
 
-Prototype étudiant de veille éditoriale. Trois axes : **contenu**, **consommation**, **talents**. Les signaux sont calculés à partir de données publiques réelles. Un score est un outil de tri, pas une prédiction certaine.
+Prototype étudiant de veille éditoriale. Trois axes : **contenu**, **consommation**, **talents**. La console relie des indicateurs documentés à une proposition de média. **Mesures** affiche les observations ; **Modèle** permet de tester une simulation de décroissance de l’utilité marginale. Le classement du prototype reste estimatif.
 
 ## Ouvrir le site sur son ordinateur
+
+**Pour l’équipe :** aucune clé API ni Docker nécessaire pour lancer la démonstration. Le code, les polices, les visuels et un relevé public daté sont inclus.
+
 
 1. Télécharger le dépôt avec **Code → Download ZIP**, puis décompresser tout le dossier.
 2. Installer Python **3.10 ou plus récent** si nécessaire : https://www.python.org/downloads/ . Sous Windows, cocher « Add Python to PATH ».
@@ -21,10 +24,10 @@ Le navigateur ouvre http://127.0.0.1:8504/app.html . Garder le terminal ouvert. 
 - Mastodon : historique des hashtags depuis mastodon.social, confirmation distincte sur trois jours contre trois jours.
 - Wikimedia : trois ans d’attention quotidienne, mise en contexte des sujets longs. Une page générale ne prouve pas une pratique précise.
 - Europe PMC : références bibliographiques séparées des preuves de tendance.
-- Découverte de mots/hashtags supplémentaires ; bouton pour les ajouter au suivi en contenu ou consommation. Revue humaine nécessaire.
+- Découverte de mots/hashtags supplémentaires en arrière-plan ; les dossiers affichés sont filtrés selon les preuves disponibles.
 - Talents : recherche de profils professionnels déclarés, vérification de leur biographie bien-être et relevés quotidiens d’abonnés. **Au moins 7 jours et une base suffisante sont nécessaires avant de parler de progression.** Pas de faux historique.
 - Actualisation au démarrage puis toutes les 24 heures pendant que le serveur fonctionne. Bouton **Actualiser** pour lancer une collecte manuelle. Données et exécutions dans SQLite local.
-- Trois horizons : test rapide, projet long à étudier, veille. Un projet long exige des preuves longues et une progression sociale ; aucun feu vert automatique à un film de deux ans.
+- Console interactive : courbe → court/long terme → projet Mediawan. Les paramètres du mode Modèle sont illustratifs ; les données réelles restent séparées.
 - Utilité marginale : import de mesures anonymes répétées, comparaison appariée entre q et q+1. Aucun résultat de satisfaction n’est déduit des vues.
 
 ## YouTube (facultatif)
@@ -39,9 +42,9 @@ YouTube fournit les vidéos et compteurs officiels, **hors score du radar** : se
 
 Voir [METHODS.md](METHODS.md). Un échantillon plafonné, une source indisponible ou une base trop petite ne deviennent jamais une preuve de croissance. Une ancienne observation reste datée et passe en veille si elle est trop ancienne.
 
-Le premier lancement sur un nouvel ordinateur constitue une nouvelle base de suivi des talents. Les données d’un autre ordinateur ne sont pas automatiquement fusionnées. Le fichier `output/engine-live.json` est un relevé de démonstration daté, **pas une collecte à l’ouverture**. Les nouvelles observations sont téléchargées par le serveur.
+Le dépôt contient un relevé public daté dans `output/engine-live.json`. Le suivi reprend les historiques publics disponibles ; les nouvelles observations sont collectées par le serveur. Les questionnaires privés restent propres à chaque ordinateur et ne sont pas fusionnés.
 
-PC éteint / serveur arrêté : aucune collecte. Pour un suivi permanent, héberger le serveur sur une machine toujours allumée. Le lancement local utilise uniquement l’adresse loopback.
+Serveur local arrêté : sa collecte locale s’arrête. Le workflow **GitHub Actions → Daily wellbeing radar** poursuit séparément le relevé quotidien et publie le JSON dans ce dépôt. Pour récupérer ses derniers fichiers, télécharger à nouveau le ZIP ou lancer `git pull`. Le site local reste accessible uniquement sur votre ordinateur.
 
 ## Docker (optionnel)
 
