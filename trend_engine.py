@@ -14,6 +14,7 @@ import sqlite3
 import threading
 import time
 import radar_research
+import benefit_evidence
 import utility_evidence
 from urllib.parse import quote, urlencode
 from urllib.request import Request, urlopen
@@ -26,6 +27,8 @@ JOB = {'running': False, 'done': 0, 'total': 0, 'message': 'Premier relevé à l
 SESSION_KEY = None
 # These are queries to test, not a list of proclaimed trends.
 CATALOG = [
+ ('cyclic-sighing','Soupir cyclique','"cyclic sighing"','cyclicsighing',None,'consumption'),
+ ('meditation-guided','Méditation de pleine conscience','"mindfulness meditation"','guidedmeditation',None,'content'),
  ('sleepmaxxing','Sleepmaxxing','sleepmaxxing','sleepmaxxing','Sleep','content'),
  ('sleep-stories','Histoires pour dormir','"sleep stories"','sleepstories','Sleep','content'),
  ('somatic','Exercices somatiques','"somatic exercise"','somatic','Somatics','content'),
@@ -434,7 +437,7 @@ def snapshot():
                 if row:
                     payloads[source]=json.loads(row['payload'])
                     payloads.setdefault('_collected',{})[source]=row['ended']
-            if payloads:cases.append(case_from(t,payloads))
+            if payloads or t[0] in ('cyclic-sighing','meditation-guided'):cases.append(case_from(t,payloads))
         # A fresh cloud runner may lose one provider. Preserve dated public
         # cases missing from this run instead of silently erasing them.
         previous_path=ROOT/'output/engine-live.json'
@@ -467,6 +470,7 @@ def snapshot():
             payload=json.loads(row['payload'])
             for window in payload.get('windows',[]):
                 documents.extend((row['topic'],p) for p in window.get('posts',[]))
+        benefit_evidence.attach(cases)
         research_count=radar_research.rebuild(cases,documents)
         cases.sort(key=lambda c:(c['lane']=='watch',-(c.get('score') or 0),c['title']))
         run=db.execute('SELECT * FROM runs ORDER BY id DESC LIMIT 1').fetchone()

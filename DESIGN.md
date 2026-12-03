@@ -141,3 +141,7 @@ Not canonized : les alias historiques de couleur et sélecteurs de téléphone i
 
 ## Recherche et mesures (3 décembre)
 Le travail conserve la vue liste/analyse. Recherche documentaire repliée sous le filtre ; ouverture d’un résultat ferme la recherche et sélectionne son dossier dans le bon axe. Deux contrôles de période changent la courbe, sans mélanger les unités. Les justifications détaillées restent repliées ; l’utilité marginale expose un statut court et ouvre les mesures appariées. Ne pas remplacer un résultat absent par une simulation. Collecte quotidienne locale et workflow GitHub documentés dans METHODS.md.
+
+
+## Vue centrée sur l’utilité estimée
+La vue principale n’affiche plus recherche, état moteur ni guide de liaison au projet. Elle filtre les cas disposant d’une trajectoire documentée, montre l’indicateur de bénéfice estimé et l’orientation court/long, puis la proposition Mediawan. Les sources exactes, la méthode et les limites restent à un clic. Les forums ont un lien direct vers le fil et un emplacement précis ; les études ont leur archive et leurs colonnes de calcul. Ne pas dessiner de courbe numérique pour un témoignage qualitatif. La collecte API continue en arrière-plan.

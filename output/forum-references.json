@@ -1,0 +1,111 @@
+{
+  "checked": "2026-12-03",
+  "method": "Repérage manuel de discussions publiques. Les extraits sont des paraphrases. Aucun scraping ni accès API Reddit. Échantillon de convenance, non représentatif.",
+  "topics": {
+    "magnesium": [
+      {
+        "title": "Magnesium glycinate gave me horrible insomnia",
+        "url": "https://www.reddit.com/r/Supplements/comments/1xukkd0/magnesium_glycinate_gave_me_horrible_insomnia/",
+        "date": "2026-11-12",
+        "locator": "Message initial · paragraphes 1 à 3",
+        "excerpt": "Bénéfice ressenti le premier jour, puis sommeil détérioré pendant la semaine suivante.",
+        "trajectory": "decline",
+        "timespan": "environ 1 semaine"
+      },
+      {
+        "title": "My weird experience with Magnesium Glycinate",
+        "url": "https://www.reddit.com/r/Supplements/comments/1pqfoph/my_weird_experience_with_magnesium_glycinate/",
+        "date": "2025-12-19",
+        "locator": "Message initial · premier paragraphe",
+        "excerpt": "Effet initial jugé favorable, puis expérience décrite comme défavorable environ deux mois après.",
+        "trajectory": "decline",
+        "timespan": "environ 2 mois"
+      },
+      {
+        "title": "Magnesium Glycinate Story",
+        "url": "https://www.reddit.com/r/Supplements/comments/1y20q69/magnesium_glycinate_story/",
+        "date": "2026-11-21",
+        "locator": "Message initial · premier paragraphe",
+        "excerpt": "L’auteur rapporte un bénéfice perçu pendant environ deux ans ; ce récit contredit une lassitude systématique.",
+        "trajectory": "maintained",
+        "timespan": "environ 2 ans"
+      }
+    ],
+    "cyclic-sighing": [
+      {
+        "title": "Has anyone tried cyclic sighing for a few months and seen benefits?",
+        "url": "https://www.reddit.com/r/breathwork/comments/1iei62q/",
+        "date": "2025-01-31",
+        "locator": "Message initial · question sur les bénéfices après plusieurs mois",
+        "excerpt": "Question et discussion sur la persistance des bénéfices ; aucun chiffre d’utilité n’en est extrait.",
+        "trajectory": "context"
+      }
+    ],
+    "meditation-guided": [
+      {
+        "title": "Benefits I’ve gained after 40 days of meditation",
+        "url": "https://www.reddit.com/r/Meditation/comments/1twpn4c/benefits_ive_gained_after_40_days_of_meditation/",
+        "date": "2026-06-04",
+        "locator": "Message initial · liste des bénéfices et dernier paragraphe",
+        "excerpt": "Témoignage de bénéfices après 40 jours ; pas de notes répétées permettant un calcul numérique.",
+        "trajectory": "context"
+      },
+      {
+        "title": "Cool benefits at 2 weeks, now they’ve gone after 1 month meditating?",
+        "url": "https://www.reddit.com/r/Meditation/comments/1tkmsbo/cool_benefits_at_2_weeks_now_theyve_gone_after_1/",
+        "date": "2026-05-22",
+        "locator": "Message initial · paragraphes 1 et 2",
+        "excerpt": "Récit opposé : bénéfices initialement ressentis puis perdus, avec changement de fréquence de pratique.",
+        "trajectory": "context"
+      }
+    ],
+    "sleep-stories": [
+      {
+        "title": "Does anyone else find sleep stories actually work?",
+        "url": "https://www.reddit.com/r/sleep/comments/1t5gr7n/does_anyone_else_find_sleep_stories_actually_work/",
+        "date": "2026-05-06",
+        "locator": "Message initial · premier paragraphe",
+        "excerpt": "Retour sur une première nuit avec une histoire Calm : bénéfice rapporté, sans trajectoire de répétition.",
+        "trajectory": "context"
+      }
+    ],
+    "fibermaxxing": [
+      {
+        "title": "Fibermaxxing is trending everywhere right now",
+        "url": "https://www.reddit.com/r/Nutrition_Healthy/comments/1xyhguo/fibermaxxing_is_trending_everywhere_right_now_a/",
+        "date": "2026-11-17",
+        "locator": "Message initial · paragraphe d’ouverture et questions finales",
+        "excerpt": "Discussion sur la circulation du terme ; ne mesure ni satisfaction ni utilité marginale.",
+        "trajectory": "context"
+      }
+    ],
+    "peptides": [
+      {
+        "title": "My experience with BPC-157 after 2+ weeks",
+        "url": "https://www.reddit.com/r/bpc_157/comments/1vpz9xb/my_experience_with_bpc157_after_2_weeks_digestion/",
+        "date": "2026-08-16",
+        "locator": "Message initial · sections « Positive effects » et « Negative effects / things I’ve noticed »",
+        "excerpt": "Témoignage mêlant bénéfices perçus et fatigue. Pas d’échelle répétée comparable : aucune utilité numérique déduite.",
+        "trajectory": "context"
+      }
+    ],
+    "asmr": [
+      {
+        "title": "New to asmr and im no longer getting tingles",
+        "url": "https://www.reddit.com/r/asmr/comments/1u960ox/discussion_new_to_asmr_and_im_no_longer_getting/",
+        "date": "2026-06-18",
+        "locator": "Message initial",
+        "excerpt": "Perte de sensation rapportée, sans calendrier ni quantité d’usages précis.",
+        "trajectory": "context"
+      },
+      {
+        "title": "Tingle again?",
+        "url": "https://www.reddit.com/r/asmr/comments/1s8357i/tingle_again_discussion/",
+        "date": "2026-03-30",
+        "locator": "Message initial",
+        "excerpt": "Un autre récit décrit le retour de la sensation : trajectoires contradictoires.",
+        "trajectory": "context"
+      }
+    ]
+  }
+}

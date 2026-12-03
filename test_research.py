@@ -32,12 +32,12 @@ class HistoryTests(unittest.TestCase):
  def test_partial_months_not_drawn_as_collapses(self):
   import datetime as dt
   rows=[{'day':'2025-01-31','value':1}]+[{'day':str(dt.date(2025,2,1)+dt.timedelta(days=i)),'value':1} for i in range(28)]+[{'day':'2025-03-01','value':1}]
-  c=t.case_from(t.CATALOG[6],{'wikimedia':{'rows':rows,'url':'https://example.org','collected':t.stamp()}})
+  c=t.case_from(next(v for v in t.CATALOG if v[0]=='creatine'),{'wikimedia':{'rows':rows,'url':'https://example.org','collected':t.stamp()}})
   self.assertEqual(c['histories']['long']['series'],[{'label':'2025-02','value':28}])
  def test_general_sleep_page_is_context_not_specific_trend(self):
   import datetime as dt
   rows=[{'day':str(dt.date(2024,1,1)+dt.timedelta(days=i)),'value':1 if i<365 else 2} for i in range(730)]
-  c=t.case_from(t.CATALOG[1],{'wikimedia':{'rows':rows,'url':'https://example.org','collected':t.stamp()}})
+  c=t.case_from(next(v for v in t.CATALOG if v[0]=='sleep-stories'),{'wikimedia':{'rows':rows,'url':'https://example.org','collected':t.stamp()}})
   self.assertFalse(c['engine']['long']['eligible'])
   self.assertIn('générale',c['engine']['long']['reason'])
 
@@ -53,5 +53,26 @@ class RecoveryTests(unittest.TestCase):
     saved=next(c for c in value['cases'] if c['id']==case['id'])
     self.assertTrue(saved['embedded_case'])
     self.assertEqual(saved['engine']['updated'],case['engine']['updated'])
+
+class PublicBenefitTests(unittest.TestCase):
+ def test_same_cohort_and_within_session_difference(self):
+  import public_benefit as b
+  rows=[]
+  for person in range(5):
+   for week in range(4):
+    for offset in range(2):rows.append({'A':str(person),'B':str(week*7+offset+1),'C':'test','D':'10','F':str(11+week),'J':'5'})
+  rows.append({'A':'incomplete','B':'1','C':'test','D':'0','F':'999','J':'5'})
+  value=b.summarize(rows)['test']
+  self.assertEqual(value['participants'],5)
+  self.assertEqual([v['value'] for v in value['weeks']],[1,2,3,4])
+  self.assertEqual(value['change_ci95'],[3,3])
+ def test_forum_proxy_never_fabricates_numeric_satisfaction(self):
+  import benefit_evidence as b
+  case={'id':'live-magnesium','sources':[]}
+  b.attach([case]);u=case['utility_evidence']
+  self.assertEqual(u['kind'],'qualitative')
+  self.assertEqual(u['series'],[])
+  self.assertNotIn('initial',u)
+  self.assertTrue(any(r['trajectory']=='maintained' for r in case['forums']))
 
 if __name__=='__main__':unittest.main()

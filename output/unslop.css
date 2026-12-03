@@ -36,3 +36,8 @@ body.enterprise-shell{--ui-primary:#f1f4f6;--ui-secondary:#bdc7cf;--ui-muted:#96
 .enterprise-shell .history-switch{display:flex;gap:16px;margin:12px 0}
 .enterprise-shell .history-switch button[aria-pressed=true]{color:#83cdeb;text-decoration:underline}
 @media(max-width:600px){.enterprise-shell .research-controls{align-items:stretch;flex-direction:column}}
+.enterprise-shell .benefit-subtitle{font-size:13px;color:#b9c9d2;margin:8px 0 20px}
+.enterprise-shell .benefit-counts{display:flex;flex-direction:column;gap:12px;padding:24px 0}
+.enterprise-shell .benefit-counts b{font-size:24px;font-weight:500;color:#dce7ed}
+.enterprise-shell .benefit-counts span{font-size:18px;color:#b9c9d2}
+.enterprise-shell .benefit-counts p{font-size:12px;color:#b9c9d2}

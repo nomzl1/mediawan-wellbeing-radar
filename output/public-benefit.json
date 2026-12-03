@@ -1,0 +1,269 @@
+{
+  "source": "https://zenodo.org/records/7531489",
+  "data_doi": "10.5061/dryad.mpg4f4r0v",
+  "paper": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947/",
+  "license": "CC0-1.0",
+  "sha256": "74cbaa41d42df0b829197d5175b842d83b13b1e4e8a07bed657a7539a0efba98",
+  "groups": {
+    "Box Breathing": {
+      "participants": 12,
+      "weeks": [
+        {
+          "label": "S1",
+          "value": 2.354761904761905
+        },
+        {
+          "label": "S2",
+          "value": 2.0595238095238093
+        },
+        {
+          "label": "S3",
+          "value": 2.668452380952381
+        },
+        {
+          "label": "S4",
+          "value": 2.6666666666666665
+        }
+      ],
+      "initial": 2.354761904761905,
+      "final": 2.6666666666666665,
+      "change": 0.3119047619047617,
+      "change_ci95": [
+        -1.201984126984127,
+        2.0694444444444446
+      ],
+      "retention": 1.1324570273003032,
+      "unit": "Points PANAS positifs gagnés après une séance",
+      "observed_days": 28,
+      "sessions": 204
+    },
+    "Slow Breathing": {
+      "participants": 12,
+      "weeks": [
+        {
+          "label": "S1",
+          "value": 0.03750000000000001
+        },
+        {
+          "label": "S2",
+          "value": 1.8138888888888889
+        },
+        {
+          "label": "S3",
+          "value": 2.1011904761904763
+        },
+        {
+          "label": "S4",
+          "value": 2.826388888888889
+        }
+      ],
+      "initial": 0.03750000000000001,
+      "final": 2.826388888888889,
+      "change": 2.7888888888888888,
+      "change_ci95": [
+        0.9291666666666666,
+        4.6930555555555555
+      ],
+      "retention": null,
+      "unit": "Points PANAS positifs gagnés après une séance",
+      "observed_days": 28,
+      "sessions": 208
+    },
+    "Super Oxygenation": {
+      "participants": 8,
+      "weeks": [
+        {
+          "label": "S1",
+          "value": 2.6889880952380953
+        },
+        {
+          "label": "S2",
+          "value": 2.625
+        },
+        {
+          "label": "S3",
+          "value": 2.4803571428571427
+        },
+        {
+          "label": "S4",
+          "value": 3.35
+        }
+      ],
+      "initial": 2.6889880952380953,
+      "final": 3.35,
+      "change": 0.6610119047619047,
+      "change_ci95": [
+        -0.8419642857142857,
+        2.3749999999999996
+      ],
+      "retention": 1.2458218040951854,
+      "unit": "Points PANAS positifs gagnés après une séance",
+      "observed_days": 28,
+      "sessions": 144
+    },
+    "Mindful Meditation": {
+      "participants": 9,
+      "weeks": [
+        {
+          "label": "S1",
+          "value": 1.774867724867725
+        },
+        {
+          "label": "S2",
+          "value": 1.5285714285714285
+        },
+        {
+          "label": "S3",
+          "value": 1.092063492063492
+        },
+        {
+          "label": "S4",
+          "value": 2.074074074074074
+        }
+      ],
+      "initial": 1.774867724867725,
+      "final": 2.074074074074074,
+      "change": 0.29920634920634903,
+      "change_ci95": [
+        -0.9722222222222221,
+        1.643121693121693
+      ],
+      "retention": 1.168579520047697,
+      "unit": "Points PANAS positifs gagnés après une séance",
+      "observed_days": 28,
+      "sessions": 163
+    }
+  },
+  "sensitivity_all_timers": {
+    "Box Breathing": {
+      "participants": 17,
+      "weeks": [
+        {
+          "label": "S1",
+          "value": 1.3927170868347338
+        },
+        {
+          "label": "S2",
+          "value": 1.8600840336134454
+        },
+        {
+          "label": "S3",
+          "value": 2.3366946778711486
+        },
+        {
+          "label": "S4",
+          "value": 2.015406162464986
+        }
+      ],
+      "initial": 1.3927170868347338,
+      "final": 2.015406162464986,
+      "change": 0.6226890756302521,
+      "change_ci95": [
+        -0.9654061624649858,
+        2.3904761904761904
+      ],
+      "retention": 1.4471037811745777,
+      "unit": "Points PANAS positifs gagnés après une séance",
+      "observed_days": 28,
+      "sessions": 388
+    },
+    "Slow Breathing": {
+      "participants": 23,
+      "weeks": [
+        {
+          "label": "S1",
+          "value": 0.7674948240165632
+        },
+        {
+          "label": "S2",
+          "value": 1.906935817805383
+        },
+        {
+          "label": "S3",
+          "value": 2.251656314699793
+        },
+        {
+          "label": "S4",
+          "value": 2.3343685300207038
+        }
+      ],
+      "initial": 0.7674948240165632,
+      "final": 2.3343685300207038,
+      "change": 1.5668737060041407,
+      "change_ci95": [
+        0.5177018633540371,
+        2.638095238095238
+      ],
+      "retention": 3.041543026706231,
+      "unit": "Points PANAS positifs gagnés après une séance",
+      "observed_days": 28,
+      "sessions": 489
+    },
+    "Super Oxygenation": {
+      "participants": 27,
+      "weeks": [
+        {
+          "label": "S1",
+          "value": 1.5962081128747796
+        },
+        {
+          "label": "S2",
+          "value": 2.3486772486772485
+        },
+        {
+          "label": "S3",
+          "value": 1.8144620811287477
+        },
+        {
+          "label": "S4",
+          "value": 2.2037037037037037
+        }
+      ],
+      "initial": 1.5962081128747796,
+      "final": 2.2037037037037037,
+      "change": 0.6074955908289241,
+      "change_ci95": [
+        -0.6731040564373898,
+        1.7608465608465609
+      ],
+      "retention": 1.3805867079166896,
+      "unit": "Points PANAS positifs gagnés après une séance",
+      "observed_days": 28,
+      "sessions": 577
+    },
+    "Mindful Meditation": {
+      "participants": 16,
+      "weeks": [
+        {
+          "label": "S1",
+          "value": 1.185267857142857
+        },
+        {
+          "label": "S2",
+          "value": 0.8436011904761905
+        },
+        {
+          "label": "S3",
+          "value": 0.740625
+        },
+        {
+          "label": "S4",
+          "value": 1.3005952380952381
+        }
+      ],
+      "initial": 1.185267857142857,
+      "final": 1.3005952380952381,
+      "change": 0.11532738095238115,
+      "change_ci95": [
+        -0.5741071428571428,
+        0.9224702380952382
+      ],
+      "retention": 1.0973006905210296,
+      "unit": "Points PANAS positifs gagnés après une séance",
+      "observed_days": 28,
+      "sessions": 353
+    }
+  },
+  "method": "Post PANAS − pré PANAS pour chaque séance ; moyenne individuelle par semaine puis moyenne sur les mêmes personnes dans les quatre semaines. Min. deux séances de ≥4 minutes par semaine. IC95 exploratoire : bootstrap apparié de 2000 tirages par participant.",
+  "limit": "Indicateur approché de bénéfice ressenti, pas une utilité économique mesurée ni une prédiction de durée. Panel sélectionné sur la complétude, observance déclarative/timer et étude de 2023 : pas un échantillon du public Mediawan. Aucun résultat au-delà de 28 jours."
+}
