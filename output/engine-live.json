@@ -8,7 +8,7 @@
       "lane": "long",
       "title": "Respiration carrée",
       "summary": "Bénéfice par séance observé pendant 28 jours ; durée collective non prédite.",
-      "badge": "+74% de publications indexées en 7 jours",
+      "badge": "+57% de publications indexées en 7 jours",
       "observation": "4 semaines closes, requête identique ; comptes uniques et jours actifs vérifiés.",
       "unit": "Publications Bluesky indexées reçues par semaine · requête précise, tous pays",
       "histories": {
@@ -16,19 +16,19 @@
           "unit": "Publications Bluesky par semaine",
           "series": [
             {
-              "label": "2026-11-24",
+              "label": "2026-11-25",
+              "value": 23
+            },
+            {
+              "label": "2026-12-02",
+              "value": 23
+            },
+            {
+              "label": "2026-12-09",
               "value": 21
             },
             {
-              "label": "2026-12-01",
-              "value": 27
-            },
-            {
-              "label": "2026-12-08",
-              "value": 19
-            },
-            {
-              "label": "2026-12-15",
+              "label": "2026-12-16",
               "value": 33
             }
           ]
@@ -41,47 +41,62 @@
       },
       "series": [
         {
-          "label": "2026-11-24",
+          "label": "2026-11-25",
+          "value": 23
+        },
+        {
+          "label": "2026-12-02",
+          "value": 23
+        },
+        {
+          "label": "2026-12-09",
           "value": 21
         },
         {
-          "label": "2026-12-01",
-          "value": 27
-        },
-        {
-          "label": "2026-12-08",
-          "value": 19
-        },
-        {
-          "label": "2026-12-15",
+          "label": "2026-12-16",
           "value": 33
         }
       ],
       "sources": [
         {
-          "title": "Bluesky · 2026-11-24 au 2026-12-01 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22box+breathing%22&sort=latest&since=2026-11-24T00%3A00%3A00Z&until=2026-12-01T00%3A00%3A00Z&limit=100",
+          "title": "Bluesky · 2026-11-25 au 2026-12-02 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22box+breathing%22&sort=latest&since=2026-11-25T00%3A00%3A00Z&until=2026-12-02T00%3A00%3A00Z&limit=100",
+          "date": "23 publications reçues · réponse non plafonnée"
+        },
+        {
+          "title": "Bluesky · 2026-12-02 au 2026-12-09 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22box+breathing%22&sort=latest&since=2026-12-02T00%3A00%3A00Z&until=2026-12-09T00%3A00%3A00Z&limit=100",
+          "date": "23 publications reçues · réponse non plafonnée"
+        },
+        {
+          "title": "Bluesky · 2026-12-09 au 2026-12-16 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22box+breathing%22&sort=latest&since=2026-12-09T00%3A00%3A00Z&until=2026-12-16T00%3A00%3A00Z&limit=100",
           "date": "21 publications reçues · réponse non plafonnée"
         },
         {
-          "title": "Bluesky · 2026-12-01 au 2026-12-08 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22box+breathing%22&sort=latest&since=2026-12-01T00%3A00%3A00Z&until=2026-12-08T00%3A00%3A00Z&limit=100",
-          "date": "27 publications reçues · réponse non plafonnée"
-        },
-        {
-          "title": "Bluesky · 2026-12-08 au 2026-12-15 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22box+breathing%22&sort=latest&since=2026-12-08T00%3A00%3A00Z&until=2026-12-15T00%3A00%3A00Z&limit=100",
-          "date": "19 publications reçues · réponse non plafonnée"
-        },
-        {
-          "title": "Bluesky · 2026-12-15 au 2026-12-22 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22box+breathing%22&sort=latest&since=2026-12-15T00%3A00%3A00Z&until=2026-12-22T00%3A00%3A00Z&limit=100",
+          "title": "Bluesky · 2026-12-16 au 2026-12-23 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22box+breathing%22&sort=latest&since=2026-12-16T00%3A00%3A00Z&until=2026-12-23T00%3A00%3A00Z&limit=100",
           "date": "33 publications reçues · réponse non plafonnée"
         },
         {
           "title": "Mastodon · #boxbreathing",
           "url": "https://mastodon.social/tags/boxbreathing",
           "date": "Historique renvoyé par mastodon.social"
+        },
+        {
+          "title": "justataskapp.bsky.social · Hi Bluesky — I'm the maker of Just a Task. Morning & bedtime routines that ring until each step is done. Free ",
+          "url": "https://bsky.app/profile/justataskapp.bsky.social/post/3n5bihgfvjs2t",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "gaiasanctuary.bsky.social · Breathwork is such a steady anchor. Do you lean toward box breathing or a longer exhale to reset?",
+          "url": "https://bsky.app/profile/gaiasanctuary.bsky.social/post/3n5bauhuije2m",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "booogdan.bsky.social · Breathe now has an Apple Watch app \n\nenjoy\n\nbreathe.boogdan.com",
+          "url": "https://bsky.app/profile/booogdan.bsky.social/post/3n5b2iovvqc2h",
+          "date": "2026-12-22"
         },
         {
           "title": "sendensana.bsky.social · ✨ Box Breathing — Navy SEAL Technique (Breath Guide)\n\nAn equal-rhythm breathing pattern for calm and clarity. ",
@@ -109,21 +124,6 @@
           "date": "2026-12-20"
         },
         {
-          "title": "eveningstarsystem.bsky.social · A free sound machine, breathing pacer and grounding tool.\n\nNo login. No ads. No data collection. Works offline",
-          "url": "https://bsky.app/profile/eveningstarsystem.bsky.social/post/3n54kctfth22v",
-          "date": "2026-12-20"
-        },
-        {
-          "title": "roughrider994.bsky.social · youtu.be/Jro_f1lEN7I?...",
-          "url": "https://bsky.app/profile/roughrider994.bsky.social/post/3n54cvwb3qk2l",
-          "date": "2026-12-20"
-        },
-        {
-          "title": "urmainegirldj.bsky.social · I haven’t been on much and forgot about doing this. Glad to have stumbled upon it again. \n\nWeek was mostly une",
-          "url": "https://bsky.app/profile/urmainegirldj.bsky.social/post/3n545sdrij225",
-          "date": "2026-12-20"
-        },
-        {
           "title": "Données du calcul",
           "url": "https://zenodo.org/records/7531489",
           "date": "Archive publique · voir protocole",
@@ -144,23 +144,23 @@
         "short": {
           "eligible": true,
           "reason": "Progression répartie entre plusieurs auteurs",
-          "score": 75,
-          "growth": 0.736842105263158,
-          "acceleration": 22,
+          "score": 66,
+          "growth": 0.5714285714285714,
+          "acceleration": 14,
           "active_days": 7,
-          "authors": 30,
+          "authors": 32,
           "persistent_weeks": 4,
           "vector": [
-            0.368421052631579,
-            1,
+            0.2857142857142857,
+            0.6666666666666666,
             1.0,
             1
           ],
           "comparable": true,
           "counts": [
+            23,
+            23,
             21,
-            27,
-            19,
             33
           ]
         },
@@ -177,15 +177,15 @@
         },
         "confirmations": 0,
         "query": "\"box breathing\"",
-        "updated": "2026-12-22T13:57:31.651923+00:00",
+        "updated": "2026-12-23T13:42:34.583527+00:00",
         "source_dates": {
-          "bluesky": "2026-12-22T13:57:31.651923+00:00",
-          "mastodon": "2026-12-22T13:57:31.651923+00:00",
-          "science": "2026-12-22T13:57:31.651923+00:00"
+          "bluesky": "2026-12-23T13:42:34.583527+00:00",
+          "mastodon": "2026-12-23T13:42:34.583527+00:00",
+          "science": "2026-12-23T13:42:34.583527+00:00"
         },
         "stale": false
       },
-      "score": 75,
+      "score": 66,
       "youtube": [],
       "science_refs": [
         {
@@ -271,7 +271,7 @@
       "lane": "short",
       "title": "Magnésium glycinate",
       "summary": "Deux récits décrivent une érosion du bénéfice ; un troisième rapporte son maintien.",
-      "badge": "-9% de publications indexées en 7 jours",
+      "badge": "-17% de publications indexées en 7 jours",
       "observation": "4 semaines closes, requête identique ; comptes uniques et jours actifs vérifiés.",
       "unit": "Publications Bluesky indexées reçues par semaine · requête précise, tous pays",
       "histories": {
@@ -279,20 +279,20 @@
           "unit": "Publications Bluesky par semaine",
           "series": [
             {
-              "label": "2026-11-24",
-              "value": 28
+              "label": "2026-11-25",
+              "value": 26
             },
             {
-              "label": "2026-12-01",
+              "label": "2026-12-02",
               "value": 34
             },
             {
-              "label": "2026-12-08",
-              "value": 45
+              "label": "2026-12-09",
+              "value": 47
             },
             {
-              "label": "2026-12-15",
-              "value": 41
+              "label": "2026-12-16",
+              "value": 39
             }
           ]
         },
@@ -445,20 +445,20 @@
       },
       "series": [
         {
-          "label": "2026-11-24",
-          "value": 28
+          "label": "2026-11-25",
+          "value": 26
         },
         {
-          "label": "2026-12-01",
+          "label": "2026-12-02",
           "value": 34
         },
         {
-          "label": "2026-12-08",
-          "value": 45
+          "label": "2026-12-09",
+          "value": 47
         },
         {
-          "label": "2026-12-15",
-          "value": 41
+          "label": "2026-12-16",
+          "value": 39
         }
       ],
       "sources": [
@@ -487,34 +487,54 @@
           "kind": "forum"
         },
         {
-          "title": "Bluesky · 2026-11-24 au 2026-12-01 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22magnesium+glycinate%22&sort=latest&since=2026-11-24T00%3A00%3A00Z&until=2026-12-01T00%3A00%3A00Z&limit=100",
-          "date": "28 publications reçues · réponse non plafonnée"
+          "title": "Bluesky · 2026-11-25 au 2026-12-02 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22magnesium+glycinate%22&sort=latest&since=2026-11-25T00%3A00%3A00Z&until=2026-12-02T00%3A00%3A00Z&limit=100",
+          "date": "26 publications reçues · réponse non plafonnée"
         },
         {
-          "title": "Bluesky · 2026-12-01 au 2026-12-08 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22magnesium+glycinate%22&sort=latest&since=2026-12-01T00%3A00%3A00Z&until=2026-12-08T00%3A00%3A00Z&limit=100",
+          "title": "Bluesky · 2026-12-02 au 2026-12-09 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22magnesium+glycinate%22&sort=latest&since=2026-12-02T00%3A00%3A00Z&until=2026-12-09T00%3A00%3A00Z&limit=100",
           "date": "34 publications reçues · réponse non plafonnée"
         },
         {
-          "title": "Bluesky · 2026-12-08 au 2026-12-15 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22magnesium+glycinate%22&sort=latest&since=2026-12-08T00%3A00%3A00Z&until=2026-12-15T00%3A00%3A00Z&limit=100",
-          "date": "45 publications reçues · réponse non plafonnée"
+          "title": "Bluesky · 2026-12-09 au 2026-12-16 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22magnesium+glycinate%22&sort=latest&since=2026-12-09T00%3A00%3A00Z&until=2026-12-16T00%3A00%3A00Z&limit=100",
+          "date": "47 publications reçues · réponse non plafonnée"
         },
         {
-          "title": "Bluesky · 2026-12-15 au 2026-12-22 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22magnesium+glycinate%22&sort=latest&since=2026-12-15T00%3A00%3A00Z&until=2026-12-22T00%3A00%3A00Z&limit=100",
-          "date": "41 publications reçues · réponse non plafonnée"
+          "title": "Bluesky · 2026-12-16 au 2026-12-23 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22magnesium+glycinate%22&sort=latest&since=2026-12-16T00%3A00%3A00Z&until=2026-12-23T00%3A00%3A00Z&limit=100",
+          "date": "39 publications reçues · réponse non plafonnée"
         },
         {
           "title": "Wikimedia · Magnesium_glycinate",
-          "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Magnesium_glycinate/daily/2023122100/2026122000",
-          "date": "2026-12-22T13:55:57.455436+00:00"
+          "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Magnesium_glycinate/daily/2023122200/2026122100",
+          "date": "2026-12-23T13:41:41.203226+00:00"
         },
         {
           "title": "Mastodon · #magnesium",
           "url": "https://mastodon.social/tags/magnesium",
           "date": "Historique renvoyé par mastodon.social"
+        },
+        {
+          "title": "dailyhealthnotes26.bsky.social · Gentle stretching, regular walking, and targeted nutrients like Alpha Lipoic Acid, Magnesium Glycinate, Turmer",
+          "url": "https://bsky.app/profile/dailyhealthnotes26.bsky.social/post/3n5br7nke4k27",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "glitchdeals.bsky.social · Buy the 120-Count Alliwise Magnesium Glycinate 1265mg Capsules for $8.55 by applying promo code P05E5UPH, clip",
+          "url": "https://bsky.app/profile/glitchdeals.bsky.social/post/3n5bmmh5f2w2k",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "moth.gay · i have had success treating this as possibly caused by localized drops in potassium. or just loss of magnesium",
+          "url": "https://bsky.app/profile/moth.gay/post/3n5a3tnrnes2r",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "noslamm.bsky.social · Just make sure the magnesium glycinate is high absorption cause the normal stuff is rough on most people’s sto",
+          "url": "https://bsky.app/profile/noslamm.bsky.social/post/3n57ywxykic24",
+          "date": "2026-12-22"
         },
         {
           "title": "commonsence8.bsky.social · youtube.com/watch?v=EbQH...",
@@ -535,26 +555,6 @@
           "title": "keto.coppersuncompanion.com · Sleep can dip in keto's first weeks—usually magnesium depletion. Most people sleep better after adaptation. El",
           "url": "https://bsky.app/profile/keto.coppersuncompanion.com/post/3n56vtxlajt2l",
           "date": "2026-12-21"
-        },
-        {
-          "title": "fycdeals.bsky.social · Originally $19.99\nMagnesium Glycinate Gummies\n\nCopy / use this code `KHFDDHFK` at checkout\n\nFinal Price $9.xx\n",
-          "url": "https://bsky.app/profile/fycdeals.bsky.social/post/3n56skc6we42c",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "glitchdeals.bsky.social · Magnesium Glycinate 200mg High Absorption Bisglycinate Sleep Supplement only $14.xx (Reg $37.99)\n1. Click Here",
-          "url": "https://bsky.app/profile/glitchdeals.bsky.social/post/3n55xehjm5y2f",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "gleaningway.social · and you wanna make sure it's magnesium *glycinate*, that's the one that relaxes your brain -- do *not* get mag",
-          "url": "https://bsky.app/profile/gleaningway.social/post/3n55uq54wck2t",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "catkimbriel.bsky.social · Glad compression helps you. I wear alpaca fiber fingerless gloves to keep my muscles & tendons warm. I sleep i",
-          "url": "https://bsky.app/profile/catkimbriel.bsky.social/post/3n54mqppcrk23",
-          "date": "2026-12-20"
         }
       ],
       "project": {
@@ -571,10 +571,10 @@
           "eligible": false,
           "reason": "Progression ou diffusion insuffisante",
           "score": 45,
-          "growth": -0.0888888888888889,
-          "acceleration": -15,
+          "growth": -0.17021276595744683,
+          "acceleration": -21,
           "active_days": 7,
-          "authors": 32,
+          "authors": 31,
           "persistent_weeks": 4,
           "vector": [
             0,
@@ -584,34 +584,34 @@
           ],
           "comparable": true,
           "counts": [
-            28,
+            26,
             34,
-            45,
-            41
+            47,
+            39
           ]
         },
         "long": {
           "eligible": false,
-          "growth": -0.6197912544749473,
+          "growth": -0.6201576387724299,
           "months": 36,
           "reason": "Attention observée sur deux ans ; durée future inconnue",
-          "annual_recent": 163343,
-          "annual_prior": 429614
+          "annual_recent": 163080,
+          "annual_prior": 429336
         },
         "mastodon": {
-          "prior": 1,
-          "recent": 2,
+          "prior": 2,
+          "recent": 1,
           "growth": null,
           "period": "3 jours clos contre 3 jours précédents"
         },
         "confirmations": 0,
         "query": "\"magnesium glycinate\"",
-        "updated": "2026-12-22T13:57:31.651923+00:00",
+        "updated": "2026-12-23T13:42:34.583527+00:00",
         "source_dates": {
-          "bluesky": "2026-12-22T13:57:31.651923+00:00",
-          "mastodon": "2026-12-22T13:57:31.651923+00:00",
-          "wikimedia": "2026-12-22T13:57:31.651923+00:00",
-          "science": "2026-12-22T13:57:31.651923+00:00"
+          "bluesky": "2026-12-23T13:42:34.583527+00:00",
+          "mastodon": "2026-12-23T13:42:34.583527+00:00",
+          "wikimedia": "2026-12-23T13:42:34.583527+00:00",
+          "science": "2026-12-23T13:42:34.583527+00:00"
         },
         "stale": false
       },
@@ -705,7 +705,7 @@
       "lane": "long",
       "title": "Méditation de pleine conscience",
       "summary": "Bénéfice par séance observé pendant 28 jours ; durée collective non prédite.",
-      "badge": "-25% de publications indexées en 7 jours",
+      "badge": "-28% de publications indexées en 7 jours",
       "observation": "4 semaines closes, requête identique ; comptes uniques et jours actifs vérifiés.",
       "unit": "Publications Bluesky indexées reçues par semaine · requête précise, tous pays",
       "histories": {
@@ -713,20 +713,20 @@
           "unit": "Publications Bluesky par semaine",
           "series": [
             {
-              "label": "2026-11-24",
+              "label": "2026-11-25",
               "value": 28
             },
             {
-              "label": "2026-12-01",
-              "value": 49
+              "label": "2026-12-02",
+              "value": 46
             },
             {
-              "label": "2026-12-08",
+              "label": "2026-12-09",
               "value": 32
             },
             {
-              "label": "2026-12-15",
-              "value": 24
+              "label": "2026-12-16",
+              "value": 23
             }
           ]
         },
@@ -738,20 +738,20 @@
       },
       "series": [
         {
-          "label": "2026-11-24",
+          "label": "2026-11-25",
           "value": 28
         },
         {
-          "label": "2026-12-01",
-          "value": 49
+          "label": "2026-12-02",
+          "value": 46
         },
         {
-          "label": "2026-12-08",
+          "label": "2026-12-09",
           "value": 32
         },
         {
-          "label": "2026-12-15",
-          "value": 24
+          "label": "2026-12-16",
+          "value": 23
         }
       ],
       "sources": [
@@ -772,29 +772,39 @@
           "kind": "forum"
         },
         {
-          "title": "Bluesky · 2026-11-24 au 2026-12-01 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22mindfulness+meditation%22&sort=latest&since=2026-11-24T00%3A00%3A00Z&until=2026-12-01T00%3A00%3A00Z&limit=100",
+          "title": "Bluesky · 2026-11-25 au 2026-12-02 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22mindfulness+meditation%22&sort=latest&since=2026-11-25T00%3A00%3A00Z&until=2026-12-02T00%3A00%3A00Z&limit=100",
           "date": "28 publications reçues · réponse non plafonnée"
         },
         {
-          "title": "Bluesky · 2026-12-01 au 2026-12-08 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22mindfulness+meditation%22&sort=latest&since=2026-12-01T00%3A00%3A00Z&until=2026-12-08T00%3A00%3A00Z&limit=100",
-          "date": "49 publications reçues · réponse non plafonnée"
+          "title": "Bluesky · 2026-12-02 au 2026-12-09 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22mindfulness+meditation%22&sort=latest&since=2026-12-02T00%3A00%3A00Z&until=2026-12-09T00%3A00%3A00Z&limit=100",
+          "date": "46 publications reçues · réponse non plafonnée"
         },
         {
-          "title": "Bluesky · 2026-12-08 au 2026-12-15 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22mindfulness+meditation%22&sort=latest&since=2026-12-08T00%3A00%3A00Z&until=2026-12-15T00%3A00%3A00Z&limit=100",
+          "title": "Bluesky · 2026-12-09 au 2026-12-16 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22mindfulness+meditation%22&sort=latest&since=2026-12-09T00%3A00%3A00Z&until=2026-12-16T00%3A00%3A00Z&limit=100",
           "date": "32 publications reçues · réponse non plafonnée"
         },
         {
-          "title": "Bluesky · 2026-12-15 au 2026-12-22 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22mindfulness+meditation%22&sort=latest&since=2026-12-15T00%3A00%3A00Z&until=2026-12-22T00%3A00%3A00Z&limit=100",
-          "date": "24 publications reçues · réponse non plafonnée"
+          "title": "Bluesky · 2026-12-16 au 2026-12-23 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22mindfulness+meditation%22&sort=latest&since=2026-12-16T00%3A00%3A00Z&until=2026-12-23T00%3A00%3A00Z&limit=100",
+          "date": "23 publications reçues · réponse non plafonnée"
         },
         {
           "title": "Mastodon · #guidedmeditation",
           "url": "https://mastodon.social/tags/guidedmeditation",
           "date": "Historique renvoyé par mastodon.social"
+        },
+        {
+          "title": "paulbernal.bsky.social · If I use my smartphone to listen to a mindfulness meditation or to help me go to sleep, am I being present in ",
+          "url": "https://bsky.app/profile/paulbernal.bsky.social/post/3n5bfeg7vvk2f",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "angelamcewen.bsky.social · Octavia Spenser you look marvellous simply marvellous in that Virtuous Ivory I am so stoked to have you here o",
+          "url": "https://bsky.app/profile/angelamcewen.bsky.social/post/3n5ankb5lqk2z",
+          "date": "2026-12-22"
         },
         {
           "title": "angelamcewen.bsky.social · Looking super Virtuous Ivory Shanin Love the Japanese outfits. Thanks so much for participatingin Silvicultrix",
@@ -827,16 +837,6 @@
           "date": "2026-12-20"
         },
         {
-          "title": "tildmusic.bsky.social · Ocean Noise (Sounds of Ocean Waves for Mindfulness, Meditation and Relaxation) by Soundmuseum linkpilot.de/a/g",
-          "url": "https://bsky.app/profile/tildmusic.bsky.social/post/3n53qojthxs2f",
-          "date": "2026-12-20"
-        },
-        {
-          "title": "meowditate.bsky.social · The Unopened App\n\nIcons glow like neon fish.\n\nChallenge: Choose one app you open reflexively and let it sit un",
-          "url": "https://bsky.app/profile/meowditate.bsky.social/post/3n53jnzhicr2l",
-          "date": "2026-12-20"
-        },
-        {
           "title": "Données du calcul",
           "url": "https://zenodo.org/records/7531489",
           "date": "Archive publique · voir protocole",
@@ -865,24 +865,24 @@
         "short": {
           "eligible": false,
           "reason": "Progression ou diffusion insuffisante",
-          "score": 45,
-          "growth": -0.25,
-          "acceleration": 9,
+          "score": 41,
+          "growth": -0.28125,
+          "acceleration": 5,
           "active_days": 7,
-          "authors": 16,
+          "authors": 14,
           "persistent_weeks": 4,
           "vector": [
             0,
-            0.28125,
+            0.15625,
             1.0,
-            0.8
+            0.7
           ],
           "comparable": true,
           "counts": [
             28,
-            49,
+            46,
             32,
-            24
+            23
           ]
         },
         "long": {
@@ -892,21 +892,21 @@
         },
         "mastodon": {
           "prior": 3,
-          "recent": 1,
-          "growth": -0.6666666666666667,
+          "recent": 0,
+          "growth": -1.0,
           "period": "3 jours clos contre 3 jours précédents"
         },
         "confirmations": 0,
         "query": "\"mindfulness meditation\"",
-        "updated": "2026-12-22T13:57:31.651923+00:00",
+        "updated": "2026-12-23T13:42:34.583527+00:00",
         "source_dates": {
-          "bluesky": "2026-12-22T13:57:31.651923+00:00",
-          "mastodon": "2026-12-22T13:57:31.651923+00:00",
-          "science": "2026-12-22T13:57:31.651923+00:00"
+          "bluesky": "2026-12-23T13:42:34.583527+00:00",
+          "mastodon": "2026-12-23T13:42:34.583527+00:00",
+          "science": "2026-12-23T13:42:34.583527+00:00"
         },
         "stale": false
       },
-      "score": 45,
+      "score": 41,
       "youtube": [],
       "science_refs": [
         {
@@ -1009,7 +1009,7 @@
       "lane": "long",
       "title": "Soupir cyclique",
       "summary": "Bénéfice par séance observé pendant 28 jours ; durée collective non prédite.",
-      "badge": "-80% de publications indexées en 7 jours",
+      "badge": "-50% de publications indexées en 7 jours",
       "observation": "4 semaines closes, requête identique ; comptes uniques et jours actifs vérifiés.",
       "unit": "Publications Bluesky indexées reçues par semaine · requête précise, tous pays",
       "histories": {
@@ -1017,20 +1017,20 @@
           "unit": "Publications Bluesky par semaine",
           "series": [
             {
-              "label": "2026-11-24",
-              "value": 4
-            },
-            {
-              "label": "2026-12-01",
+              "label": "2026-11-25",
               "value": 3
             },
             {
-              "label": "2026-12-08",
-              "value": 5
+              "label": "2026-12-02",
+              "value": 4
             },
             {
-              "label": "2026-12-15",
-              "value": 1
+              "label": "2026-12-09",
+              "value": 4
+            },
+            {
+              "label": "2026-12-16",
+              "value": 2
             }
           ]
         },
@@ -1042,20 +1042,20 @@
       },
       "series": [
         {
-          "label": "2026-11-24",
-          "value": 4
-        },
-        {
-          "label": "2026-12-01",
+          "label": "2026-11-25",
           "value": 3
         },
         {
-          "label": "2026-12-08",
-          "value": 5
+          "label": "2026-12-02",
+          "value": 4
         },
         {
-          "label": "2026-12-15",
-          "value": 1
+          "label": "2026-12-09",
+          "value": 4
+        },
+        {
+          "label": "2026-12-16",
+          "value": 2
         }
       ],
       "sources": [
@@ -1068,29 +1068,34 @@
           "kind": "forum"
         },
         {
-          "title": "Bluesky · 2026-11-24 au 2026-12-01 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22cyclic+sighing%22&sort=latest&since=2026-11-24T00%3A00%3A00Z&until=2026-12-01T00%3A00%3A00Z&limit=100",
-          "date": "4 publications reçues · réponse non plafonnée"
-        },
-        {
-          "title": "Bluesky · 2026-12-01 au 2026-12-08 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22cyclic+sighing%22&sort=latest&since=2026-12-01T00%3A00%3A00Z&until=2026-12-08T00%3A00%3A00Z&limit=100",
+          "title": "Bluesky · 2026-11-25 au 2026-12-02 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22cyclic+sighing%22&sort=latest&since=2026-11-25T00%3A00%3A00Z&until=2026-12-02T00%3A00%3A00Z&limit=100",
           "date": "3 publications reçues · réponse non plafonnée"
         },
         {
-          "title": "Bluesky · 2026-12-08 au 2026-12-15 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22cyclic+sighing%22&sort=latest&since=2026-12-08T00%3A00%3A00Z&until=2026-12-15T00%3A00%3A00Z&limit=100",
-          "date": "5 publications reçues · réponse non plafonnée"
+          "title": "Bluesky · 2026-12-02 au 2026-12-09 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22cyclic+sighing%22&sort=latest&since=2026-12-02T00%3A00%3A00Z&until=2026-12-09T00%3A00%3A00Z&limit=100",
+          "date": "4 publications reçues · réponse non plafonnée"
         },
         {
-          "title": "Bluesky · 2026-12-15 au 2026-12-22 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22cyclic+sighing%22&sort=latest&since=2026-12-15T00%3A00%3A00Z&until=2026-12-22T00%3A00%3A00Z&limit=100",
-          "date": "1 publications reçues · réponse non plafonnée"
+          "title": "Bluesky · 2026-12-09 au 2026-12-16 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22cyclic+sighing%22&sort=latest&since=2026-12-09T00%3A00%3A00Z&until=2026-12-16T00%3A00%3A00Z&limit=100",
+          "date": "4 publications reçues · réponse non plafonnée"
+        },
+        {
+          "title": "Bluesky · 2026-12-16 au 2026-12-23 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22cyclic+sighing%22&sort=latest&since=2026-12-16T00%3A00%3A00Z&until=2026-12-23T00%3A00%3A00Z&limit=100",
+          "date": "2 publications reçues · réponse non plafonnée"
         },
         {
           "title": "Mastodon · #cyclicsighing",
           "url": "https://mastodon.social/tags/cyclicsighing",
           "date": "Historique renvoyé par mastodon.social"
+        },
+        {
+          "title": "serenity7wellness.bsky.social · Can’t think your way out of a stress spike? Your body may need a calm signal first.\n\nTry cyclic sighing: two q",
+          "url": "https://bsky.app/profile/serenity7wellness.bsky.social/post/3n5aet5arbz2a",
+          "date": "2026-12-22"
         },
         {
           "title": "serenity7wellness.bsky.social · Can’t think your way out of a stress spike? Your body may need a calm signal first.\n\nTry cyclic sighing: two q",
@@ -1128,11 +1133,6 @@
           "date": "2026-12-06"
         },
         {
-          "title": "theshortversion.site · In a Stanford trial, about 100 people spent five minutes a day for a month on meditation or a breathing patter",
-          "url": "https://bsky.app/profile/theshortversion.site/post/3n3uoolh4a32s",
-          "date": "2026-12-04"
-        },
-        {
           "title": "Données du calcul",
           "url": "https://zenodo.org/records/7531489",
           "date": "Archive publique · voir protocole",
@@ -1153,24 +1153,24 @@
         "short": {
           "eligible": false,
           "reason": "Progression ou diffusion insuffisante",
-          "score": 5,
-          "growth": -0.8,
-          "acceleration": -6,
-          "active_days": 1,
+          "score": 8,
+          "growth": -0.5,
+          "acceleration": -2,
+          "active_days": 2,
           "authors": 1,
           "persistent_weeks": 3,
           "vector": [
             0,
             0,
-            0.14285714285714285,
+            0.2857142857142857,
             0.05
           ],
           "comparable": true,
           "counts": [
-            4,
             3,
-            5,
-            1
+            4,
+            4,
+            2
           ]
         },
         "long": {
@@ -1186,15 +1186,15 @@
         },
         "confirmations": 0,
         "query": "\"cyclic sighing\"",
-        "updated": "2026-12-22T13:57:31.651923+00:00",
+        "updated": "2026-12-23T13:42:34.583527+00:00",
         "source_dates": {
-          "bluesky": "2026-12-22T13:57:31.651923+00:00",
-          "mastodon": "2026-12-22T13:57:31.651923+00:00",
-          "science": "2026-12-22T13:57:31.651923+00:00"
+          "bluesky": "2026-12-23T13:42:34.583527+00:00",
+          "mastodon": "2026-12-23T13:42:34.583527+00:00",
+          "science": "2026-12-23T13:42:34.583527+00:00"
         },
         "stale": false
       },
-      "score": 5,
+      "score": 8,
       "youtube": [],
       "science_refs": [
         {
@@ -1297,20 +1297,20 @@
           "unit": "Publications Bluesky par semaine",
           "series": [
             {
-              "label": "2026-11-24",
+              "label": "2026-11-25",
               "value": 0
             },
             {
-              "label": "2026-12-01",
-              "value": 3
+              "label": "2026-12-02",
+              "value": 4
             },
             {
-              "label": "2026-12-08",
+              "label": "2026-12-09",
               "value": 2
             },
             {
-              "label": "2026-12-15",
-              "value": 2
+              "label": "2026-12-16",
+              "value": 1
             }
           ]
         },
@@ -1322,42 +1322,42 @@
       },
       "series": [
         {
-          "label": "2026-11-24",
+          "label": "2026-11-25",
           "value": 0
         },
         {
-          "label": "2026-12-01",
-          "value": 3
+          "label": "2026-12-02",
+          "value": 4
         },
         {
-          "label": "2026-12-08",
+          "label": "2026-12-09",
           "value": 2
         },
         {
-          "label": "2026-12-15",
-          "value": 2
+          "label": "2026-12-16",
+          "value": 1
         }
       ],
       "sources": [
         {
-          "title": "Bluesky · 2026-11-24 au 2026-12-01 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22emotional+videos%22&sort=latest&since=2026-11-24T00%3A00%3A00Z&until=2026-12-01T00%3A00%3A00Z&limit=100",
+          "title": "Bluesky · 2026-11-25 au 2026-12-02 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22emotional+videos%22&sort=latest&since=2026-11-25T00%3A00%3A00Z&until=2026-12-02T00%3A00%3A00Z&limit=100",
           "date": "0 publications reçues · réponse non plafonnée"
         },
         {
-          "title": "Bluesky · 2026-12-01 au 2026-12-08 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22emotional+videos%22&sort=latest&since=2026-12-01T00%3A00%3A00Z&until=2026-12-08T00%3A00%3A00Z&limit=100",
-          "date": "3 publications reçues · réponse non plafonnée"
+          "title": "Bluesky · 2026-12-02 au 2026-12-09 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22emotional+videos%22&sort=latest&since=2026-12-02T00%3A00%3A00Z&until=2026-12-09T00%3A00%3A00Z&limit=100",
+          "date": "4 publications reçues · réponse non plafonnée"
         },
         {
-          "title": "Bluesky · 2026-12-08 au 2026-12-15 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22emotional+videos%22&sort=latest&since=2026-12-08T00%3A00%3A00Z&until=2026-12-15T00%3A00%3A00Z&limit=100",
+          "title": "Bluesky · 2026-12-09 au 2026-12-16 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22emotional+videos%22&sort=latest&since=2026-12-09T00%3A00%3A00Z&until=2026-12-16T00%3A00%3A00Z&limit=100",
           "date": "2 publications reçues · réponse non plafonnée"
         },
         {
-          "title": "Bluesky · 2026-12-15 au 2026-12-22 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22emotional+videos%22&sort=latest&since=2026-12-15T00%3A00%3A00Z&until=2026-12-22T00%3A00%3A00Z&limit=100",
-          "date": "2 publications reçues · réponse non plafonnée"
+          "title": "Bluesky · 2026-12-16 au 2026-12-23 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22emotional+videos%22&sort=latest&since=2026-12-16T00%3A00%3A00Z&until=2026-12-23T00%3A00%3A00Z&limit=100",
+          "date": "1 publications reçues · réponse non plafonnée"
         },
         {
           "title": "Mastodon · #aestheticchills",
@@ -1423,21 +1423,21 @@
           "score": null,
           "growth": null,
           "acceleration": 1,
-          "active_days": 2,
-          "authors": 2,
+          "active_days": 1,
+          "authors": 1,
           "persistent_weeks": 1,
           "vector": [
             0,
             0.5,
-            0.2857142857142857,
-            0.1
+            0.14285714285714285,
+            0.05
           ],
           "comparable": true,
           "counts": [
             0,
-            3,
+            4,
             2,
-            2
+            1
           ]
         },
         "long": {
@@ -1453,11 +1453,11 @@
         },
         "confirmations": 0,
         "query": "\"emotional videos\"",
-        "updated": "2026-12-22T13:57:31.651923+00:00",
+        "updated": "2026-12-23T13:42:34.583527+00:00",
         "source_dates": {
-          "bluesky": "2026-12-22T13:57:31.651923+00:00",
-          "mastodon": "2026-12-22T13:57:31.651923+00:00",
-          "science": "2026-12-22T13:57:31.651923+00:00"
+          "bluesky": "2026-12-23T13:42:34.583527+00:00",
+          "mastodon": "2026-12-23T13:42:34.583527+00:00",
+          "science": "2026-12-23T13:42:34.583527+00:00"
         },
         "stale": false
       },
@@ -1560,7 +1560,7 @@
       "lane": "watch",
       "title": "meditation app",
       "summary": "Progression ou diffusion insuffisante",
-      "badge": "+5% de publications indexées en 7 jours",
+      "badge": "-7% de publications indexées en 7 jours",
       "observation": "4 semaines closes, requête identique ; comptes uniques et jours actifs vérifiés.",
       "unit": "Publications Bluesky indexées reçues par semaine · requête précise, tous pays",
       "histories": {
@@ -1568,20 +1568,20 @@
           "unit": "Publications Bluesky par semaine",
           "series": [
             {
-              "label": "2026-11-24",
-              "value": 44
+              "label": "2026-11-25",
+              "value": 30
             },
             {
-              "label": "2026-12-01",
-              "value": 45
+              "label": "2026-12-02",
+              "value": 51
             },
             {
-              "label": "2026-12-08",
-              "value": 40
+              "label": "2026-12-09",
+              "value": 41
             },
             {
-              "label": "2026-12-15",
-              "value": 42
+              "label": "2026-12-16",
+              "value": 38
             }
           ]
         },
@@ -1593,47 +1593,77 @@
       },
       "series": [
         {
-          "label": "2026-11-24",
-          "value": 44
+          "label": "2026-11-25",
+          "value": 30
         },
         {
-          "label": "2026-12-01",
-          "value": 45
+          "label": "2026-12-02",
+          "value": 51
         },
         {
-          "label": "2026-12-08",
-          "value": 40
+          "label": "2026-12-09",
+          "value": 41
         },
         {
-          "label": "2026-12-15",
-          "value": 42
+          "label": "2026-12-16",
+          "value": 38
         }
       ],
       "sources": [
         {
-          "title": "Bluesky · 2026-11-24 au 2026-12-01 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=meditation+app&sort=latest&since=2026-11-24T00%3A00%3A00Z&until=2026-12-01T00%3A00%3A00Z&limit=100",
-          "date": "44 publications reçues · réponse non plafonnée"
+          "title": "Bluesky · 2026-11-25 au 2026-12-02 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=meditation+app&sort=latest&since=2026-11-25T00%3A00%3A00Z&until=2026-12-02T00%3A00%3A00Z&limit=100",
+          "date": "30 publications reçues · réponse non plafonnée"
         },
         {
-          "title": "Bluesky · 2026-12-01 au 2026-12-08 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=meditation+app&sort=latest&since=2026-12-01T00%3A00%3A00Z&until=2026-12-08T00%3A00%3A00Z&limit=100",
-          "date": "45 publications reçues · réponse non plafonnée"
+          "title": "Bluesky · 2026-12-02 au 2026-12-09 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=meditation+app&sort=latest&since=2026-12-02T00%3A00%3A00Z&until=2026-12-09T00%3A00%3A00Z&limit=100",
+          "date": "51 publications reçues · réponse non plafonnée"
         },
         {
-          "title": "Bluesky · 2026-12-08 au 2026-12-15 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=meditation+app&sort=latest&since=2026-12-08T00%3A00%3A00Z&until=2026-12-15T00%3A00%3A00Z&limit=100",
-          "date": "40 publications reçues · réponse non plafonnée"
+          "title": "Bluesky · 2026-12-09 au 2026-12-16 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=meditation+app&sort=latest&since=2026-12-09T00%3A00%3A00Z&until=2026-12-16T00%3A00%3A00Z&limit=100",
+          "date": "41 publications reçues · réponse non plafonnée"
         },
         {
-          "title": "Bluesky · 2026-12-15 au 2026-12-22 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=meditation+app&sort=latest&since=2026-12-15T00%3A00%3A00Z&until=2026-12-22T00%3A00%3A00Z&limit=100",
-          "date": "42 publications reçues · réponse non plafonnée"
+          "title": "Bluesky · 2026-12-16 au 2026-12-23 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=meditation+app&sort=latest&since=2026-12-16T00%3A00%3A00Z&until=2026-12-23T00%3A00%3A00Z&limit=100",
+          "date": "38 publications reçues · réponse non plafonnée"
         },
         {
           "title": "Mastodon · #meditationapp",
           "url": "https://mastodon.social/tags/meditationapp",
           "date": "Historique renvoyé par mastodon.social"
+        },
+        {
+          "title": "chaseosapps.bsky.social · One minute, six breaths with Morvyn, from Minimal Meditation & Breathing: in through your nose for 5, out for ",
+          "url": "https://bsky.app/profile/chaseosapps.bsky.social/post/3n5c5vnvzsx22",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "juststreak.app · Her meditation app is stressing her out. 🧘\n\nAna is on a 400-day calm streak. At 11:58 PM she presses play and ",
+          "url": "https://bsky.app/profile/juststreak.app/post/3n5c5ryfuksmn",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "ctmlabsllc.bsky.social · Tuesday, just past midday. Let a busy mind go still.\n\nCosmic Drift is a starlit world in InneRConnect, a medit",
+          "url": "https://bsky.app/profile/ctmlabsllc.bsky.social/post/3n5bmibfwns27",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "andrewblair.co.uk · Anyone with an iPhone want to help me test a sort of Evil Headspace app?",
+          "url": "https://bsky.app/profile/andrewblair.co.uk/post/3n5bg3bdd7s2c",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "trailnotesdaily.bsky.social · ...and somewhere around mile four the thoughts just stop. No meditation app ever did that for me. Just boots, ",
+          "url": "https://bsky.app/profile/trailnotesdaily.bsky.social/post/3n5avnequcx2s",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "viridescentfrog.bsky.social · I really like www.glo.com I think you can get a 30 day free trial maybe?",
+          "url": "https://bsky.app/profile/viridescentfrog.bsky.social/post/3n5adghlqfc2v",
+          "date": "2026-12-22"
         },
         {
           "title": "zenitizer.bsky.social · Today is #WorldMeditationDay, and I invite you to try out a very quick and simple meditation all by yourself.\n",
@@ -1643,36 +1673,6 @@
         {
           "title": "lilboolean.bsky.social · If it wasn't already obvious to you that using the most distracting device humankind has ever known to try and",
           "url": "https://bsky.app/profile/lilboolean.bsky.social/post/3n575ugatm22e",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "cbschoolnyc.bsky.social · Practice and attention, from the CBS blogroll:\n\nWaking Up, meditation app and community\nUnbound Gravel\nStoria\n",
-          "url": "https://bsky.app/profile/cbschoolnyc.bsky.social/post/3n574kivyxi2g",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "jdlong.cerebralmastication.com · I use Sam Harris’s ‘waking up’ app for guided meditation practice. I never skip past any practice, but the one",
-          "url": "https://bsky.app/profile/jdlong.cerebralmastication.com/post/3n56sdtejos2s",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "thomasbmayer.eurosky.social · Today at 7 pm CET: my live session in English: A moment to feel what connects us. \n\nTwo short insights and a g",
-          "url": "https://bsky.app/profile/thomasbmayer.eurosky.social/post/3n55x4b3hbt27",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "yaeltime.bsky.social · SK NOOOO. this is going to sound so fucking hacky but there’s great shit to listen to on the insight time app.",
-          "url": "https://bsky.app/profile/yaeltime.bsky.social/post/3n55u3vs2dc2v",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "homicidy.bsky.social · Close your eyes. Breathe in. Do not look at the floor. 🧘🧽\n\nA guided meditation for crime scene cleaners. Homic",
-          "url": "https://bsky.app/profile/homicidy.bsky.social/post/3n55tmanobc2t",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "kleabecom.bsky.social · Unwind Your Mind: Discover the Benefits of Sleep Meditation with Our New App\n\nhttps://kleabe.com/21/12/2026/un",
-          "url": "https://bsky.app/profile/kleabecom.bsky.social/post/3n55qvdqeoy22",
           "date": "2026-12-21"
         }
       ],
@@ -1690,24 +1690,24 @@
         "short": {
           "eligible": false,
           "reason": "Progression ou diffusion insuffisante",
-          "score": 45,
-          "growth": 0.050000000000000044,
+          "score": 44,
+          "growth": -0.07317073170731703,
           "acceleration": 7,
           "active_days": 6,
-          "authors": 36,
+          "authors": 33,
           "persistent_weeks": 4,
           "vector": [
-            0.025000000000000022,
-            0.175,
+            0,
+            0.17073170731707318,
             0.8571428571428571,
             1
           ],
           "comparable": true,
           "counts": [
-            44,
-            45,
-            40,
-            42
+            30,
+            51,
+            41,
+            38
           ]
         },
         "long": {
@@ -1723,15 +1723,15 @@
         },
         "confirmations": 0,
         "query": "meditation app",
-        "updated": "2026-12-22T13:57:31.651923+00:00",
+        "updated": "2026-12-23T13:42:34.583527+00:00",
         "source_dates": {
-          "bluesky": "2026-12-22T13:57:31.651923+00:00",
-          "mastodon": "2026-12-22T13:57:31.651923+00:00",
-          "science": "2026-12-22T13:57:31.651923+00:00"
+          "bluesky": "2026-12-23T13:42:34.583527+00:00",
+          "mastodon": "2026-12-23T13:42:34.583527+00:00",
+          "science": "2026-12-23T13:42:34.583527+00:00"
         },
         "stale": false
       },
-      "score": 45,
+      "score": 44,
       "youtube": [],
       "science_refs": [
         {
@@ -1770,7 +1770,7 @@
       "lane": "watch",
       "title": "Réguler son système nerveux",
       "summary": "Progression ou diffusion insuffisante",
-      "badge": "-26% de publications indexées en 7 jours",
+      "badge": "-42% de publications indexées en 7 jours",
       "observation": "4 semaines closes, requête identique ; comptes uniques et jours actifs vérifiés.",
       "unit": "Publications Bluesky indexées reçues par semaine · requête précise, tous pays",
       "histories": {
@@ -1778,20 +1778,20 @@
           "unit": "Publications Bluesky par semaine",
           "series": [
             {
-              "label": "2026-11-24",
-              "value": 19
+              "label": "2026-11-25",
+              "value": 18
             },
             {
-              "label": "2026-12-01",
-              "value": 19
+              "label": "2026-12-02",
+              "value": 21
             },
             {
-              "label": "2026-12-08",
-              "value": 34
+              "label": "2026-12-09",
+              "value": 36
             },
             {
-              "label": "2026-12-15",
-              "value": 25
+              "label": "2026-12-16",
+              "value": 21
             }
           ]
         },
@@ -1944,52 +1944,62 @@
       },
       "series": [
         {
-          "label": "2026-11-24",
-          "value": 19
+          "label": "2026-11-25",
+          "value": 18
         },
         {
-          "label": "2026-12-01",
-          "value": 19
+          "label": "2026-12-02",
+          "value": 21
         },
         {
-          "label": "2026-12-08",
-          "value": 34
+          "label": "2026-12-09",
+          "value": 36
         },
         {
-          "label": "2026-12-15",
-          "value": 25
+          "label": "2026-12-16",
+          "value": 21
         }
       ],
       "sources": [
         {
-          "title": "Bluesky · 2026-11-24 au 2026-12-01 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22nervous+system+regulation%22&sort=latest&since=2026-11-24T00%3A00%3A00Z&until=2026-12-01T00%3A00%3A00Z&limit=100",
-          "date": "19 publications reçues · réponse non plafonnée"
+          "title": "Bluesky · 2026-11-25 au 2026-12-02 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22nervous+system+regulation%22&sort=latest&since=2026-11-25T00%3A00%3A00Z&until=2026-12-02T00%3A00%3A00Z&limit=100",
+          "date": "18 publications reçues · réponse non plafonnée"
         },
         {
-          "title": "Bluesky · 2026-12-01 au 2026-12-08 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22nervous+system+regulation%22&sort=latest&since=2026-12-01T00%3A00%3A00Z&until=2026-12-08T00%3A00%3A00Z&limit=100",
-          "date": "19 publications reçues · réponse non plafonnée"
+          "title": "Bluesky · 2026-12-02 au 2026-12-09 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22nervous+system+regulation%22&sort=latest&since=2026-12-02T00%3A00%3A00Z&until=2026-12-09T00%3A00%3A00Z&limit=100",
+          "date": "21 publications reçues · réponse non plafonnée"
         },
         {
-          "title": "Bluesky · 2026-12-08 au 2026-12-15 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22nervous+system+regulation%22&sort=latest&since=2026-12-08T00%3A00%3A00Z&until=2026-12-15T00%3A00%3A00Z&limit=100",
-          "date": "34 publications reçues · réponse non plafonnée"
+          "title": "Bluesky · 2026-12-09 au 2026-12-16 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22nervous+system+regulation%22&sort=latest&since=2026-12-09T00%3A00%3A00Z&until=2026-12-16T00%3A00%3A00Z&limit=100",
+          "date": "36 publications reçues · réponse non plafonnée"
         },
         {
-          "title": "Bluesky · 2026-12-15 au 2026-12-22 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22nervous+system+regulation%22&sort=latest&since=2026-12-15T00%3A00%3A00Z&until=2026-12-22T00%3A00%3A00Z&limit=100",
-          "date": "25 publications reçues · réponse non plafonnée"
+          "title": "Bluesky · 2026-12-16 au 2026-12-23 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22nervous+system+regulation%22&sort=latest&since=2026-12-16T00%3A00%3A00Z&until=2026-12-23T00%3A00%3A00Z&limit=100",
+          "date": "21 publications reçues · réponse non plafonnée"
         },
         {
           "title": "Wikimedia · Autonomic_nervous_system",
-          "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Autonomic_nervous_system/daily/2023122100/2026122000",
-          "date": "2026-12-22T13:55:54.941403+00:00"
+          "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Autonomic_nervous_system/daily/2023122200/2026122100",
+          "date": "2026-12-23T13:41:39.555092+00:00"
         },
         {
           "title": "Mastodon · #nervoussystem",
           "url": "https://mastodon.social/tags/nervoussystem",
           "date": "Historique renvoyé par mastodon.social"
+        },
+        {
+          "title": "mindfullinked.bsky.social · Insight isn't the same as safety. You can understand every pattern and still brace around people, because your",
+          "url": "https://bsky.app/profile/mindfullinked.bsky.social/post/3n5bywysm7d2u",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "bitelift.bsky.social · Why Low Impact Walking Is Winning Winter Fitness\n\nDiscover how zone zero training and gentle outdoor walks sup",
+          "url": "https://bsky.app/profile/bitelift.bsky.social/post/3n57tum47wg2s",
+          "date": "2026-12-22"
         },
         {
           "title": "morninglive.bsky.social · Dream Aesthetics a place where healing, education and genuine connection come together. Specializing in lympha",
@@ -2020,16 +2030,6 @@
           "title": "ritudahiya.bsky.social · Nervous System Regulation Isn't Staying Calm. It's Recovering.\n\nNervous system regulation is not about feeling",
           "url": "https://bsky.app/profile/ritudahiya.bsky.social/post/3n4y5p5h3nl2y",
           "date": "2026-12-18"
-        },
-        {
-          "title": "serenity7wellness.bsky.social · Shoulders tight after a long day? Try grounding your feet, softening your jaw, and taking a slow exhale. Small",
-          "url": "https://bsky.app/profile/serenity7wellness.bsky.social/post/3n4xek74a2l2z",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "gaiasanctuary.bsky.social · Harmonic frequencies entrain brainwaves from beta into deep restorative theta states via auditory driving. Doe",
-          "url": "https://bsky.app/profile/gaiasanctuary.bsky.social/post/3n4wkeropoc2m",
-          "date": "2026-12-18"
         }
       ],
       "project": {
@@ -2046,52 +2046,52 @@
         "short": {
           "eligible": false,
           "reason": "Progression ou diffusion insuffisante",
-          "score": 39,
-          "growth": -0.2647058823529411,
-          "acceleration": -24,
+          "score": 37,
+          "growth": -0.41666666666666663,
+          "acceleration": -30,
           "active_days": 7,
-          "authors": 14,
+          "authors": 12,
           "persistent_weeks": 4,
           "vector": [
             0,
             0,
             1.0,
-            0.7
+            0.6
           ],
           "comparable": true,
           "counts": [
-            19,
-            19,
-            34,
-            25
+            18,
+            21,
+            36,
+            21
           ]
         },
         "long": {
           "eligible": false,
-          "growth": -0.3538284433667015,
+          "growth": -0.35396659890649096,
           "months": 36,
           "reason": "Page plus générale que le sujet : contexte uniquement, exclu du classement long.",
-          "annual_recent": 147625,
-          "annual_prior": 228461
+          "annual_recent": 147461,
+          "annual_prior": 228256
         },
         "mastodon": {
           "prior": 2,
-          "recent": 1,
+          "recent": 0,
           "growth": null,
           "period": "3 jours clos contre 3 jours précédents"
         },
         "confirmations": 0,
         "query": "\"nervous system regulation\"",
-        "updated": "2026-12-22T13:57:31.651923+00:00",
+        "updated": "2026-12-23T13:42:34.583527+00:00",
         "source_dates": {
-          "bluesky": "2026-12-22T13:57:31.651923+00:00",
-          "mastodon": "2026-12-22T13:57:31.651923+00:00",
-          "wikimedia": "2026-12-22T13:57:31.651923+00:00",
-          "science": "2026-12-22T13:57:31.651923+00:00"
+          "bluesky": "2026-12-23T13:42:34.583527+00:00",
+          "mastodon": "2026-12-23T13:42:34.583527+00:00",
+          "wikimedia": "2026-12-23T13:42:34.583527+00:00",
+          "science": "2026-12-23T13:42:34.583527+00:00"
         },
         "stale": false
       },
-      "score": 39,
+      "score": 37,
       "youtube": [],
       "science_refs": [
         {
@@ -2123,375 +2123,6 @@
       "forums": []
     },
     {
-      "id": "live-sleep-stories",
-      "axes": [
-        "content"
-      ],
-      "lane": "watch",
-      "title": "Histoires pour dormir",
-      "summary": "Progression ou diffusion insuffisante",
-      "badge": "-22% de publications indexées en 7 jours",
-      "observation": "4 semaines closes, requête identique ; comptes uniques et jours actifs vérifiés.",
-      "unit": "Publications Bluesky indexées reçues par semaine · requête précise, tous pays",
-      "histories": {
-        "short": {
-          "unit": "Publications Bluesky par semaine",
-          "series": [
-            {
-              "label": "2026-11-24",
-              "value": 17
-            },
-            {
-              "label": "2026-12-01",
-              "value": 8
-            },
-            {
-              "label": "2026-12-08",
-              "value": 9
-            },
-            {
-              "label": "2026-12-15",
-              "value": 7
-            }
-          ]
-        },
-        "long": {
-          "unit": "Consultations Wikipédia par mois · page anglaise Sleep",
-          "note": "Page générale : contexte uniquement, pas la demande pour ce sujet.",
-          "series": [
-            {
-              "label": "2024-01",
-              "value": 53768
-            },
-            {
-              "label": "2024-02",
-              "value": 47490
-            },
-            {
-              "label": "2024-03",
-              "value": 43852
-            },
-            {
-              "label": "2024-04",
-              "value": 39923
-            },
-            {
-              "label": "2024-05",
-              "value": 35618
-            },
-            {
-              "label": "2024-06",
-              "value": 29302
-            },
-            {
-              "label": "2024-07",
-              "value": 29056
-            },
-            {
-              "label": "2024-08",
-              "value": 32589
-            },
-            {
-              "label": "2024-09",
-              "value": 33208
-            },
-            {
-              "label": "2024-10",
-              "value": 38329
-            },
-            {
-              "label": "2024-11",
-              "value": 34239
-            },
-            {
-              "label": "2024-12",
-              "value": 31907
-            },
-            {
-              "label": "2025-01",
-              "value": 33685
-            },
-            {
-              "label": "2025-02",
-              "value": 28987
-            },
-            {
-              "label": "2025-03",
-              "value": 32515
-            },
-            {
-              "label": "2025-04",
-              "value": 29219
-            },
-            {
-              "label": "2025-05",
-              "value": 30349
-            },
-            {
-              "label": "2025-06",
-              "value": 26062
-            },
-            {
-              "label": "2025-07",
-              "value": 26196
-            },
-            {
-              "label": "2025-08",
-              "value": 27510
-            },
-            {
-              "label": "2025-09",
-              "value": 27267
-            },
-            {
-              "label": "2025-10",
-              "value": 28335
-            },
-            {
-              "label": "2025-11",
-              "value": 27129
-            },
-            {
-              "label": "2025-12",
-              "value": 25838
-            },
-            {
-              "label": "2026-01",
-              "value": 28075
-            },
-            {
-              "label": "2026-02",
-              "value": 23905
-            },
-            {
-              "label": "2026-03",
-              "value": 26233
-            },
-            {
-              "label": "2026-04",
-              "value": 25936
-            },
-            {
-              "label": "2026-05",
-              "value": 25156
-            },
-            {
-              "label": "2026-06",
-              "value": 23001
-            },
-            {
-              "label": "2026-07",
-              "value": 21869
-            },
-            {
-              "label": "2026-08",
-              "value": 22174
-            },
-            {
-              "label": "2026-09",
-              "value": 22695
-            },
-            {
-              "label": "2026-10",
-              "value": 22175
-            },
-            {
-              "label": "2026-11",
-              "value": 22015
-            }
-          ]
-        }
-      },
-      "series": [
-        {
-          "label": "2026-11-24",
-          "value": 17
-        },
-        {
-          "label": "2026-12-01",
-          "value": 8
-        },
-        {
-          "label": "2026-12-08",
-          "value": 9
-        },
-        {
-          "label": "2026-12-15",
-          "value": 7
-        }
-      ],
-      "sources": [
-        {
-          "title": "Bluesky · 2026-11-24 au 2026-12-01 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22sleep+stories%22&sort=latest&since=2026-11-24T00%3A00%3A00Z&until=2026-12-01T00%3A00%3A00Z&limit=100",
-          "date": "17 publications reçues · réponse non plafonnée"
-        },
-        {
-          "title": "Bluesky · 2026-12-01 au 2026-12-08 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22sleep+stories%22&sort=latest&since=2026-12-01T00%3A00%3A00Z&until=2026-12-08T00%3A00%3A00Z&limit=100",
-          "date": "8 publications reçues · réponse non plafonnée"
-        },
-        {
-          "title": "Bluesky · 2026-12-08 au 2026-12-15 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22sleep+stories%22&sort=latest&since=2026-12-08T00%3A00%3A00Z&until=2026-12-15T00%3A00%3A00Z&limit=100",
-          "date": "9 publications reçues · réponse non plafonnée"
-        },
-        {
-          "title": "Bluesky · 2026-12-15 au 2026-12-22 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22sleep+stories%22&sort=latest&since=2026-12-15T00%3A00%3A00Z&until=2026-12-22T00%3A00%3A00Z&limit=100",
-          "date": "7 publications reçues · réponse non plafonnée"
-        },
-        {
-          "title": "Wikimedia · Sleep",
-          "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Sleep/daily/2023122100/2026122000",
-          "date": "2026-12-22T13:55:52.787658+00:00"
-        },
-        {
-          "title": "Mastodon · #sleepstories",
-          "url": "https://mastodon.social/tags/sleepstories",
-          "date": "Historique renvoyé par mastodon.social"
-        },
-        {
-          "title": "podcastsbybeth.bsky.social · 📣 New Podcast! \"Meditative Sleep Story | Nature Walk in the Hoh Rainforest\" on @Spreaker #anxiety #bedtime #ca",
-          "url": "https://bsky.app/profile/podcastsbybeth.bsky.social/post/3n53rvwcmqe2k",
-          "date": "2026-12-20"
-        },
-        {
-          "title": "ophiolatrix.bsky.social · It's been done\nyoutube.com/shorts/X02rQ...",
-          "url": "https://bsky.app/profile/ophiolatrix.bsky.social/post/3n4yplo7hok2q",
-          "date": "2026-12-19"
-        },
-        {
-          "title": "themichaelcabys.bsky.social · youtube.com/shorts/kGsYV...",
-          "url": "https://bsky.app/profile/themichaelcabys.bsky.social/post/3n4vycbct622h",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "bluealways.bsky.social · Outlets that didn't publish sleep stories (as of Tues evening): ABC, the Assoc Press, the BBC, Bloomberg, CBS,",
-          "url": "https://bsky.app/profile/bluealways.bsky.social/post/3n4sek76ftk2w",
-          "date": "2026-12-16"
-        },
-        {
-          "title": "starxcell.bsky.social · It was an honor to have my fanfiction narrated by Glen McCready himself. 🥹 #omeluum #illithid #bg3 #baldursgat",
-          "url": "https://bsky.app/profile/starxcell.bsky.social/post/3n4scu4qvos2z",
-          "date": "2026-12-16"
-        },
-        {
-          "title": "salusmind.bsky.social · On Android? Hush is on Google Play too. A story read to you, a meditation for a hard day or rain to fall aslee",
-          "url": "https://bsky.app/profile/salusmind.bsky.social/post/3n4q2yokwus22",
-          "date": "2026-12-15"
-        },
-        {
-          "title": "thelivingdecks.bsky.social · A free gift from The Keeper: six oracle cards from six decks, each with one question to sit with.\n\nNo email ga",
-          "url": "https://bsky.app/profile/thelivingdecks.bsky.social/post/3n4pbtrqezp2j",
-          "date": "2026-12-15"
-        },
-        {
-          "title": "podcastsbybeth.bsky.social · youtube.com/shorts/P_xla...",
-          "url": "https://bsky.app/profile/podcastsbybeth.bsky.social/post/3n4o2nbyabc2u",
-          "date": "2026-12-14"
-        }
-      ],
-      "project": {
-        "format": "Veille et vérification",
-        "duration": "Pas de calendrier de production recommandé",
-        "decision": "Attendre une progression vérifiable ou une seconde source concordante.",
-        "condition": "Un sujet populaire, scientifique ou ancien ne suffit pas à démontrer une nouvelle tendance.",
-        "reference": "https://www.mediawan.com/en/mediawan"
-      },
-      "proposal": null,
-      "comparison": null,
-      "caution": "Échantillon de recherche, pas tout le réseau ni le public français. Intérêt ≠ achat, efficacité médicale ou demande de programme.",
-      "engine": {
-        "short": {
-          "eligible": false,
-          "reason": "Progression ou diffusion insuffisante",
-          "score": 25,
-          "growth": -0.2222222222222222,
-          "acceleration": -3,
-          "active_days": 5,
-          "authors": 7,
-          "persistent_weeks": 4,
-          "vector": [
-            0,
-            0,
-            0.7142857142857143,
-            0.35
-          ],
-          "comparable": true,
-          "counts": [
-            17,
-            8,
-            9,
-            7
-          ]
-        },
-        "long": {
-          "eligible": false,
-          "growth": -0.16540032868848664,
-          "months": 36,
-          "reason": "Page plus générale que le sujet : contexte uniquement, exclu du classement long.",
-          "annual_recent": 288451,
-          "annual_prior": 345616
-        },
-        "mastodon": {
-          "prior": 0,
-          "recent": 1,
-          "growth": null,
-          "period": "3 jours clos contre 3 jours précédents"
-        },
-        "confirmations": 0,
-        "query": "\"sleep stories\"",
-        "updated": "2026-12-22T13:57:31.651923+00:00",
-        "source_dates": {
-          "bluesky": "2026-12-22T13:57:31.651923+00:00",
-          "mastodon": "2026-12-22T13:57:31.651923+00:00",
-          "wikimedia": "2026-12-22T13:57:31.651923+00:00",
-          "science": "2026-12-22T13:57:31.651923+00:00"
-        },
-        "stale": false
-      },
-      "score": 25,
-      "youtube": [],
-      "science_refs": [
-        {
-          "title": "Effect of neurofeedback-assisted mindfulness training on migraine severity, associated disability, sleep quality, and emotional distress: protocol for a randomized controlled trial.",
-          "url": "https://europepmc.org/article/MED/43005432",
-          "date": "2026-10-26",
-          "doi": "10.3389/fdgth.2026.1962535"
-        },
-        {
-          "title": "Between sound and sleep: a perspective on Sonic Sleep Aids.",
-          "url": "https://europepmc.org/article/MED/41056369",
-          "date": "2025-11-01",
-          "doi": "10.1093/sleep/zsaf275"
-        },
-        {
-          "title": "Handling Editor: Monica AndersenA global perspective of parent engagement with digital sleep health interventions for young children: A scoping review.",
-          "url": "https://europepmc.org/article/MED/41478062",
-          "date": "2025-12-13",
-          "doi": "10.1016/j.smrv.2025.102226"
-        }
-      ],
-      "utility": {
-        "participants": 0,
-        "paired_reports": 0,
-        "signal": "insufficient",
-        "retention": null,
-        "interpretation": "Au moins 5 participants avec 4 relevés consécutifs nécessaires."
-      },
-      "forums": [
-        {
-          "title": "Does anyone else find sleep stories actually work?",
-          "url": "https://www.reddit.com/r/sleep/comments/1t5gr7n/does_anyone_else_find_sleep_stories_actually_work/",
-          "date": "2026-05-06",
-          "locator": "Message initial · premier paragraphe",
-          "excerpt": "Retour sur une première nuit avec une histoire Calm : bénéfice rapporté, sans trajectoire de répétition.",
-          "trajectory": "context"
-        }
-      ]
-    },
-    {
       "id": "live-sleepmaxxing",
       "axes": [
         "content"
@@ -2499,7 +2130,7 @@
       "lane": "watch",
       "title": "Sleepmaxxing",
       "summary": "Progression ou diffusion insuffisante",
-      "badge": "-17% de publications indexées en 7 jours",
+      "badge": "-31% de publications indexées en 7 jours",
       "observation": "4 semaines closes, requête identique ; comptes uniques et jours actifs vérifiés.",
       "unit": "Publications Bluesky indexées reçues par semaine · requête précise, tous pays",
       "histories": {
@@ -2507,20 +2138,20 @@
           "unit": "Publications Bluesky par semaine",
           "series": [
             {
-              "label": "2026-11-24",
+              "label": "2026-11-25",
               "value": 5
             },
             {
-              "label": "2026-12-01",
-              "value": 5
+              "label": "2026-12-02",
+              "value": 4
             },
             {
-              "label": "2026-12-08",
-              "value": 12
+              "label": "2026-12-09",
+              "value": 13
             },
             {
-              "label": "2026-12-15",
-              "value": 10
+              "label": "2026-12-16",
+              "value": 9
             }
           ]
         },
@@ -2673,47 +2304,47 @@
       },
       "series": [
         {
-          "label": "2026-11-24",
+          "label": "2026-11-25",
           "value": 5
         },
         {
-          "label": "2026-12-01",
-          "value": 5
+          "label": "2026-12-02",
+          "value": 4
         },
         {
-          "label": "2026-12-08",
-          "value": 12
+          "label": "2026-12-09",
+          "value": 13
         },
         {
-          "label": "2026-12-15",
-          "value": 10
+          "label": "2026-12-16",
+          "value": 9
         }
       ],
       "sources": [
         {
-          "title": "Bluesky · 2026-11-24 au 2026-12-01 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=sleepmaxxing&sort=latest&since=2026-11-24T00%3A00%3A00Z&until=2026-12-01T00%3A00%3A00Z&limit=100",
+          "title": "Bluesky · 2026-11-25 au 2026-12-02 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=sleepmaxxing&sort=latest&since=2026-11-25T00%3A00%3A00Z&until=2026-12-02T00%3A00%3A00Z&limit=100",
           "date": "5 publications reçues · réponse non plafonnée"
         },
         {
-          "title": "Bluesky · 2026-12-01 au 2026-12-08 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=sleepmaxxing&sort=latest&since=2026-12-01T00%3A00%3A00Z&until=2026-12-08T00%3A00%3A00Z&limit=100",
-          "date": "5 publications reçues · réponse non plafonnée"
+          "title": "Bluesky · 2026-12-02 au 2026-12-09 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=sleepmaxxing&sort=latest&since=2026-12-02T00%3A00%3A00Z&until=2026-12-09T00%3A00%3A00Z&limit=100",
+          "date": "4 publications reçues · réponse non plafonnée"
         },
         {
-          "title": "Bluesky · 2026-12-08 au 2026-12-15 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=sleepmaxxing&sort=latest&since=2026-12-08T00%3A00%3A00Z&until=2026-12-15T00%3A00%3A00Z&limit=100",
-          "date": "12 publications reçues · réponse non plafonnée"
+          "title": "Bluesky · 2026-12-09 au 2026-12-16 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=sleepmaxxing&sort=latest&since=2026-12-09T00%3A00%3A00Z&until=2026-12-16T00%3A00%3A00Z&limit=100",
+          "date": "13 publications reçues · réponse non plafonnée"
         },
         {
-          "title": "Bluesky · 2026-12-15 au 2026-12-22 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=sleepmaxxing&sort=latest&since=2026-12-15T00%3A00%3A00Z&until=2026-12-22T00%3A00%3A00Z&limit=100",
-          "date": "10 publications reçues · réponse non plafonnée"
+          "title": "Bluesky · 2026-12-16 au 2026-12-23 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=sleepmaxxing&sort=latest&since=2026-12-16T00%3A00%3A00Z&until=2026-12-23T00%3A00%3A00Z&limit=100",
+          "date": "9 publications reçues · réponse non plafonnée"
         },
         {
           "title": "Wikimedia · Sleep",
-          "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Sleep/daily/2023122100/2026122000",
-          "date": "2026-12-22T13:55:52.789593+00:00"
+          "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Sleep/daily/2023122200/2026122100",
+          "date": "2026-12-23T13:41:35.641205+00:00"
         },
         {
           "title": "Mastodon · #sleepmaxxing",
@@ -2775,33 +2406,33 @@
         "short": {
           "eligible": false,
           "reason": "Progression ou diffusion insuffisante",
-          "score": 23,
-          "growth": -0.16666666666666663,
-          "acceleration": -9,
-          "active_days": 4,
-          "authors": 9,
+          "score": 19,
+          "growth": -0.3076923076923077,
+          "acceleration": -13,
+          "active_days": 3,
+          "authors": 8,
           "persistent_weeks": 4,
           "vector": [
             0,
             0,
-            0.5714285714285714,
-            0.45
+            0.42857142857142855,
+            0.4
           ],
           "comparable": true,
           "counts": [
             5,
-            5,
-            12,
-            10
+            4,
+            13,
+            9
           ]
         },
         "long": {
           "eligible": false,
-          "growth": -0.16540032868848664,
+          "growth": -0.1646954593226767,
           "months": 36,
           "reason": "Page plus générale que le sujet : contexte uniquement, exclu du classement long.",
-          "annual_recent": 288451,
-          "annual_prior": 345616
+          "annual_recent": 288505,
+          "annual_prior": 345389
         },
         "mastodon": {
           "prior": 0,
@@ -2811,16 +2442,16 @@
         },
         "confirmations": 0,
         "query": "sleepmaxxing",
-        "updated": "2026-12-22T13:57:31.651923+00:00",
+        "updated": "2026-12-23T13:42:34.583527+00:00",
         "source_dates": {
-          "bluesky": "2026-12-22T13:57:31.651923+00:00",
-          "mastodon": "2026-12-22T13:57:31.651923+00:00",
-          "wikimedia": "2026-12-22T13:57:31.651923+00:00",
-          "science": "2026-12-22T13:57:31.651923+00:00"
+          "bluesky": "2026-12-23T13:42:34.583527+00:00",
+          "mastodon": "2026-12-23T13:42:34.583527+00:00",
+          "wikimedia": "2026-12-23T13:42:34.583527+00:00",
+          "science": "2026-12-23T13:42:34.583527+00:00"
         },
         "stale": false
       },
-      "score": 23,
+      "score": 19,
       "youtube": [],
       "science_refs": [
         {
@@ -2840,20 +2471,406 @@
       "forums": []
     },
     {
+      "id": "live-sleep-stories",
+      "axes": [
+        "content"
+      ],
+      "lane": "watch",
+      "title": "Histoires pour dormir",
+      "summary": "Progression ou diffusion insuffisante",
+      "badge": "-64% de publications indexées en 7 jours",
+      "observation": "4 semaines closes, requête identique ; comptes uniques et jours actifs vérifiés.",
+      "unit": "Publications Bluesky indexées reçues par semaine · requête précise, tous pays",
+      "histories": {
+        "short": {
+          "unit": "Publications Bluesky par semaine",
+          "series": [
+            {
+              "label": "2026-11-25",
+              "value": 17
+            },
+            {
+              "label": "2026-12-02",
+              "value": 7
+            },
+            {
+              "label": "2026-12-09",
+              "value": 11
+            },
+            {
+              "label": "2026-12-16",
+              "value": 4
+            }
+          ]
+        },
+        "long": {
+          "unit": "Consultations Wikipédia par mois · page anglaise Sleep",
+          "note": "Page générale : contexte uniquement, pas la demande pour ce sujet.",
+          "series": [
+            {
+              "label": "2024-01",
+              "value": 53768
+            },
+            {
+              "label": "2024-02",
+              "value": 47490
+            },
+            {
+              "label": "2024-03",
+              "value": 43852
+            },
+            {
+              "label": "2024-04",
+              "value": 39923
+            },
+            {
+              "label": "2024-05",
+              "value": 35618
+            },
+            {
+              "label": "2024-06",
+              "value": 29302
+            },
+            {
+              "label": "2024-07",
+              "value": 29056
+            },
+            {
+              "label": "2024-08",
+              "value": 32589
+            },
+            {
+              "label": "2024-09",
+              "value": 33208
+            },
+            {
+              "label": "2024-10",
+              "value": 38329
+            },
+            {
+              "label": "2024-11",
+              "value": 34239
+            },
+            {
+              "label": "2024-12",
+              "value": 31907
+            },
+            {
+              "label": "2025-01",
+              "value": 33685
+            },
+            {
+              "label": "2025-02",
+              "value": 28987
+            },
+            {
+              "label": "2025-03",
+              "value": 32515
+            },
+            {
+              "label": "2025-04",
+              "value": 29219
+            },
+            {
+              "label": "2025-05",
+              "value": 30349
+            },
+            {
+              "label": "2025-06",
+              "value": 26062
+            },
+            {
+              "label": "2025-07",
+              "value": 26196
+            },
+            {
+              "label": "2025-08",
+              "value": 27510
+            },
+            {
+              "label": "2025-09",
+              "value": 27267
+            },
+            {
+              "label": "2025-10",
+              "value": 28335
+            },
+            {
+              "label": "2025-11",
+              "value": 27129
+            },
+            {
+              "label": "2025-12",
+              "value": 25838
+            },
+            {
+              "label": "2026-01",
+              "value": 28075
+            },
+            {
+              "label": "2026-02",
+              "value": 23905
+            },
+            {
+              "label": "2026-03",
+              "value": 26233
+            },
+            {
+              "label": "2026-04",
+              "value": 25936
+            },
+            {
+              "label": "2026-05",
+              "value": 25156
+            },
+            {
+              "label": "2026-06",
+              "value": 23001
+            },
+            {
+              "label": "2026-07",
+              "value": 21869
+            },
+            {
+              "label": "2026-08",
+              "value": 22174
+            },
+            {
+              "label": "2026-09",
+              "value": 22695
+            },
+            {
+              "label": "2026-10",
+              "value": 22175
+            },
+            {
+              "label": "2026-11",
+              "value": 22015
+            }
+          ]
+        }
+      },
+      "series": [
+        {
+          "label": "2026-11-25",
+          "value": 17
+        },
+        {
+          "label": "2026-12-02",
+          "value": 7
+        },
+        {
+          "label": "2026-12-09",
+          "value": 11
+        },
+        {
+          "label": "2026-12-16",
+          "value": 4
+        }
+      ],
+      "sources": [
+        {
+          "title": "Bluesky · 2026-11-25 au 2026-12-02 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22sleep+stories%22&sort=latest&since=2026-11-25T00%3A00%3A00Z&until=2026-12-02T00%3A00%3A00Z&limit=100",
+          "date": "17 publications reçues · réponse non plafonnée"
+        },
+        {
+          "title": "Bluesky · 2026-12-02 au 2026-12-09 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22sleep+stories%22&sort=latest&since=2026-12-02T00%3A00%3A00Z&until=2026-12-09T00%3A00%3A00Z&limit=100",
+          "date": "7 publications reçues · réponse non plafonnée"
+        },
+        {
+          "title": "Bluesky · 2026-12-09 au 2026-12-16 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22sleep+stories%22&sort=latest&since=2026-12-09T00%3A00%3A00Z&until=2026-12-16T00%3A00%3A00Z&limit=100",
+          "date": "11 publications reçues · réponse non plafonnée"
+        },
+        {
+          "title": "Bluesky · 2026-12-16 au 2026-12-23 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22sleep+stories%22&sort=latest&since=2026-12-16T00%3A00%3A00Z&until=2026-12-23T00%3A00%3A00Z&limit=100",
+          "date": "4 publications reçues · réponse non plafonnée"
+        },
+        {
+          "title": "Wikimedia · Sleep",
+          "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Sleep/daily/2023122200/2026122100",
+          "date": "2026-12-23T13:41:37.244244+00:00"
+        },
+        {
+          "title": "Mastodon · #sleepstories",
+          "url": "https://mastodon.social/tags/sleepstories",
+          "date": "Historique renvoyé par mastodon.social"
+        },
+        {
+          "title": "podcastsbybeth.bsky.social · 📣 New Podcast! \"Meditative Sleep Story | Nature Walk in the Hoh Rainforest\" on @Spreaker #anxiety #bedtime #ca",
+          "url": "https://bsky.app/profile/podcastsbybeth.bsky.social/post/3n53rvwcmqe2k",
+          "date": "2026-12-20"
+        },
+        {
+          "title": "ophiolatrix.bsky.social · It's been done\nyoutube.com/shorts/X02rQ...",
+          "url": "https://bsky.app/profile/ophiolatrix.bsky.social/post/3n4yplo7hok2q",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "bluealways.bsky.social · Outlets that didn't publish sleep stories (as of Tues evening): ABC, the Assoc Press, the BBC, Bloomberg, CBS,",
+          "url": "https://bsky.app/profile/bluealways.bsky.social/post/3n4sek76ftk2w",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "starxcell.bsky.social · It was an honor to have my fanfiction narrated by Glen McCready himself. 🥹 #omeluum #illithid #bg3 #baldursgat",
+          "url": "https://bsky.app/profile/starxcell.bsky.social/post/3n4scu4qvos2z",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "salusmind.bsky.social · On Android? Hush is on Google Play too. A story read to you, a meditation for a hard day or rain to fall aslee",
+          "url": "https://bsky.app/profile/salusmind.bsky.social/post/3n4q2yokwus22",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "thelivingdecks.bsky.social · A free gift from The Keeper: six oracle cards from six decks, each with one question to sit with.\n\nNo email ga",
+          "url": "https://bsky.app/profile/thelivingdecks.bsky.social/post/3n4pbtrqezp2j",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "podcastsbybeth.bsky.social · youtube.com/shorts/P_xla...",
+          "url": "https://bsky.app/profile/podcastsbybeth.bsky.social/post/3n4o2nbyabc2u",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "sethchagi.bsky.social · Big WOPA updates coming!\n\nNew ep of The Story of Us with amazing guests is in production! \n\nAn overhauled www.",
+          "url": "https://bsky.app/profile/sethchagi.bsky.social/post/3n4mo6cwbwc2r",
+          "date": "2026-12-14"
+        }
+      ],
+      "project": {
+        "format": "Veille et vérification",
+        "duration": "Pas de calendrier de production recommandé",
+        "decision": "Attendre une progression vérifiable ou une seconde source concordante.",
+        "condition": "Un sujet populaire, scientifique ou ancien ne suffit pas à démontrer une nouvelle tendance.",
+        "reference": "https://www.mediawan.com/en/mediawan"
+      },
+      "proposal": null,
+      "comparison": null,
+      "caution": "Échantillon de recherche, pas tout le réseau ni le public français. Intérêt ≠ achat, efficacité médicale ou demande de programme.",
+      "engine": {
+        "short": {
+          "eligible": false,
+          "reason": "Progression ou diffusion insuffisante",
+          "score": 15,
+          "growth": -0.6363636363636364,
+          "acceleration": -11,
+          "active_days": 3,
+          "authors": 4,
+          "persistent_weeks": 4,
+          "vector": [
+            0,
+            0,
+            0.42857142857142855,
+            0.2
+          ],
+          "comparable": true,
+          "counts": [
+            17,
+            7,
+            11,
+            4
+          ]
+        },
+        "long": {
+          "eligible": false,
+          "growth": -0.1646954593226767,
+          "months": 36,
+          "reason": "Page plus générale que le sujet : contexte uniquement, exclu du classement long.",
+          "annual_recent": 288505,
+          "annual_prior": 345389
+        },
+        "mastodon": {
+          "prior": 0,
+          "recent": 1,
+          "growth": null,
+          "period": "3 jours clos contre 3 jours précédents"
+        },
+        "confirmations": 0,
+        "query": "\"sleep stories\"",
+        "updated": "2026-12-23T13:42:34.583527+00:00",
+        "source_dates": {
+          "bluesky": "2026-12-23T13:42:34.583527+00:00",
+          "mastodon": "2026-12-23T13:42:34.583527+00:00",
+          "wikimedia": "2026-12-23T13:42:34.583527+00:00",
+          "science": "2026-12-23T13:42:34.583527+00:00"
+        },
+        "stale": false
+      },
+      "score": 15,
+      "youtube": [],
+      "science_refs": [
+        {
+          "title": "Effect of neurofeedback-assisted mindfulness training on migraine severity, associated disability, sleep quality, and emotional distress: protocol for a randomized controlled trial.",
+          "url": "https://europepmc.org/article/MED/43005432",
+          "date": "2026-10-26",
+          "doi": "10.3389/fdgth.2026.1962535"
+        },
+        {
+          "title": "Between sound and sleep: a perspective on Sonic Sleep Aids.",
+          "url": "https://europepmc.org/article/MED/41056369",
+          "date": "2025-11-01",
+          "doi": "10.1093/sleep/zsaf275"
+        },
+        {
+          "title": "Handling Editor: Monica AndersenA global perspective of parent engagement with digital sleep health interventions for young children: A scoping review.",
+          "url": "https://europepmc.org/article/MED/41478062",
+          "date": "2025-12-13",
+          "doi": "10.1016/j.smrv.2025.102226"
+        }
+      ],
+      "utility": {
+        "participants": 0,
+        "paired_reports": 0,
+        "signal": "insufficient",
+        "retention": null,
+        "interpretation": "Au moins 5 participants avec 4 relevés consécutifs nécessaires."
+      },
+      "forums": [
+        {
+          "title": "Does anyone else find sleep stories actually work?",
+          "url": "https://www.reddit.com/r/sleep/comments/1t5gr7n/does_anyone_else_find_sleep_stories_actually_work/",
+          "date": "2026-05-06",
+          "locator": "Message initial · premier paragraphe",
+          "excerpt": "Retour sur une première nuit avec une histoire Calm : bénéfice rapporté, sans trajectoire de répétition.",
+          "trajectory": "context"
+        }
+      ]
+    },
+    {
       "id": "live-asmr",
       "axes": [
         "content"
       ],
       "lane": "watch",
       "title": "ASMR",
-      "summary": "Relevé absent ou ancien : actualisation nécessaire",
-      "badge": "Relevé absent ou ancien : actualisation nécessaire",
+      "summary": "Échantillon plafonné : croissance non comparable",
+      "badge": "Échantillon plafonné : croissance non comparable",
       "observation": "4 semaines closes, requête identique ; comptes uniques et jours actifs vérifiés.",
       "unit": "Publications Bluesky indexées reçues par semaine · requête précise, tous pays",
       "histories": {
         "short": {
           "unit": "Publications Bluesky par semaine",
-          "series": []
+          "series": [
+            {
+              "label": "2026-11-25",
+              "value": 96
+            },
+            {
+              "label": "2026-12-02",
+              "value": 98
+            },
+            {
+              "label": "2026-12-09",
+              "value": 95
+            },
+            {
+              "label": "2026-12-16",
+              "value": 99
+            }
+          ]
         },
         "long": {
           "unit": "Consultations Wikipédia par mois · page anglaise ASMR",
@@ -3002,17 +3019,94 @@
           ]
         }
       },
-      "series": [],
+      "series": [
+        {
+          "label": "2026-11-25",
+          "value": 96
+        },
+        {
+          "label": "2026-12-02",
+          "value": 98
+        },
+        {
+          "label": "2026-12-09",
+          "value": 95
+        },
+        {
+          "label": "2026-12-16",
+          "value": 99
+        }
+      ],
       "sources": [
         {
+          "title": "Bluesky · 2026-11-25 au 2026-12-02 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=ASMR&sort=latest&since=2026-11-25T00%3A00%3A00Z&until=2026-12-02T00%3A00%3A00Z&limit=100",
+          "date": "96 publications reçues · plafond atteint"
+        },
+        {
+          "title": "Bluesky · 2026-12-02 au 2026-12-09 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=ASMR&sort=latest&since=2026-12-02T00%3A00%3A00Z&until=2026-12-09T00%3A00%3A00Z&limit=100",
+          "date": "98 publications reçues · plafond atteint"
+        },
+        {
+          "title": "Bluesky · 2026-12-09 au 2026-12-16 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=ASMR&sort=latest&since=2026-12-09T00%3A00%3A00Z&until=2026-12-16T00%3A00%3A00Z&limit=100",
+          "date": "95 publications reçues · plafond atteint"
+        },
+        {
+          "title": "Bluesky · 2026-12-16 au 2026-12-23 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=ASMR&sort=latest&since=2026-12-16T00%3A00%3A00Z&until=2026-12-23T00%3A00%3A00Z&limit=100",
+          "date": "99 publications reçues · plafond atteint"
+        },
+        {
           "title": "Wikimedia · ASMR",
-          "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/ASMR/daily/2023122100/2026122000",
-          "date": "2026-12-22T13:56:12.081175+00:00"
+          "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/ASMR/daily/2023122200/2026122100",
+          "date": "2026-12-23T13:41:39.379753+00:00"
         },
         {
           "title": "Mastodon · #asmr",
           "url": "https://mastodon.social/tags/asmr",
           "date": "Historique renvoyé par mastodon.social"
+        },
+        {
+          "title": "lechitax.bsky.social · 🎬 The Gangbang Guy -\n\n#Gym #Lesbianas #Asmr #Lesbian #Reality #LechitaX\n\nhttps://lechitax.com/video/94825",
+          "url": "https://bsky.app/profile/lechitax.bsky.social/post/3n5caxwoacp2h",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "shanzikull.bsky.social · save me bedtime asmr routine, save me",
+          "url": "https://bsky.app/profile/shanzikull.bsky.social/post/3n5cahvokhs2m",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "neochi-sale.bsky.social · [EN]\nEar cleaning & Bonten, 48:55, 5 tracks\n50% OFF ¥880→¥440, ends Jan 18, 23:59 JST\n『瑠璃姉と泡沫の思い出』\nCV: Asano R",
+          "url": "https://bsky.app/profile/neochi-sale.bsky.social/post/3n5cahkln3f2x",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "kakuri.bsky.social · 【睡眠BGM/水の音】脳がとろける優しい川の音で深い眠りへ｜癒しの自然音・せせらぎ8時間｜リラックス・勉強集中・ASMR│　撮影日　2022年12月、撮影場所　茨城県\nyoutu.be/Uz87s44FWDs?...",
+          "url": "https://bsky.app/profile/kakuri.bsky.social/post/3n5c7xgeiqk2t",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "dallasyeehawthorn.bsky.social · In 2027, I must remember my oath to become a Yogurt Male 🙂‍↕️\nyoutu.be/eTE-gFPsTgw?...",
+          "url": "https://bsky.app/profile/dallasyeehawthorn.bsky.social/post/3n5c7wmxnys2z",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "kakuri.bsky.social · 湖の静かな水の音 | 3時間 Water sound |  ASMR | 睡眠（2021年5月13日\nyoutu.be/CtqVTdbW-mM?...",
+          "url": "https://bsky.app/profile/kakuri.bsky.social/post/3n5c7roxk422t",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "saimins-collect.bsky.social · 【ランキング17位】【二人旅/安眠導入/綿棒/耳かき/お耳フーフー】ASMR睡眠研究同好会の会長さんと旅行した件【CV#櫻井陽菜】 [ゆなえ]",
+          "url": "https://bsky.app/profile/saimins-collect.bsky.social/post/3n5c7hofck62z",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "onorequiem.bsky.social · 哪个金主能让老蛛做十几分钟asmr啊我能循环听这个酣睡到天亮",
+          "url": "https://bsky.app/profile/onorequiem.bsky.social/post/3n5c7hktlr22e",
+          "date": "2026-12-22"
         }
       ],
       "project": {
@@ -3028,32 +3122,51 @@
       "engine": {
         "short": {
           "eligible": false,
-          "reason": "Relevé absent ou ancien : actualisation nécessaire",
-          "score": null
+          "reason": "Échantillon plafonné : croissance non comparable",
+          "score": null,
+          "growth": 0.042105263157894646,
+          "acceleration": 7,
+          "active_days": 1,
+          "authors": 83,
+          "persistent_weeks": 4,
+          "vector": [
+            0.021052631578947323,
+            0.07368421052631578,
+            0.14285714285714285,
+            1
+          ],
+          "comparable": false,
+          "counts": [
+            96,
+            98,
+            95,
+            99
+          ]
         },
         "long": {
           "eligible": false,
-          "growth": -0.33134783617248764,
+          "growth": -0.33138728609163504,
           "months": 36,
           "reason": "Attention observée sur deux ans ; durée future inconnue",
-          "annual_recent": 501560,
-          "annual_prior": 750106
+          "annual_recent": 500932,
+          "annual_prior": 749211
         },
         "mastodon": {
-          "prior": 24,
-          "recent": 16,
-          "growth": -0.33333333333333337,
+          "prior": 18,
+          "recent": 22,
+          "growth": 0.22222222222222232,
           "period": "3 jours clos contre 3 jours précédents"
         },
-        "confirmations": 0,
+        "confirmations": 1,
         "query": "ASMR",
-        "updated": null,
+        "updated": "2026-12-23T13:42:34.583527+00:00",
         "source_dates": {
-          "mastodon": "2026-12-22T13:57:31.651923+00:00",
-          "wikimedia": "2026-12-22T13:57:31.651923+00:00",
-          "science": "2026-12-22T13:57:31.651923+00:00"
+          "bluesky": "2026-12-23T13:42:34.583527+00:00",
+          "mastodon": "2026-12-23T13:42:34.583527+00:00",
+          "wikimedia": "2026-12-23T13:42:34.583527+00:00",
+          "science": "2026-12-23T13:42:34.583527+00:00"
         },
-        "stale": true
+        "stale": false
       },
       "score": null,
       "youtube": [],
@@ -3065,16 +3178,16 @@
           "doi": "10.2147/ijwh.s660943"
         },
         {
+          "title": "Global Burden and Epidemiologic Transition of Adverse Effects of Medical Treatment: A 30-Year Analysis.",
+          "url": "https://europepmc.org/article/MED/42427300",
+          "date": "2027-01-01",
+          "doi": "10.1097/pts.0000000000001534"
+        },
+        {
           "title": "Global, regional, and national burden and trends of cardiovascular diseases attributable to high alcohol use: analysis of the global burden of disease study 1990–2021 with projections to 2050",
           "url": "https://europepmc.org/article/PMC/PMC13855758",
           "date": "2026-12-12",
           "doi": null
-        },
-        {
-          "title": "Functional Brain Connectivity During ASMR Trigger and White-Noise Listening in Older and Young Adults.",
-          "url": "https://europepmc.org/article/MED/43088295",
-          "date": "2026-10-29",
-          "doi": "10.3390/brainsci16111181"
         }
       ],
       "utility": {
@@ -3458,8 +3571,8 @@
       "sources": [
         {
           "title": "Wikimedia · Cold_water_immersion",
-          "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Cold_water_immersion/daily/2023122100/2026122000",
-          "date": "2026-12-22T13:56:14.280991+00:00"
+          "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Cold_water_immersion/daily/2023122200/2026122100",
+          "date": "2026-12-23T13:41:55.456748+00:00"
         },
         {
           "title": "Mastodon · #coldplunge",
@@ -3497,9 +3610,9 @@
         "query": "\"cold plunge\"",
         "updated": null,
         "source_dates": {
-          "mastodon": "2026-12-22T13:57:31.651923+00:00",
-          "wikimedia": "2026-12-22T13:57:31.651923+00:00",
-          "science": "2026-12-22T13:57:31.651923+00:00"
+          "mastodon": "2026-12-23T13:42:34.583527+00:00",
+          "wikimedia": "2026-12-23T13:42:34.583527+00:00",
+          "science": "2026-12-23T13:42:34.583527+00:00"
         },
         "stale": true
       },
@@ -3645,14 +3758,31 @@
       ],
       "lane": "watch",
       "title": "Créatine",
-      "summary": "Relevé absent ou ancien : actualisation nécessaire",
-      "badge": "Relevé absent ou ancien : actualisation nécessaire",
+      "summary": "Échantillon plafonné : croissance non comparable",
+      "badge": "Échantillon plafonné : croissance non comparable",
       "observation": "4 semaines closes, requête identique ; comptes uniques et jours actifs vérifiés.",
       "unit": "Publications Bluesky indexées reçues par semaine · requête précise, tous pays",
       "histories": {
         "short": {
           "unit": "Publications Bluesky par semaine",
-          "series": []
+          "series": [
+            {
+              "label": "2026-11-25",
+              "value": 97
+            },
+            {
+              "label": "2026-12-02",
+              "value": 98
+            },
+            {
+              "label": "2026-12-09",
+              "value": 98
+            },
+            {
+              "label": "2026-12-16",
+              "value": 100
+            }
+          ]
         },
         "long": {
           "unit": "Consultations Wikipédia par mois · page anglaise Creatine",
@@ -3801,17 +3931,94 @@
           ]
         }
       },
-      "series": [],
+      "series": [
+        {
+          "label": "2026-11-25",
+          "value": 97
+        },
+        {
+          "label": "2026-12-02",
+          "value": 98
+        },
+        {
+          "label": "2026-12-09",
+          "value": 98
+        },
+        {
+          "label": "2026-12-16",
+          "value": 100
+        }
+      ],
       "sources": [
         {
+          "title": "Bluesky · 2026-11-25 au 2026-12-02 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=creatine&sort=latest&since=2026-11-25T00%3A00%3A00Z&until=2026-12-02T00%3A00%3A00Z&limit=100",
+          "date": "97 publications reçues · plafond atteint"
+        },
+        {
+          "title": "Bluesky · 2026-12-02 au 2026-12-09 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=creatine&sort=latest&since=2026-12-02T00%3A00%3A00Z&until=2026-12-09T00%3A00%3A00Z&limit=100",
+          "date": "98 publications reçues · plafond atteint"
+        },
+        {
+          "title": "Bluesky · 2026-12-09 au 2026-12-16 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=creatine&sort=latest&since=2026-12-09T00%3A00%3A00Z&until=2026-12-16T00%3A00%3A00Z&limit=100",
+          "date": "98 publications reçues · plafond atteint"
+        },
+        {
+          "title": "Bluesky · 2026-12-16 au 2026-12-23 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=creatine&sort=latest&since=2026-12-16T00%3A00%3A00Z&until=2026-12-23T00%3A00%3A00Z&limit=100",
+          "date": "100 publications reçues · plafond atteint"
+        },
+        {
           "title": "Wikimedia · Creatine",
-          "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Creatine/daily/2023122100/2026122000",
-          "date": "2026-12-22T13:56:12.342193+00:00"
+          "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Creatine/daily/2023122200/2026122100",
+          "date": "2026-12-23T13:41:39.579380+00:00"
         },
         {
           "title": "Mastodon · #creatine",
           "url": "https://mastodon.social/tags/creatine",
           "date": "Historique renvoyé par mastodon.social"
+        },
+        {
+          "title": "amytheamazonian.bsky.social · I assume you're already in sun lamp city and chock full of vitamin d, but there is some good study evidence po",
+          "url": "https://bsky.app/profile/amytheamazonian.bsky.social/post/3n5bz4lh3ic2i",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "briarwillow.bsky.social · powdered sugar doughnuts but instead of powdered sugar it's creatine",
+          "url": "https://bsky.app/profile/briarwillow.bsky.social/post/3n5byhchlec2m",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "uclastemcell.bsky.social · Science you loved in 2026: UCLA researchers find that creatine, the organic acid that’s popularly taken as a s",
+          "url": "https://bsky.app/profile/uclastemcell.bsky.social/post/3n5bxm6nzfp23",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "sighmonsayss.bsky.social · that creatine corrupt me",
+          "url": "https://bsky.app/profile/sighmonsayss.bsky.social/post/3n5bxa4whak2o",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "topbird01.bsky.social · much as I love Costco, while placing an order yesterday, I put a jug of creatine powder in my cart listed as $",
+          "url": "https://bsky.app/profile/topbird01.bsky.social/post/3n5bw5ayy4k2y",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "jclub.com.au · Why is blood creatine altered in bipolar disorder?\n\nIn bipolar disorder, peripheral creatine elevation is link",
+          "url": "https://bsky.app/profile/jclub.com.au/post/3n5bvrmt2ae2r",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "sapoorondo.bsky.social · Podlings if they discovered peptide cycles and creatine",
+          "url": "https://bsky.app/profile/sapoorondo.bsky.social/post/3n5buncera22b",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "freebuckedup.com · Six Point Creatine: Compound Weights and Label Comparison\n\nThe 5.75 g scoop combines six listed creatine compo",
+          "url": "https://bsky.app/profile/freebuckedup.com/post/3n5bumslzux2z",
+          "date": "2026-12-22"
         }
       ],
       "project": {
@@ -3827,32 +4034,51 @@
       "engine": {
         "short": {
           "eligible": false,
-          "reason": "Relevé absent ou ancien : actualisation nécessaire",
-          "score": null
+          "reason": "Échantillon plafonné : croissance non comparable",
+          "score": null,
+          "growth": 0.020408163265306145,
+          "acceleration": 2,
+          "active_days": 4,
+          "authors": 89,
+          "persistent_weeks": 4,
+          "vector": [
+            0.010204081632653073,
+            0.02040816326530612,
+            0.5714285714285714,
+            1
+          ],
+          "comparable": false,
+          "counts": [
+            97,
+            98,
+            98,
+            100
+          ]
         },
         "long": {
           "eligible": false,
-          "growth": -0.3784987417274239,
+          "growth": -0.3796726206262201,
           "months": 36,
           "reason": "Attention observée sur deux ans ; durée future inconnue",
-          "annual_recent": 480349,
-          "annual_prior": 772885
+          "annual_recent": 479505,
+          "annual_prior": 772987
         },
         "mastodon": {
-          "prior": 2,
-          "recent": 1,
+          "prior": 1,
+          "recent": 2,
           "growth": null,
           "period": "3 jours clos contre 3 jours précédents"
         },
         "confirmations": 0,
         "query": "creatine",
-        "updated": null,
+        "updated": "2026-12-23T13:42:34.583527+00:00",
         "source_dates": {
-          "mastodon": "2026-12-22T13:57:31.651923+00:00",
-          "wikimedia": "2026-12-22T13:57:31.651923+00:00",
-          "science": "2026-12-22T13:57:31.651923+00:00"
+          "bluesky": "2026-12-23T13:42:34.583527+00:00",
+          "mastodon": "2026-12-23T13:42:34.583527+00:00",
+          "wikimedia": "2026-12-23T13:42:34.583527+00:00",
+          "science": "2026-12-23T13:42:34.583527+00:00"
         },
-        "stale": true
+        "stale": false
       },
       "score": null,
       "youtube": [],
@@ -3864,16 +4090,16 @@
           "doi": "10.1002/jimd.70287"
         },
         {
+          "title": "Effects of creatine supplementation combined with resistance training on physical function in middle-aged and older adults: a systematic review and meta-analysis",
+          "url": "https://europepmc.org/article/PMC/PMC13890043",
+          "date": "2026-12-22",
+          "doi": null
+        },
+        {
           "title": "Keyhole-Accelerated Free-Breathing CEST MRI of the Mouse Liver Detects Hepatic Creatine Depletion and Lipid Accumulation Due to Fasting.",
           "url": "https://europepmc.org/article/MED/43154615",
           "date": "2027-01-01",
           "doi": "10.1002/nbm.70465"
-        },
-        {
-          "title": "Effect of Creatine Supplementation on Iron Uptake in Healthy, Iron, Zinc, and Dual Iron and Zinc Deficient Caco-2 Cells",
-          "url": "https://europepmc.org/article/PPR/PPR1390424",
-          "date": "2026-12-10",
-          "doi": "10.20944/preprints202612.1184.v1"
         }
       ],
       "utility": {
@@ -3999,19 +4225,19 @@
           "unit": "Publications Bluesky par semaine",
           "series": [
             {
-              "label": "2026-11-24",
+              "label": "2026-11-25",
               "value": 0
             },
             {
-              "label": "2026-12-01",
+              "label": "2026-12-02",
               "value": 3
             },
             {
-              "label": "2026-12-08",
+              "label": "2026-12-09",
               "value": 0
             },
             {
-              "label": "2026-12-15",
+              "label": "2026-12-16",
               "value": 0
             }
           ]
@@ -4165,47 +4391,47 @@
       },
       "series": [
         {
-          "label": "2026-11-24",
+          "label": "2026-11-25",
           "value": 0
         },
         {
-          "label": "2026-12-01",
+          "label": "2026-12-02",
           "value": 3
         },
         {
-          "label": "2026-12-08",
+          "label": "2026-12-09",
           "value": 0
         },
         {
-          "label": "2026-12-15",
+          "label": "2026-12-16",
           "value": 0
         }
       ],
       "sources": [
         {
-          "title": "Bluesky · 2026-11-24 au 2026-12-01 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22somatic+exercise%22&sort=latest&since=2026-11-24T00%3A00%3A00Z&until=2026-12-01T00%3A00%3A00Z&limit=100",
+          "title": "Bluesky · 2026-11-25 au 2026-12-02 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22somatic+exercise%22&sort=latest&since=2026-11-25T00%3A00%3A00Z&until=2026-12-02T00%3A00%3A00Z&limit=100",
           "date": "0 publications reçues · réponse non plafonnée"
         },
         {
-          "title": "Bluesky · 2026-12-01 au 2026-12-08 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22somatic+exercise%22&sort=latest&since=2026-12-01T00%3A00%3A00Z&until=2026-12-08T00%3A00%3A00Z&limit=100",
+          "title": "Bluesky · 2026-12-02 au 2026-12-09 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22somatic+exercise%22&sort=latest&since=2026-12-02T00%3A00%3A00Z&until=2026-12-09T00%3A00%3A00Z&limit=100",
           "date": "3 publications reçues · réponse non plafonnée"
         },
         {
-          "title": "Bluesky · 2026-12-08 au 2026-12-15 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22somatic+exercise%22&sort=latest&since=2026-12-08T00%3A00%3A00Z&until=2026-12-15T00%3A00%3A00Z&limit=100",
+          "title": "Bluesky · 2026-12-09 au 2026-12-16 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22somatic+exercise%22&sort=latest&since=2026-12-09T00%3A00%3A00Z&until=2026-12-16T00%3A00%3A00Z&limit=100",
           "date": "0 publications reçues · réponse non plafonnée"
         },
         {
-          "title": "Bluesky · 2026-12-15 au 2026-12-22 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22somatic+exercise%22&sort=latest&since=2026-12-15T00%3A00%3A00Z&until=2026-12-22T00%3A00%3A00Z&limit=100",
+          "title": "Bluesky · 2026-12-16 au 2026-12-23 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22somatic+exercise%22&sort=latest&since=2026-12-16T00%3A00%3A00Z&until=2026-12-23T00%3A00%3A00Z&limit=100",
           "date": "0 publications reçues · réponse non plafonnée"
         },
         {
           "title": "Wikimedia · Somatics",
-          "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Somatics/daily/2023122100/2026122000",
-          "date": "2026-12-22T13:55:53.999360+00:00"
+          "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Somatics/daily/2023122200/2026122100",
+          "date": "2026-12-23T13:41:37.275743+00:00"
         },
         {
           "title": "Mastodon · #somatic",
@@ -4264,11 +4490,11 @@
         },
         "long": {
           "eligible": false,
-          "growth": -0.1735519971426871,
+          "growth": -0.17528718528659004,
           "months": 36,
           "reason": "Page plus générale que le sujet : contexte uniquement, exclu du classement long.",
-          "annual_recent": 27767,
-          "annual_prior": 33598
+          "annual_recent": 27712,
+          "annual_prior": 33602
         },
         "mastodon": {
           "prior": 0,
@@ -4278,12 +4504,12 @@
         },
         "confirmations": 0,
         "query": "\"somatic exercise\"",
-        "updated": "2026-12-22T13:57:31.651923+00:00",
+        "updated": "2026-12-23T13:42:34.583527+00:00",
         "source_dates": {
-          "bluesky": "2026-12-22T13:57:31.651923+00:00",
-          "mastodon": "2026-12-22T13:57:31.651923+00:00",
-          "wikimedia": "2026-12-22T13:57:31.651923+00:00",
-          "science": "2026-12-22T13:57:31.651923+00:00"
+          "bluesky": "2026-12-23T13:42:34.583527+00:00",
+          "mastodon": "2026-12-23T13:42:34.583527+00:00",
+          "wikimedia": "2026-12-23T13:42:34.583527+00:00",
+          "science": "2026-12-23T13:42:34.583527+00:00"
         },
         "stale": false
       },
@@ -4485,8 +4711,8 @@
       "sources": [
         {
           "title": "Wikimedia · Dietary_fiber",
-          "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Dietary_fiber/daily/2023122100/2026122000",
-          "date": "2026-12-22T13:56:36.005801+00:00"
+          "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Dietary_fiber/daily/2023122200/2026122100",
+          "date": "2026-12-23T13:41:57.608562+00:00"
         },
         {
           "title": "Mastodon · #fibermaxxing",
@@ -4512,11 +4738,11 @@
         },
         "long": {
           "eligible": false,
-          "growth": -0.2989934397424062,
+          "growth": -0.29884000660557997,
           "months": 36,
           "reason": "Page plus générale que le sujet : contexte uniquement, exclu du classement long.",
-          "annual_recent": 157186,
-          "annual_prior": 224229
+          "annual_recent": 157097,
+          "annual_prior": 224053
         },
         "mastodon": {
           "prior": 0,
@@ -4528,9 +4754,9 @@
         "query": "fibermaxxing",
         "updated": null,
         "source_dates": {
-          "mastodon": "2026-12-22T13:57:31.651923+00:00",
-          "wikimedia": "2026-12-22T13:57:31.651923+00:00",
-          "science": "2026-12-22T13:57:31.651923+00:00"
+          "mastodon": "2026-12-23T13:42:34.583527+00:00",
+          "wikimedia": "2026-12-23T13:42:34.583527+00:00",
+          "science": "2026-12-23T13:42:34.583527+00:00"
         },
         "stale": true
       },
@@ -4989,8 +5215,8 @@
       "sources": [
         {
           "title": "Wikimedia · Low-level_laser_therapy",
-          "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Low-level_laser_therapy/daily/2023122100/2026122000",
-          "date": "2026-12-22T13:56:28.947202+00:00"
+          "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Low-level_laser_therapy/daily/2023122200/2026122100",
+          "date": "2026-12-23T13:41:55.422039+00:00"
         },
         {
           "title": "Mastodon · #redlighttherapy",
@@ -5016,11 +5242,11 @@
         },
         "long": {
           "eligible": false,
-          "growth": -0.4049281151739277,
+          "growth": -0.40538989691129623,
           "months": 36,
           "reason": "Page plus générale que le sujet : contexte uniquement, exclu du classement long.",
-          "annual_recent": 30091,
-          "annual_prior": 50567
+          "annual_recent": 30051,
+          "annual_prior": 50539
         },
         "mastodon": {
           "prior": 0,
@@ -5032,9 +5258,9 @@
         "query": "\"red light therapy\"",
         "updated": null,
         "source_dates": {
-          "mastodon": "2026-12-22T13:57:31.651923+00:00",
-          "wikimedia": "2026-12-22T13:57:31.651923+00:00",
-          "science": "2026-12-22T13:57:31.651923+00:00"
+          "mastodon": "2026-12-23T13:42:34.583527+00:00",
+          "wikimedia": "2026-12-23T13:42:34.583527+00:00",
+          "science": "2026-12-23T13:42:34.583527+00:00"
         },
         "stale": true
       },
@@ -5236,8 +5462,8 @@
       "sources": [
         {
           "title": "Wikimedia · BPC-157",
-          "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/BPC-157/daily/2023122100/2026122000",
-          "date": "2026-12-22T13:56:42.722264+00:00"
+          "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/BPC-157/daily/2023122200/2026122100",
+          "date": "2026-12-23T13:42:11.495647+00:00"
         },
         {
           "title": "Mastodon · #bpc157",
@@ -5263,11 +5489,11 @@
         },
         "long": {
           "eligible": false,
-          "growth": -0.10844603828213928,
+          "growth": -0.1092125551157318,
           "months": 36,
           "reason": "Attention observée sur deux ans ; durée future inconnue",
-          "annual_recent": 296842,
-          "annual_prior": 332949
+          "annual_recent": 296373,
+          "annual_prior": 332709
         },
         "mastodon": {
           "prior": 0,
@@ -5279,9 +5505,9 @@
         "query": "\"BPC-157\"",
         "updated": null,
         "source_dates": {
-          "mastodon": "2026-12-22T13:57:31.651923+00:00",
-          "wikimedia": "2026-12-22T13:57:31.651923+00:00",
-          "science": "2026-12-22T13:57:31.651923+00:00"
+          "mastodon": "2026-12-23T13:42:34.583527+00:00",
+          "wikimedia": "2026-12-23T13:42:34.583527+00:00",
+          "science": "2026-12-23T13:42:34.583527+00:00"
         },
         "stale": true
       },
@@ -5499,19 +5725,19 @@
           "unit": "Publications Bluesky par semaine",
           "series": [
             {
-              "label": "2026-11-24",
-              "value": 76
+              "label": "2026-11-25",
+              "value": 75
             },
             {
-              "label": "2026-12-01",
-              "value": 81
+              "label": "2026-12-02",
+              "value": 85
             },
             {
-              "label": "2026-12-08",
-              "value": 95
+              "label": "2026-12-09",
+              "value": 100
             },
             {
-              "label": "2026-12-15",
+              "label": "2026-12-16",
               "value": 100
             }
           ]
@@ -5665,47 +5891,47 @@
       },
       "series": [
         {
-          "label": "2026-11-24",
-          "value": 76
+          "label": "2026-11-25",
+          "value": 75
         },
         {
-          "label": "2026-12-01",
-          "value": 81
+          "label": "2026-12-02",
+          "value": 85
         },
         {
-          "label": "2026-12-08",
-          "value": 95
+          "label": "2026-12-09",
+          "value": 100
         },
         {
-          "label": "2026-12-15",
+          "label": "2026-12-16",
           "value": 100
         }
       ],
       "sources": [
         {
-          "title": "Bluesky · 2026-11-24 au 2026-12-01 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=breathwork&sort=latest&since=2026-11-24T00%3A00%3A00Z&until=2026-12-01T00%3A00%3A00Z&limit=100",
-          "date": "76 publications reçues · réponse non plafonnée"
+          "title": "Bluesky · 2026-11-25 au 2026-12-02 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=breathwork&sort=latest&since=2026-11-25T00%3A00%3A00Z&until=2026-12-02T00%3A00%3A00Z&limit=100",
+          "date": "75 publications reçues · réponse non plafonnée"
         },
         {
-          "title": "Bluesky · 2026-12-01 au 2026-12-08 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=breathwork&sort=latest&since=2026-12-01T00%3A00%3A00Z&until=2026-12-08T00%3A00%3A00Z&limit=100",
-          "date": "81 publications reçues · réponse non plafonnée"
+          "title": "Bluesky · 2026-12-02 au 2026-12-09 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=breathwork&sort=latest&since=2026-12-02T00%3A00%3A00Z&until=2026-12-09T00%3A00%3A00Z&limit=100",
+          "date": "85 publications reçues · réponse non plafonnée"
         },
         {
-          "title": "Bluesky · 2026-12-08 au 2026-12-15 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=breathwork&sort=latest&since=2026-12-08T00%3A00%3A00Z&until=2026-12-15T00%3A00%3A00Z&limit=100",
-          "date": "95 publications reçues · plafond atteint"
+          "title": "Bluesky · 2026-12-09 au 2026-12-16 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=breathwork&sort=latest&since=2026-12-09T00%3A00%3A00Z&until=2026-12-16T00%3A00%3A00Z&limit=100",
+          "date": "100 publications reçues · plafond atteint"
         },
         {
-          "title": "Bluesky · 2026-12-15 au 2026-12-22 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=breathwork&sort=latest&since=2026-12-15T00%3A00%3A00Z&until=2026-12-22T00%3A00%3A00Z&limit=100",
+          "title": "Bluesky · 2026-12-16 au 2026-12-23 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=breathwork&sort=latest&since=2026-12-16T00%3A00%3A00Z&until=2026-12-23T00%3A00%3A00Z&limit=100",
           "date": "100 publications reçues · plafond atteint"
         },
         {
           "title": "Wikimedia · Breathwork",
-          "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Breathwork/daily/2023122100/2026122000",
-          "date": "2026-12-22T13:55:54.778076+00:00"
+          "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia.org/all-access/user/Breathwork/daily/2023122200/2026122100",
+          "date": "2026-12-23T13:41:37.580433+00:00"
         },
         {
           "title": "Mastodon · #breathwork",
@@ -5713,44 +5939,44 @@
           "date": "Historique renvoyé par mastodon.social"
         },
         {
-          "title": "bigrockbigwater.bsky.social · See, he had a suppression problem.\n\nMy mom told everyone it was a heart attack, she told me he hung himself. I",
-          "url": "https://bsky.app/profile/bigrockbigwater.bsky.social/post/3n57pm62rik2e",
-          "date": "2026-12-21"
+          "title": "chaseosapps.bsky.social · One minute, six breaths with Morvyn, from Minimal Meditation & Breathing: in through your nose for 5, out for ",
+          "url": "https://bsky.app/profile/chaseosapps.bsky.social/post/3n5c5vnvzsx22",
+          "date": "2026-12-22"
         },
         {
-          "title": "debontheradio.bsky.social · 📣 New Podcast! \"What If Your Child Came Here to Wake You Up? | Judy Guadalupe | LIVE with Debbi Dachinger\" on ",
-          "url": "https://bsky.app/profile/debontheradio.bsky.social/post/3n57pbjicfm2u",
-          "date": "2026-12-21"
+          "title": "nconsc.bsky.social · 🚨 New article in #NCONSC\n\nBreathing to update: how interoceptive prediction errors during high-ventilation bre",
+          "url": "https://bsky.app/profile/nconsc.bsky.social/post/3n5c3lteuhc2t",
+          "date": "2026-12-22"
         },
         {
-          "title": "shroomery.org · Intense breathwork causes similar brain changes to psychedelics https://www.shroomery.org/forums/showflat.php/",
-          "url": "https://bsky.app/profile/shroomery.org/post/3n57nmlx3iz2o",
-          "date": "2026-12-21"
+          "title": "nickialanoche.bsky.social · Have you done Breath of Joy in yoga? Do you enJOY it? Learn how to do it here.\n\nnickiescuderoyoga.com/2026/05/",
+          "url": "https://bsky.app/profile/nickialanoche.bsky.social/post/3n5bx5qvuhs2g",
+          "date": "2026-12-22"
         },
         {
-          "title": "davidullrich202.bsky.social · 𝗜𝗻𝘁𝗲𝗻𝘀𝗲 𝗯𝗿𝗲𝗮𝘁𝗵𝘄𝗼𝗿𝗸 𝗰𝗮𝘂𝘀𝗲𝘀 𝘀𝗶𝗺𝗶𝗹𝗮𝗿 𝗯𝗿𝗮𝗶𝗻 𝗰𝗵𝗮𝗻𝗴𝗲𝘀 𝘁𝗼 𝗽𝘀𝘆𝗰𝗵𝗲𝗱𝗲𝗹𝗶𝗰𝘀\n\nThe brain states induced by breathwork and ps",
-          "url": "https://bsky.app/profile/davidullrich202.bsky.social/post/3n57l2b2rtc2a",
-          "date": "2026-12-21"
+          "title": "digitalcortex.bsky.social · In Digital Cortex, Breathwork Centering offers a few calm minutes when the week has been a lot. → www.digitalc",
+          "url": "https://bsky.app/profile/digitalcortex.bsky.social/post/3n5buulyiup23",
+          "date": "2026-12-22"
         },
         {
-          "title": "harrykrishna.bsky.social · I just wanted to let you know about a free online breathwork session that is run on zoom each Saturday at 10am",
-          "url": "https://bsky.app/profile/harrykrishna.bsky.social/post/3n57hhxktj22u",
-          "date": "2026-12-21"
+          "title": "r-estarts.bsky.social · Feel your breath. Feel your feet. Feel the present.\n\n🎧 \"Himalayan Bowl Ritual\" by DjRestart, from the new medi",
+          "url": "https://bsky.app/profile/r-estarts.bsky.social/post/3n5budnpg2e2f",
+          "date": "2026-12-22"
         },
         {
-          "title": "transmascdruid.bsky.social · I'm not surprised by this. Breathing really hard and fast does make you feel high: \n\nwww.newscientist.com/arti",
-          "url": "https://bsky.app/profile/transmascdruid.bsky.social/post/3n57gyxbrws2m",
-          "date": "2026-12-21"
+          "title": "getdriffly.bsky.social · Even the snowman needs a 3am reset ☃️\n\nIn for 4, out for 6. Breathe along, then save it for tonight. 🌙\n\n#3amwa",
+          "url": "https://bsky.app/profile/getdriffly.bsky.social/post/3n5bttvhuua2d",
+          "date": "2026-12-22"
         },
         {
-          "title": "harrykrishna.bsky.social · Still it's a buzz. Breathwork is my thing.",
-          "url": "https://bsky.app/profile/harrykrishna.bsky.social/post/3n57gc2mdzs2u",
-          "date": "2026-12-21"
+          "title": "ikesky.bsky.social · 2027 wird das Jahr in dem ich ein gofundme mache wegen meiner ganzen gratis breathwork",
+          "url": "https://bsky.app/profile/ikesky.bsky.social/post/3n5bnvnj6sk2i",
+          "date": "2026-12-22"
         },
         {
-          "title": "r-estarts.bsky.social · Let the colors move so you don't have to.\n\n🎧 \"Om Shanti Light\" by DjRestart, from the new meditation album Ret",
-          "url": "https://bsky.app/profile/r-estarts.bsky.social/post/3n57dsozgyy2z",
-          "date": "2026-12-21"
+          "title": "hermetic.com · \"Using hypothesis-driven and data-driven approaches, we found that “psychedelic-like” subjective experiences w",
+          "url": "https://bsky.app/profile/hermetic.com/post/3n5bmwxie3c2c",
+          "date": "2026-12-22"
         }
       ],
       "project": {
@@ -5768,47 +5994,47 @@
           "eligible": false,
           "reason": "Échantillon plafonné : croissance non comparable",
           "score": null,
-          "growth": 0.05263157894736836,
-          "acceleration": -9,
+          "growth": 0.0,
+          "acceleration": -15,
           "active_days": 5,
           "authors": 61,
           "persistent_weeks": 4,
           "vector": [
-            0.02631578947368418,
+            0,
             0,
             0.7142857142857143,
             1
           ],
           "comparable": false,
           "counts": [
-            76,
-            81,
-            95,
+            75,
+            85,
+            100,
             100
           ]
         },
         "long": {
           "eligible": false,
-          "growth": -0.3769901440485216,
+          "growth": -0.37699316628701596,
           "months": 36,
           "reason": "Attention observée sur deux ans ; durée future inconnue",
-          "annual_recent": 3287,
-          "annual_prior": 5276
+          "annual_recent": 3282,
+          "annual_prior": 5268
         },
         "mastodon": {
-          "prior": 2,
-          "recent": 4,
-          "growth": null,
+          "prior": 4,
+          "recent": 3,
+          "growth": -0.25,
           "period": "3 jours clos contre 3 jours précédents"
         },
         "confirmations": 0,
         "query": "breathwork",
-        "updated": "2026-12-22T13:57:31.651923+00:00",
+        "updated": "2026-12-23T13:42:34.583527+00:00",
         "source_dates": {
-          "bluesky": "2026-12-22T13:57:31.651923+00:00",
-          "mastodon": "2026-12-22T13:57:31.651923+00:00",
-          "wikimedia": "2026-12-22T13:57:31.651923+00:00",
-          "science": "2026-12-22T13:57:31.651923+00:00"
+          "bluesky": "2026-12-23T13:42:34.583527+00:00",
+          "mastodon": "2026-12-23T13:42:34.583527+00:00",
+          "wikimedia": "2026-12-23T13:42:34.583527+00:00",
+          "science": "2026-12-23T13:42:34.583527+00:00"
         },
         "stale": false
       },
@@ -6239,19 +6465,19 @@
           "unit": "Publications Bluesky par semaine",
           "series": [
             {
-              "label": "2026-11-24",
-              "value": 95
+              "label": "2026-11-25",
+              "value": 90
             },
             {
-              "label": "2026-12-01",
-              "value": 95
-            },
-            {
-              "label": "2026-12-08",
+              "label": "2026-12-02",
               "value": 99
             },
             {
-              "label": "2026-12-15",
+              "label": "2026-12-09",
+              "value": 100
+            },
+            {
+              "label": "2026-12-16",
               "value": 99
             }
           ]
@@ -6264,41 +6490,41 @@
       },
       "series": [
         {
-          "label": "2026-11-24",
-          "value": 95
+          "label": "2026-11-25",
+          "value": 90
         },
         {
-          "label": "2026-12-01",
-          "value": 95
-        },
-        {
-          "label": "2026-12-08",
+          "label": "2026-12-02",
           "value": 99
         },
         {
-          "label": "2026-12-15",
+          "label": "2026-12-09",
+          "value": 100
+        },
+        {
+          "label": "2026-12-16",
           "value": 99
         }
       ],
       "sources": [
         {
-          "title": "Bluesky · 2026-11-24 au 2026-12-01 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=guided+meditation&sort=latest&since=2026-11-24T00%3A00%3A00Z&until=2026-12-01T00%3A00%3A00Z&limit=100",
-          "date": "95 publications reçues · plafond atteint"
+          "title": "Bluesky · 2026-11-25 au 2026-12-02 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=guided+meditation&sort=latest&since=2026-11-25T00%3A00%3A00Z&until=2026-12-02T00%3A00%3A00Z&limit=100",
+          "date": "90 publications reçues · réponse non plafonnée"
         },
         {
-          "title": "Bluesky · 2026-12-01 au 2026-12-08 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=guided+meditation&sort=latest&since=2026-12-01T00%3A00%3A00Z&until=2026-12-08T00%3A00%3A00Z&limit=100",
-          "date": "95 publications reçues · réponse non plafonnée"
-        },
-        {
-          "title": "Bluesky · 2026-12-08 au 2026-12-15 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=guided+meditation&sort=latest&since=2026-12-08T00%3A00%3A00Z&until=2026-12-15T00%3A00%3A00Z&limit=100",
+          "title": "Bluesky · 2026-12-02 au 2026-12-09 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=guided+meditation&sort=latest&since=2026-12-02T00%3A00%3A00Z&until=2026-12-09T00%3A00%3A00Z&limit=100",
           "date": "99 publications reçues · plafond atteint"
         },
         {
-          "title": "Bluesky · 2026-12-15 au 2026-12-22 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=guided+meditation&sort=latest&since=2026-12-15T00%3A00%3A00Z&until=2026-12-22T00%3A00%3A00Z&limit=100",
+          "title": "Bluesky · 2026-12-09 au 2026-12-16 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=guided+meditation&sort=latest&since=2026-12-09T00%3A00%3A00Z&until=2026-12-16T00%3A00%3A00Z&limit=100",
+          "date": "100 publications reçues · plafond atteint"
+        },
+        {
+          "title": "Bluesky · 2026-12-16 au 2026-12-23 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=guided+meditation&sort=latest&since=2026-12-16T00%3A00%3A00Z&until=2026-12-23T00%3A00%3A00Z&limit=100",
           "date": "99 publications reçues · plafond atteint"
         },
         {
@@ -6307,44 +6533,44 @@
           "date": "Historique renvoyé par mastodon.social"
         },
         {
-          "title": "mycopunk.bsky.social · Thanks 💗I think for me just being in Malta in an mostly empty apartment, instead of Umbria, with woodstove, oa",
-          "url": "https://bsky.app/profile/mycopunk.bsky.social/post/3n57pt73wyk22",
-          "date": "2026-12-21"
+          "title": "ocregister.bsky.social · Sign up now for the next guided nature walk in Laguna Coast Wilderness Park.",
+          "url": "https://bsky.app/profile/ocregister.bsky.social/post/3n5c2oihkxk25",
+          "date": "2026-12-22"
         },
         {
-          "title": "allconspiracy.bsky.social · relationsounds.blogspot.com/2026/12/a-gu... Guided Walking Meditation to Savor the Day",
-          "url": "https://bsky.app/profile/allconspiracy.bsky.social/post/3n57gyngxps2q",
-          "date": "2026-12-21"
+          "title": "redlandsnews.bsky.social · Sign up now for the next guided nature walk in Laguna Coast Wilderness Park.",
+          "url": "https://bsky.app/profile/redlandsnews.bsky.social/post/3n5bshojlsu2a",
+          "date": "2026-12-22"
         },
         {
-          "title": "lilboolean.bsky.social · If it wasn't already obvious to you that using the most distracting device humankind has ever known to try and",
-          "url": "https://bsky.app/profile/lilboolean.bsky.social/post/3n575ugatm22e",
-          "date": "2026-12-21"
+          "title": "rpforge.net · Mei Lee, Mindful Yoga Temptress\n\nHer guided-meditation voice soothes the room, until flirtation drops it to a ",
+          "url": "https://bsky.app/profile/rpforge.net/post/3n5bqen2xme2v",
+          "date": "2026-12-22"
         },
         {
-          "title": "jdlong.cerebralmastication.com · I use Sam Harris’s ‘waking up’ app for guided meditation practice. I never skip past any practice, but the one",
-          "url": "https://bsky.app/profile/jdlong.cerebralmastication.com/post/3n56sdtejos2s",
-          "date": "2026-12-21"
+          "title": "ladailynews.bsky.social · Sign up now for the next guided nature walk in Laguna Coast Wilderness Park.",
+          "url": "https://bsky.app/profile/ladailynews.bsky.social/post/3n5bp3u4kz52s",
+          "date": "2026-12-22"
         },
         {
-          "title": "debdippolito.bsky.social · youtu.be/tz_FbX1tebI?...",
-          "url": "https://bsky.app/profile/debdippolito.bsky.social/post/3n56roemef22j",
-          "date": "2026-12-21"
+          "title": "ulfrgrarsson.bsky.social · youtube.com/live/0hhfJ6U...",
+          "url": "https://bsky.app/profile/ulfrgrarsson.bsky.social/post/3n5bfytiebs2l",
+          "date": "2026-12-22"
         },
         {
-          "title": "awelax.bsky.social · What Techniques Can Help You Access Memories of Your Past Lives?",
-          "url": "https://bsky.app/profile/awelax.bsky.social/post/3n56rmncupn2h",
-          "date": "2026-12-21"
+          "title": "mindfulcontent.bsky.social · Free scripts here: https://www.mindfulnesscontent.com/free-guided-meditation-scripts?utm_source=bluesky&utm_me",
+          "url": "https://bsky.app/profile/mindfulcontent.bsky.social/post/3n5az6gikko2o",
+          "date": "2026-12-22"
         },
         {
-          "title": "aethertek369.bsky.social · The science of guided meditation \n\nThe Divine Omdasji Sound Meditation has been found to have many properties ",
-          "url": "https://bsky.app/profile/aethertek369.bsky.social/post/3n56m45qkox23",
-          "date": "2026-12-21"
+          "title": "mindfulcontent.bsky.social · In savasana, do you talk the whole time or leave silence? The quiet minute is the part students thank me for.\n",
+          "url": "https://bsky.app/profile/mindfulcontent.bsky.social/post/3n5az6fii6w2o",
+          "date": "2026-12-22"
         },
         {
-          "title": "events.blr.today · Healing Circle – Christmas Special\n\n🗓️ Fri, 25 Dec · 12:00 PM – 2:00 PM\n📍 Sama Spiritual Studio, 1st floor, 52",
-          "url": "https://bsky.app/profile/events.blr.today/post/3n56ll3fgei2l",
-          "date": "2026-12-21"
+          "title": "awelax.bsky.social · How Can Guided Meditation Help You Overcome Anxiety and Stress?",
+          "url": "https://bsky.app/profile/awelax.bsky.social/post/3n5aszhuz762k",
+          "date": "2026-12-22"
         }
       ],
       "project": {
@@ -6362,22 +6588,22 @@
           "eligible": false,
           "reason": "Échantillon plafonné : croissance non comparable",
           "score": null,
-          "growth": 0.0,
-          "acceleration": -4,
-          "active_days": 6,
-          "authors": 62,
+          "growth": -0.010000000000000009,
+          "acceleration": -2,
+          "active_days": 7,
+          "authors": 61,
           "persistent_weeks": 4,
           "vector": [
             0,
             0,
-            0.8571428571428571,
+            1.0,
             1
           ],
           "comparable": false,
           "counts": [
-            95,
-            95,
+            90,
             99,
+            100,
             99
           ]
         },
@@ -6388,17 +6614,17 @@
         },
         "mastodon": {
           "prior": 3,
-          "recent": 1,
-          "growth": -0.6666666666666667,
+          "recent": 0,
+          "growth": -1.0,
           "period": "3 jours clos contre 3 jours précédents"
         },
         "confirmations": 0,
         "query": "guided meditation",
-        "updated": "2026-12-22T13:57:31.651923+00:00",
+        "updated": "2026-12-23T13:42:34.583527+00:00",
         "source_dates": {
-          "bluesky": "2026-12-22T13:57:31.651923+00:00",
-          "mastodon": "2026-12-22T13:57:31.651923+00:00",
-          "science": "2026-12-22T13:57:31.651923+00:00"
+          "bluesky": "2026-12-23T13:42:34.583527+00:00",
+          "mastodon": "2026-12-23T13:42:34.583527+00:00",
+          "science": "2026-12-23T13:42:34.583527+00:00"
         },
         "stale": false
       },
@@ -6440,14 +6666,31 @@
       ],
       "lane": "watch",
       "title": "meditation mindfulness",
-      "summary": "Relevé absent ou ancien : actualisation nécessaire",
-      "badge": "Relevé absent ou ancien : actualisation nécessaire",
+      "summary": "Échantillon plafonné : croissance non comparable",
+      "badge": "Échantillon plafonné : croissance non comparable",
       "observation": "4 semaines closes, requête identique ; comptes uniques et jours actifs vérifiés.",
       "unit": "Publications Bluesky indexées reçues par semaine · requête précise, tous pays",
       "histories": {
         "short": {
           "unit": "Publications Bluesky par semaine",
-          "series": []
+          "series": [
+            {
+              "label": "2026-11-25",
+              "value": 97
+            },
+            {
+              "label": "2026-12-02",
+              "value": 97
+            },
+            {
+              "label": "2026-12-09",
+              "value": 100
+            },
+            {
+              "label": "2026-12-16",
+              "value": 100
+            }
+          ]
         },
         "long": {
           "unit": "Consultations Wikipédia par mois · page anglaise None",
@@ -6455,12 +6698,89 @@
           "series": []
         }
       },
-      "series": [],
+      "series": [
+        {
+          "label": "2026-11-25",
+          "value": 97
+        },
+        {
+          "label": "2026-12-02",
+          "value": 97
+        },
+        {
+          "label": "2026-12-09",
+          "value": 100
+        },
+        {
+          "label": "2026-12-16",
+          "value": 100
+        }
+      ],
       "sources": [
+        {
+          "title": "Bluesky · 2026-11-25 au 2026-12-02 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=meditation+mindfulness&sort=latest&since=2026-11-25T00%3A00%3A00Z&until=2026-12-02T00%3A00%3A00Z&limit=100",
+          "date": "97 publications reçues · plafond atteint"
+        },
+        {
+          "title": "Bluesky · 2026-12-02 au 2026-12-09 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=meditation+mindfulness&sort=latest&since=2026-12-02T00%3A00%3A00Z&until=2026-12-09T00%3A00%3A00Z&limit=100",
+          "date": "97 publications reçues · plafond atteint"
+        },
+        {
+          "title": "Bluesky · 2026-12-09 au 2026-12-16 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=meditation+mindfulness&sort=latest&since=2026-12-09T00%3A00%3A00Z&until=2026-12-16T00%3A00%3A00Z&limit=100",
+          "date": "100 publications reçues · plafond atteint"
+        },
+        {
+          "title": "Bluesky · 2026-12-16 au 2026-12-23 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=meditation+mindfulness&sort=latest&since=2026-12-16T00%3A00%3A00Z&until=2026-12-23T00%3A00%3A00Z&limit=100",
+          "date": "100 publications reçues · plafond atteint"
+        },
         {
           "title": "Mastodon · #meditationmindfulness",
           "url": "https://mastodon.social/tags/meditationmindfulness",
           "date": "Historique renvoyé par mastodon.social"
+        },
+        {
+          "title": "drdannypenman.bsky.social · How to breathe yourself happier: This week doctors claimed meditation can beat pain and depression. I’m living",
+          "url": "https://bsky.app/profile/drdannypenman.bsky.social/post/3n5c4rfu5sb23",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "medical91.bsky.social ·  New Research on Stress and Benefits of Brief Meditation",
+          "url": "https://bsky.app/profile/medical91.bsky.social/post/3n5bs6lhpvk23",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "townofoakville.bsky.social · New to yoga and looking to unwind? Want to learn gentle yoga poses and calming breathing exercises? Join us at",
+          "url": "https://bsky.app/profile/townofoakville.bsky.social/post/3n5bpsvvecn2h",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "paulbernal.bsky.social · If I use my smartphone to listen to a mindfulness meditation or to help me go to sleep, am I being present in ",
+          "url": "https://bsky.app/profile/paulbernal.bsky.social/post/3n5bfeg7vvk2f",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "thesattvicmethod.bsky.social · Whether you enjoy spiritual books, mindfulness and meditation books, or traditional Hindu spiritual books, tak",
+          "url": "https://bsky.app/profile/thesattvicmethod.bsky.social/post/3n5bbx7vylv2t",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "josechka.bsky.social · Lake meditation #meditation #mindfulness #dailycalm\nbuff.ly/CPabuIK",
+          "url": "https://bsky.app/profile/josechka.bsky.social/post/3n5b5xpqltt2m",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "skeletalleap.bsky.social · Join Laadi Ojas in the latest episode of Skeletal Leap as he reveals how meditation can activate your brain an",
+          "url": "https://bsky.app/profile/skeletalleap.bsky.social/post/3n5b5u6obd52u",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "skeletalleap.bsky.social · Join Laadi Ojas in the latest episode of Skeletal Leap as he reveals how to activate your brain and clear your",
+          "url": "https://bsky.app/profile/skeletalleap.bsky.social/post/3n5b4cqyoi72o",
+          "date": "2026-12-22"
         }
       ],
       "project": {
@@ -6476,8 +6796,26 @@
       "engine": {
         "short": {
           "eligible": false,
-          "reason": "Relevé absent ou ancien : actualisation nécessaire",
-          "score": null
+          "reason": "Échantillon plafonné : croissance non comparable",
+          "score": null,
+          "growth": 0.0,
+          "acceleration": -3,
+          "active_days": 6,
+          "authors": 62,
+          "persistent_weeks": 4,
+          "vector": [
+            0,
+            0,
+            0.8571428571428571,
+            1
+          ],
+          "comparable": false,
+          "counts": [
+            97,
+            97,
+            100,
+            100
+          ]
         },
         "long": {
           "eligible": false,
@@ -6492,12 +6830,13 @@
         },
         "confirmations": 0,
         "query": "meditation mindfulness",
-        "updated": null,
+        "updated": "2026-12-23T13:42:34.583527+00:00",
         "source_dates": {
-          "mastodon": "2026-12-22T13:57:31.651923+00:00",
-          "science": "2026-12-22T13:57:31.651923+00:00"
+          "bluesky": "2026-12-23T13:42:34.583527+00:00",
+          "mastodon": "2026-12-23T13:42:34.583527+00:00",
+          "science": "2026-12-23T13:42:34.583527+00:00"
         },
-        "stale": true
+        "stale": false
       },
       "score": null,
       "youtube": [],
@@ -6537,31 +6876,14 @@
       ],
       "lane": "watch",
       "title": "meditation music",
-      "summary": "Échantillon plafonné : croissance non comparable",
-      "badge": "Échantillon plafonné : croissance non comparable",
+      "summary": "Relevé absent ou ancien : actualisation nécessaire",
+      "badge": "Relevé absent ou ancien : actualisation nécessaire",
       "observation": "4 semaines closes, requête identique ; comptes uniques et jours actifs vérifiés.",
       "unit": "Publications Bluesky indexées reçues par semaine · requête précise, tous pays",
       "histories": {
         "short": {
           "unit": "Publications Bluesky par semaine",
-          "series": [
-            {
-              "label": "2026-11-24",
-              "value": 91
-            },
-            {
-              "label": "2026-12-01",
-              "value": 98
-            },
-            {
-              "label": "2026-12-08",
-              "value": 99
-            },
-            {
-              "label": "2026-12-15",
-              "value": 100
-            }
-          ]
+          "series": []
         },
         "long": {
           "unit": "Consultations Wikipédia par mois · page anglaise None",
@@ -6569,89 +6891,12 @@
           "series": []
         }
       },
-      "series": [
-        {
-          "label": "2026-11-24",
-          "value": 91
-        },
-        {
-          "label": "2026-12-01",
-          "value": 98
-        },
-        {
-          "label": "2026-12-08",
-          "value": 99
-        },
-        {
-          "label": "2026-12-15",
-          "value": 100
-        }
-      ],
+      "series": [],
       "sources": [
-        {
-          "title": "Bluesky · 2026-11-24 au 2026-12-01 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=meditation+music&sort=latest&since=2026-11-24T00%3A00%3A00Z&until=2026-12-01T00%3A00%3A00Z&limit=100",
-          "date": "91 publications reçues · plafond atteint"
-        },
-        {
-          "title": "Bluesky · 2026-12-01 au 2026-12-08 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=meditation+music&sort=latest&since=2026-12-01T00%3A00%3A00Z&until=2026-12-08T00%3A00%3A00Z&limit=100",
-          "date": "98 publications reçues · plafond atteint"
-        },
-        {
-          "title": "Bluesky · 2026-12-08 au 2026-12-15 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=meditation+music&sort=latest&since=2026-12-08T00%3A00%3A00Z&until=2026-12-15T00%3A00%3A00Z&limit=100",
-          "date": "99 publications reçues · plafond atteint"
-        },
-        {
-          "title": "Bluesky · 2026-12-15 au 2026-12-22 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=meditation+music&sort=latest&since=2026-12-15T00%3A00%3A00Z&until=2026-12-22T00%3A00%3A00Z&limit=100",
-          "date": "100 publications reçues · plafond atteint"
-        },
         {
           "title": "Mastodon · #meditationmusic",
           "url": "https://mastodon.social/tags/meditationMusic",
           "date": "Historique renvoyé par mastodon.social"
-        },
-        {
-          "title": "angelamcewen.bsky.social · Looking super Virtuous Ivory Shanin Love the Japanese outfits. Thanks so much for participatingin Silvicultrix",
-          "url": "https://bsky.app/profile/angelamcewen.bsky.social/post/3n57o2k4zhc2g",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "mattsharesmusic.bsky.social · Playlist of the day: 🧘‍♂️ AMBIENCE - Ambient Music for Sleep, Meditation & Relaxation\nFollow 🧘‍♂️ AMBIENCE on ",
-          "url": "https://bsky.app/profile/mattsharesmusic.bsky.social/post/3n574lfpvwq2g",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "zenmusicsystem.bsky.social · youtu.be/Uogq955pJfk",
-          "url": "https://bsky.app/profile/zenmusicsystem.bsky.social/post/3n574hbsbjs2k",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "meliloom.com · Calm music for yoga. The window open, the curtain moving, and Meli sitting on the meditation cushion. \"Handpan",
-          "url": "https://bsky.app/profile/meliloom.com/post/3n56za3jhtk2q",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "rosspittman.bsky.social · Tom Kenyon and the Hathors invite you to send gratitude to Earth on the 13 new moons of 2027. Here's how the 1",
-          "url": "https://bsky.app/profile/rosspittman.bsky.social/post/3n56ti7fhj22u",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "allenschulz.bsky.social · Great Nrw Music Mondays—\nLamont Young, “Tortoise: His Dreams And Journeys “.\nYoung died on December 4, 2026.\nV",
-          "url": "https://bsky.app/profile/allenschulz.bsky.social/post/3n56nayub5c2v",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "mindfulrender.bsky.social · Turn any Yoga Nidra or meditation script into a narrated audio or video with music and visuals: https://www.mi",
-          "url": "https://bsky.app/profile/mindfulrender.bsky.social/post/3n56n5equai2l",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "bbcradio3ubot.bsky.social · BBC Radio 3 Unwind\nPiano Focus: Calming festive music to fuel your Christmas focus\n\nNow Playing\nMel Bonis\nMédi",
-          "url": "https://bsky.app/profile/bbcradio3ubot.bsky.social/post/3n56jkchdy32u",
-          "date": "2026-12-21"
         }
       ],
       "project": {
@@ -6667,26 +6912,8 @@
       "engine": {
         "short": {
           "eligible": false,
-          "reason": "Échantillon plafonné : croissance non comparable",
-          "score": null,
-          "growth": 0.010101010101010166,
-          "acceleration": 0,
-          "active_days": 4,
-          "authors": 47,
-          "persistent_weeks": 4,
-          "vector": [
-            0.005050505050505083,
-            0,
-            0.5714285714285714,
-            1
-          ],
-          "comparable": false,
-          "counts": [
-            91,
-            98,
-            99,
-            100
-          ]
+          "reason": "Relevé absent ou ancien : actualisation nécessaire",
+          "score": null
         },
         "long": {
           "eligible": false,
@@ -6694,20 +6921,19 @@
           "reason": "Moins de deux ans disponibles"
         },
         "mastodon": {
-          "prior": 1,
-          "recent": 4,
-          "growth": null,
+          "prior": 4,
+          "recent": 3,
+          "growth": -0.25,
           "period": "3 jours clos contre 3 jours précédents"
         },
         "confirmations": 0,
         "query": "meditation music",
-        "updated": "2026-12-22T13:57:31.651923+00:00",
+        "updated": null,
         "source_dates": {
-          "bluesky": "2026-12-22T13:57:31.651923+00:00",
-          "mastodon": "2026-12-22T13:57:31.651923+00:00",
-          "science": "2026-12-22T13:57:31.651923+00:00"
+          "mastodon": "2026-12-23T13:42:34.583527+00:00",
+          "science": "2026-12-23T13:42:34.583527+00:00"
         },
-        "stale": false
+        "stale": true
       },
       "score": null,
       "youtube": [],
@@ -6756,19 +6982,19 @@
           "unit": "Publications Bluesky par semaine",
           "series": [
             {
-              "label": "2026-11-24",
+              "label": "2026-11-25",
               "value": 85
             },
             {
-              "label": "2026-12-01",
-              "value": 70
+              "label": "2026-12-02",
+              "value": 68
             },
             {
-              "label": "2026-12-08",
+              "label": "2026-12-09",
               "value": 91
             },
             {
-              "label": "2026-12-15",
+              "label": "2026-12-16",
               "value": 100
             }
           ]
@@ -6781,41 +7007,41 @@
       },
       "series": [
         {
-          "label": "2026-11-24",
+          "label": "2026-11-25",
           "value": 85
         },
         {
-          "label": "2026-12-01",
-          "value": 70
+          "label": "2026-12-02",
+          "value": 68
         },
         {
-          "label": "2026-12-08",
+          "label": "2026-12-09",
           "value": 91
         },
         {
-          "label": "2026-12-15",
+          "label": "2026-12-16",
           "value": 100
         }
       ],
       "sources": [
         {
-          "title": "Bluesky · 2026-11-24 au 2026-12-01 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=meditation+yoga&sort=latest&since=2026-11-24T00%3A00%3A00Z&until=2026-12-01T00%3A00%3A00Z&limit=100",
+          "title": "Bluesky · 2026-11-25 au 2026-12-02 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=meditation+yoga&sort=latest&since=2026-11-25T00%3A00%3A00Z&until=2026-12-02T00%3A00%3A00Z&limit=100",
           "date": "85 publications reçues · plafond atteint"
         },
         {
-          "title": "Bluesky · 2026-12-01 au 2026-12-08 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=meditation+yoga&sort=latest&since=2026-12-01T00%3A00%3A00Z&until=2026-12-08T00%3A00%3A00Z&limit=100",
-          "date": "70 publications reçues · plafond atteint"
+          "title": "Bluesky · 2026-12-02 au 2026-12-09 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=meditation+yoga&sort=latest&since=2026-12-02T00%3A00%3A00Z&until=2026-12-09T00%3A00%3A00Z&limit=100",
+          "date": "68 publications reçues · plafond atteint"
         },
         {
-          "title": "Bluesky · 2026-12-08 au 2026-12-15 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=meditation+yoga&sort=latest&since=2026-12-08T00%3A00%3A00Z&until=2026-12-15T00%3A00%3A00Z&limit=100",
+          "title": "Bluesky · 2026-12-09 au 2026-12-16 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=meditation+yoga&sort=latest&since=2026-12-09T00%3A00%3A00Z&until=2026-12-16T00%3A00%3A00Z&limit=100",
           "date": "91 publications reçues · plafond atteint"
         },
         {
-          "title": "Bluesky · 2026-12-15 au 2026-12-22 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=meditation+yoga&sort=latest&since=2026-12-15T00%3A00%3A00Z&until=2026-12-22T00%3A00%3A00Z&limit=100",
+          "title": "Bluesky · 2026-12-16 au 2026-12-23 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=meditation+yoga&sort=latest&since=2026-12-16T00%3A00%3A00Z&until=2026-12-23T00%3A00%3A00Z&limit=100",
           "date": "100 publications reçues · plafond atteint"
         },
         {
@@ -6824,44 +7050,44 @@
           "date": "Historique renvoyé par mastodon.social"
         },
         {
-          "title": "ciggypop.bsky.social · My 2026 year in review:",
-          "url": "https://bsky.app/profile/ciggypop.bsky.social/post/3n57lf4b34s2u",
-          "date": "2026-12-21"
+          "title": "himzone666.bsky.social · Lots of Yoga Challenge\n(22.12.2026)\n by #FitX\n\n#yoga #balance #stretch #meditation #simplygood #gay #lesbian #",
+          "url": "https://bsky.app/profile/himzone666.bsky.social/post/3n5c4yrj2ws2d",
+          "date": "2026-12-22"
         },
         {
-          "title": "shahnawaz99.bsky.social · www.instagram.com/reel/DhNrlie...",
-          "url": "https://bsky.app/profile/shahnawaz99.bsky.social/post/3n57ldxog6s22",
-          "date": "2026-12-21"
+          "title": "dutchsunshine.bsky.social · 😅😂You need more exercise😂",
+          "url": "https://bsky.app/profile/dutchsunshine.bsky.social/post/3n5bvfkaaps23",
+          "date": "2026-12-22"
         },
         {
-          "title": "elmokush.bsky.social · following up on this...realized i almost exclusively use this account to watch somatic meditation / restorativ",
-          "url": "https://bsky.app/profile/elmokush.bsky.social/post/3n57g35g26c24",
-          "date": "2026-12-21"
+          "title": "teramangala.mastodon.social.ap.brid.gy · Relaxing Hang Drum music for Meditation and Yoga. Quiet the mind and the soul will speak.\n\nM4A + Commercial Li",
+          "url": "https://bsky.app/profile/teramangala.mastodon.social.ap.brid.gy/post/3n5bqlcfcsuj2",
+          "date": "2026-12-22"
         },
         {
-          "title": "painnewsnetwork.bsky.social · Can you put out a house fire with a pot of water? Of course not. But Neen Monty says she and others who live w",
-          "url": "https://bsky.app/profile/painnewsnetwork.bsky.social/post/3n57fewu6ts2g",
-          "date": "2026-12-21"
+          "title": "rpforge.net · Mei Lee, Mindful Yoga Temptress\n\nHer guided-meditation voice soothes the room, until flirtation drops it to a ",
+          "url": "https://bsky.app/profile/rpforge.net/post/3n5bqen2xme2v",
+          "date": "2026-12-22"
         },
         {
-          "title": "iwashyna.bsky.social · Any recommendations for an online Yin Yoga?\n\nIdeally, 30-90 minutes. With adaptations for I’m-53-male-and-infl",
-          "url": "https://bsky.app/profile/iwashyna.bsky.social/post/3n57f2yqmqs2m",
-          "date": "2026-12-21"
+          "title": "townofoakville.bsky.social · New to yoga and looking to unwind? Want to learn gentle yoga poses and calming breathing exercises? Join us at",
+          "url": "https://bsky.app/profile/townofoakville.bsky.social/post/3n5bpsvvecn2h",
+          "date": "2026-12-22"
         },
         {
-          "title": "ofthesignofpisces.bsky.social · ",
-          "url": "https://bsky.app/profile/ofthesignofpisces.bsky.social/post/3n57dep3fks2v",
-          "date": "2026-12-21"
+          "title": "yogamusings.bsky.social · New 🌿 Find my gentle yoga & meditation classes on Perspire! Follow Yoga Musings there: perspire.tv/explore/ins",
+          "url": "https://bsky.app/profile/yogamusings.bsky.social/post/3n5bo2722dk2u",
+          "date": "2026-12-22"
         },
         {
-          "title": "gretchen333.bsky.social · No to yoga \nNo to journaling \nNo to meditation \nIm not doing it !!",
-          "url": "https://bsky.app/profile/gretchen333.bsky.social/post/3n57ce5t2lk24",
-          "date": "2026-12-21"
+          "title": "yogamusings.bsky.social · Behind the scenes 🌿 Mat rolled out, music ready — filming the Step 1 class this week. 45 minutes of surrender ",
+          "url": "https://bsky.app/profile/yogamusings.bsky.social/post/3n5bgxovdsc22",
+          "date": "2026-12-22"
         },
         {
-          "title": "jonnarahbari.bsky.social · Good Morning! How do you start your day? I try to do at least some #yoga and #meditation before #coffee",
-          "url": "https://bsky.app/profile/jonnarahbari.bsky.social/post/3n57c3c3aus2c",
-          "date": "2026-12-21"
+          "title": "drleeds.bsky.social · During BIND, restorative yoga offers supported rest through gentle poses held with props for several quiet min",
+          "url": "https://bsky.app/profile/drleeds.bsky.social/post/3n5beqx2fih2g",
+          "date": "2026-12-22"
         }
       ],
       "project": {
@@ -6880,9 +7106,9 @@
           "reason": "Échantillon plafonné : croissance non comparable",
           "score": null,
           "growth": 0.098901098901099,
-          "acceleration": -12,
+          "acceleration": -14,
           "active_days": 6,
-          "authors": 74,
+          "authors": 72,
           "persistent_weeks": 4,
           "vector": [
             0.0494505494505495,
@@ -6893,7 +7119,7 @@
           "comparable": false,
           "counts": [
             85,
-            70,
+            68,
             91,
             100
           ]
@@ -6911,11 +7137,11 @@
         },
         "confirmations": 0,
         "query": "meditation yoga",
-        "updated": "2026-12-22T13:57:31.651923+00:00",
+        "updated": "2026-12-23T13:42:34.583527+00:00",
         "source_dates": {
-          "bluesky": "2026-12-22T13:57:31.651923+00:00",
-          "mastodon": "2026-12-22T13:57:31.651923+00:00",
-          "science": "2026-12-22T13:57:31.651923+00:00"
+          "bluesky": "2026-12-23T13:42:34.583527+00:00",
+          "mastodon": "2026-12-23T13:42:34.583527+00:00",
+          "science": "2026-12-23T13:42:34.583527+00:00"
         },
         "stale": false
       },
@@ -6957,14 +7183,31 @@
       ],
       "lane": "watch",
       "title": "mindfulness meditation",
-      "summary": "Relevé absent ou ancien : actualisation nécessaire",
-      "badge": "Relevé absent ou ancien : actualisation nécessaire",
+      "summary": "Échantillon plafonné : croissance non comparable",
+      "badge": "Échantillon plafonné : croissance non comparable",
       "observation": "4 semaines closes, requête identique ; comptes uniques et jours actifs vérifiés.",
       "unit": "Publications Bluesky indexées reçues par semaine · requête précise, tous pays",
       "histories": {
         "short": {
           "unit": "Publications Bluesky par semaine",
-          "series": []
+          "series": [
+            {
+              "label": "2026-11-25",
+              "value": 97
+            },
+            {
+              "label": "2026-12-02",
+              "value": 97
+            },
+            {
+              "label": "2026-12-09",
+              "value": 100
+            },
+            {
+              "label": "2026-12-16",
+              "value": 100
+            }
+          ]
         },
         "long": {
           "unit": "Consultations Wikipédia par mois · page anglaise None",
@@ -6972,12 +7215,89 @@
           "series": []
         }
       },
-      "series": [],
+      "series": [
+        {
+          "label": "2026-11-25",
+          "value": 97
+        },
+        {
+          "label": "2026-12-02",
+          "value": 97
+        },
+        {
+          "label": "2026-12-09",
+          "value": 100
+        },
+        {
+          "label": "2026-12-16",
+          "value": 100
+        }
+      ],
       "sources": [
+        {
+          "title": "Bluesky · 2026-11-25 au 2026-12-02 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=mindfulness+meditation&sort=latest&since=2026-11-25T00%3A00%3A00Z&until=2026-12-02T00%3A00%3A00Z&limit=100",
+          "date": "97 publications reçues · plafond atteint"
+        },
+        {
+          "title": "Bluesky · 2026-12-02 au 2026-12-09 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=mindfulness+meditation&sort=latest&since=2026-12-02T00%3A00%3A00Z&until=2026-12-09T00%3A00%3A00Z&limit=100",
+          "date": "97 publications reçues · plafond atteint"
+        },
+        {
+          "title": "Bluesky · 2026-12-09 au 2026-12-16 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=mindfulness+meditation&sort=latest&since=2026-12-09T00%3A00%3A00Z&until=2026-12-16T00%3A00%3A00Z&limit=100",
+          "date": "100 publications reçues · plafond atteint"
+        },
+        {
+          "title": "Bluesky · 2026-12-16 au 2026-12-23 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=mindfulness+meditation&sort=latest&since=2026-12-16T00%3A00%3A00Z&until=2026-12-23T00%3A00%3A00Z&limit=100",
+          "date": "100 publications reçues · plafond atteint"
+        },
         {
           "title": "Mastodon · #mindfulnessmeditation",
           "url": "https://mastodon.social/tags/mindfulnessmeditation",
           "date": "Historique renvoyé par mastodon.social"
+        },
+        {
+          "title": "drdannypenman.bsky.social · How to breathe yourself happier: This week doctors claimed meditation can beat pain and depression. I’m living",
+          "url": "https://bsky.app/profile/drdannypenman.bsky.social/post/3n5c4rfu5sb23",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "medical91.bsky.social ·  New Research on Stress and Benefits of Brief Meditation",
+          "url": "https://bsky.app/profile/medical91.bsky.social/post/3n5bs6lhpvk23",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "townofoakville.bsky.social · New to yoga and looking to unwind? Want to learn gentle yoga poses and calming breathing exercises? Join us at",
+          "url": "https://bsky.app/profile/townofoakville.bsky.social/post/3n5bpsvvecn2h",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "paulbernal.bsky.social · If I use my smartphone to listen to a mindfulness meditation or to help me go to sleep, am I being present in ",
+          "url": "https://bsky.app/profile/paulbernal.bsky.social/post/3n5bfeg7vvk2f",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "thesattvicmethod.bsky.social · Whether you enjoy spiritual books, mindfulness and meditation books, or traditional Hindu spiritual books, tak",
+          "url": "https://bsky.app/profile/thesattvicmethod.bsky.social/post/3n5bbx7vylv2t",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "josechka.bsky.social · Lake meditation #meditation #mindfulness #dailycalm\nbuff.ly/CPabuIK",
+          "url": "https://bsky.app/profile/josechka.bsky.social/post/3n5b5xpqltt2m",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "skeletalleap.bsky.social · Join Laadi Ojas in the latest episode of Skeletal Leap as he reveals how meditation can activate your brain an",
+          "url": "https://bsky.app/profile/skeletalleap.bsky.social/post/3n5b5u6obd52u",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "skeletalleap.bsky.social · Join Laadi Ojas in the latest episode of Skeletal Leap as he reveals how to activate your brain and clear your",
+          "url": "https://bsky.app/profile/skeletalleap.bsky.social/post/3n5b4cqyoi72o",
+          "date": "2026-12-22"
         }
       ],
       "project": {
@@ -6993,8 +7313,26 @@
       "engine": {
         "short": {
           "eligible": false,
-          "reason": "Relevé absent ou ancien : actualisation nécessaire",
-          "score": null
+          "reason": "Échantillon plafonné : croissance non comparable",
+          "score": null,
+          "growth": 0.0,
+          "acceleration": -3,
+          "active_days": 6,
+          "authors": 62,
+          "persistent_weeks": 4,
+          "vector": [
+            0,
+            0,
+            0.8571428571428571,
+            1
+          ],
+          "comparable": false,
+          "counts": [
+            97,
+            97,
+            100,
+            100
+          ]
         },
         "long": {
           "eligible": false,
@@ -7009,12 +7347,13 @@
         },
         "confirmations": 0,
         "query": "mindfulness meditation",
-        "updated": null,
+        "updated": "2026-12-23T13:42:34.583527+00:00",
         "source_dates": {
-          "mastodon": "2026-12-22T13:57:31.651923+00:00",
-          "science": "2026-12-22T13:57:31.651923+00:00"
+          "bluesky": "2026-12-23T13:42:34.583527+00:00",
+          "mastodon": "2026-12-23T13:42:34.583527+00:00",
+          "science": "2026-12-23T13:42:34.583527+00:00"
         },
-        "stale": true
+        "stale": false
       },
       "score": null,
       "youtube": [],
@@ -7054,31 +7393,14 @@
       ],
       "lane": "watch",
       "title": "sleep meditation",
-      "summary": "Échantillon plafonné : croissance non comparable",
-      "badge": "Échantillon plafonné : croissance non comparable",
+      "summary": "Relevé absent ou ancien : actualisation nécessaire",
+      "badge": "Relevé absent ou ancien : actualisation nécessaire",
       "observation": "4 semaines closes, requête identique ; comptes uniques et jours actifs vérifiés.",
       "unit": "Publications Bluesky indexées reçues par semaine · requête précise, tous pays",
       "histories": {
         "short": {
           "unit": "Publications Bluesky par semaine",
-          "series": [
-            {
-              "label": "2026-11-24",
-              "value": 64
-            },
-            {
-              "label": "2026-12-01",
-              "value": 89
-            },
-            {
-              "label": "2026-12-08",
-              "value": 95
-            },
-            {
-              "label": "2026-12-15",
-              "value": 100
-            }
-          ]
+          "series": []
         },
         "long": {
           "unit": "Consultations Wikipédia par mois · page anglaise None",
@@ -7086,89 +7408,12 @@
           "series": []
         }
       },
-      "series": [
-        {
-          "label": "2026-11-24",
-          "value": 64
-        },
-        {
-          "label": "2026-12-01",
-          "value": 89
-        },
-        {
-          "label": "2026-12-08",
-          "value": 95
-        },
-        {
-          "label": "2026-12-15",
-          "value": 100
-        }
-      ],
+      "series": [],
       "sources": [
-        {
-          "title": "Bluesky · 2026-11-24 au 2026-12-01 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=sleep+meditation&sort=latest&since=2026-11-24T00%3A00%3A00Z&until=2026-12-01T00%3A00%3A00Z&limit=100",
-          "date": "64 publications reçues · réponse non plafonnée"
-        },
-        {
-          "title": "Bluesky · 2026-12-01 au 2026-12-08 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=sleep+meditation&sort=latest&since=2026-12-01T00%3A00%3A00Z&until=2026-12-08T00%3A00%3A00Z&limit=100",
-          "date": "89 publications reçues · réponse non plafonnée"
-        },
-        {
-          "title": "Bluesky · 2026-12-08 au 2026-12-15 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=sleep+meditation&sort=latest&since=2026-12-08T00%3A00%3A00Z&until=2026-12-15T00%3A00%3A00Z&limit=100",
-          "date": "95 publications reçues · plafond atteint"
-        },
-        {
-          "title": "Bluesky · 2026-12-15 au 2026-12-22 (borne exclue)",
-          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=sleep+meditation&sort=latest&since=2026-12-15T00%3A00%3A00Z&until=2026-12-22T00%3A00%3A00Z&limit=100",
-          "date": "100 publications reçues · plafond atteint"
-        },
         {
           "title": "Mastodon · #sleepmeditation",
           "url": "https://mastodon.social/tags/sleepmeditation",
           "date": "Historique renvoyé par mastodon.social"
-        },
-        {
-          "title": "aurawellnesscenter.bsky.social · 🎯 It's like riding the fence between meditation and sleep. It's not exactly either one, but has qualities of b",
-          "url": "https://bsky.app/profile/aurawellnesscenter.bsky.social/post/3n57pylqpxk2g",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "fejimanz.com · Honestly the best thing for me is meditation. I can force myself to sleep with pills but I feel almost worse t",
-          "url": "https://bsky.app/profile/fejimanz.com/post/3n57d66jutc2y",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "salusmind.bsky.social · A long, slow sleep story for a long, dark evening: Titan Rain, 45 minutes of drifting through a quiet world of",
-          "url": "https://bsky.app/profile/salusmind.bsky.social/post/3n57c7viog42x",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "mattsharesmusic.bsky.social · Playlist of the day: 🧘‍♂️ AMBIENCE - Ambient Music for Sleep, Meditation & Relaxation\nFollow 🧘‍♂️ AMBIENCE on ",
-          "url": "https://bsky.app/profile/mattsharesmusic.bsky.social/post/3n574lfpvwq2g",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "fabiennem-thuet.bsky.social · www.drweil.com/blog/health-...",
-          "url": "https://bsky.app/profile/fabiennem-thuet.bsky.social/post/3n56whdyvak2j",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "kleabecom.bsky.social · Unwind Your Mind: Discover the Benefits of Sleep Meditation with Our New App\n\nhttps://kleabe.com/21/12/2026/un",
-          "url": "https://bsky.app/profile/kleabecom.bsky.social/post/3n55qvdqeoy22",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "colleenchanel.bsky.social · Release the old, rest in the stillness of the darkest night, and wake with the light slowly returning within y",
-          "url": "https://bsky.app/profile/colleenchanel.bsky.social/post/3n55nwnmjc22i",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "soulride.bsky.social · For sleep and meditation videos: lily pads and mirrored clouds on a still forest pond in Northern Europe. Nord",
-          "url": "https://bsky.app/profile/soulride.bsky.social/post/3n55hr6fs722d",
-          "date": "2026-12-21"
         }
       ],
       "project": {
@@ -7184,26 +7429,8 @@
       "engine": {
         "short": {
           "eligible": false,
-          "reason": "Échantillon plafonné : croissance non comparable",
-          "score": null,
-          "growth": 0.05263157894736836,
-          "acceleration": -1,
-          "active_days": 7,
-          "authors": 50,
-          "persistent_weeks": 4,
-          "vector": [
-            0.02631578947368418,
-            0,
-            1.0,
-            1
-          ],
-          "comparable": false,
-          "counts": [
-            64,
-            89,
-            95,
-            100
-          ]
+          "reason": "Relevé absent ou ancien : actualisation nécessaire",
+          "score": null
         },
         "long": {
           "eligible": false,
@@ -7218,13 +7445,12 @@
         },
         "confirmations": 0,
         "query": "sleep meditation",
-        "updated": "2026-12-22T13:57:31.651923+00:00",
+        "updated": null,
         "source_dates": {
-          "bluesky": "2026-12-22T13:57:31.651923+00:00",
-          "mastodon": "2026-12-22T13:57:31.651923+00:00",
-          "science": "2026-12-22T13:57:31.651923+00:00"
+          "mastodon": "2026-12-23T13:42:34.583527+00:00",
+          "science": "2026-12-23T13:42:34.583527+00:00"
         },
-        "stale": false
+        "stale": true
       },
       "score": null,
       "youtube": [],
@@ -7460,14 +7686,31 @@
       ],
       "lane": "watch",
       "title": "yoga meditation",
-      "summary": "Relevé absent ou ancien : actualisation nécessaire",
-      "badge": "Relevé absent ou ancien : actualisation nécessaire",
+      "summary": "Échantillon plafonné : croissance non comparable",
+      "badge": "Échantillon plafonné : croissance non comparable",
       "observation": "4 semaines closes, requête identique ; comptes uniques et jours actifs vérifiés.",
       "unit": "Publications Bluesky indexées reçues par semaine · requête précise, tous pays",
       "histories": {
         "short": {
           "unit": "Publications Bluesky par semaine",
-          "series": []
+          "series": [
+            {
+              "label": "2026-11-25",
+              "value": 85
+            },
+            {
+              "label": "2026-12-02",
+              "value": 68
+            },
+            {
+              "label": "2026-12-09",
+              "value": 91
+            },
+            {
+              "label": "2026-12-16",
+              "value": 100
+            }
+          ]
         },
         "long": {
           "unit": "Consultations Wikipédia par mois · page anglaise None",
@@ -7475,12 +7718,89 @@
           "series": []
         }
       },
-      "series": [],
+      "series": [
+        {
+          "label": "2026-11-25",
+          "value": 85
+        },
+        {
+          "label": "2026-12-02",
+          "value": 68
+        },
+        {
+          "label": "2026-12-09",
+          "value": 91
+        },
+        {
+          "label": "2026-12-16",
+          "value": 100
+        }
+      ],
       "sources": [
+        {
+          "title": "Bluesky · 2026-11-25 au 2026-12-02 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=yoga+meditation&sort=latest&since=2026-11-25T00%3A00%3A00Z&until=2026-12-02T00%3A00%3A00Z&limit=100",
+          "date": "85 publications reçues · plafond atteint"
+        },
+        {
+          "title": "Bluesky · 2026-12-02 au 2026-12-09 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=yoga+meditation&sort=latest&since=2026-12-02T00%3A00%3A00Z&until=2026-12-09T00%3A00%3A00Z&limit=100",
+          "date": "68 publications reçues · plafond atteint"
+        },
+        {
+          "title": "Bluesky · 2026-12-09 au 2026-12-16 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=yoga+meditation&sort=latest&since=2026-12-09T00%3A00%3A00Z&until=2026-12-16T00%3A00%3A00Z&limit=100",
+          "date": "91 publications reçues · plafond atteint"
+        },
+        {
+          "title": "Bluesky · 2026-12-16 au 2026-12-23 (borne exclue)",
+          "url": "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=yoga+meditation&sort=latest&since=2026-12-16T00%3A00%3A00Z&until=2026-12-23T00%3A00%3A00Z&limit=100",
+          "date": "100 publications reçues · plafond atteint"
+        },
         {
           "title": "Mastodon · #yogameditation",
           "url": "https://mastodon.social/tags/yogameditation",
           "date": "Historique renvoyé par mastodon.social"
+        },
+        {
+          "title": "himzone666.bsky.social · Lots of Yoga Challenge\n(22.12.2026)\n by #FitX\n\n#yoga #balance #stretch #meditation #simplygood #gay #lesbian #",
+          "url": "https://bsky.app/profile/himzone666.bsky.social/post/3n5c4yrj2ws2d",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "dutchsunshine.bsky.social · 😅😂You need more exercise😂",
+          "url": "https://bsky.app/profile/dutchsunshine.bsky.social/post/3n5bvfkaaps23",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "teramangala.mastodon.social.ap.brid.gy · Relaxing Hang Drum music for Meditation and Yoga. Quiet the mind and the soul will speak.\n\nM4A + Commercial Li",
+          "url": "https://bsky.app/profile/teramangala.mastodon.social.ap.brid.gy/post/3n5bqlcfcsuj2",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "rpforge.net · Mei Lee, Mindful Yoga Temptress\n\nHer guided-meditation voice soothes the room, until flirtation drops it to a ",
+          "url": "https://bsky.app/profile/rpforge.net/post/3n5bqen2xme2v",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "townofoakville.bsky.social · New to yoga and looking to unwind? Want to learn gentle yoga poses and calming breathing exercises? Join us at",
+          "url": "https://bsky.app/profile/townofoakville.bsky.social/post/3n5bpsvvecn2h",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "yogamusings.bsky.social · New 🌿 Find my gentle yoga & meditation classes on Perspire! Follow Yoga Musings there: perspire.tv/explore/ins",
+          "url": "https://bsky.app/profile/yogamusings.bsky.social/post/3n5bo2722dk2u",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "yogamusings.bsky.social · Behind the scenes 🌿 Mat rolled out, music ready — filming the Step 1 class this week. 45 minutes of surrender ",
+          "url": "https://bsky.app/profile/yogamusings.bsky.social/post/3n5bgxovdsc22",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "drleeds.bsky.social · During BIND, restorative yoga offers supported rest through gentle poses held with props for several quiet min",
+          "url": "https://bsky.app/profile/drleeds.bsky.social/post/3n5beqx2fih2g",
+          "date": "2026-12-22"
         }
       ],
       "project": {
@@ -7496,8 +7816,26 @@
       "engine": {
         "short": {
           "eligible": false,
-          "reason": "Relevé absent ou ancien : actualisation nécessaire",
-          "score": null
+          "reason": "Échantillon plafonné : croissance non comparable",
+          "score": null,
+          "growth": 0.098901098901099,
+          "acceleration": -14,
+          "active_days": 6,
+          "authors": 72,
+          "persistent_weeks": 4,
+          "vector": [
+            0.0494505494505495,
+            0,
+            0.8571428571428571,
+            1
+          ],
+          "comparable": false,
+          "counts": [
+            85,
+            68,
+            91,
+            100
+          ]
         },
         "long": {
           "eligible": false,
@@ -7512,12 +7850,13 @@
         },
         "confirmations": 0,
         "query": "yoga meditation",
-        "updated": null,
+        "updated": "2026-12-23T13:42:34.583527+00:00",
         "source_dates": {
-          "mastodon": "2026-12-22T13:57:31.651923+00:00",
-          "science": "2026-12-22T13:57:31.651923+00:00"
+          "bluesky": "2026-12-23T13:42:34.583527+00:00",
+          "mastodon": "2026-12-23T13:42:34.583527+00:00",
+          "science": "2026-12-23T13:42:34.583527+00:00"
         },
-        "stale": true
+        "stale": false
       },
       "score": null,
       "youtube": [],
@@ -7553,8 +7892,8 @@
   ],
   "run": {
     "id": 1,
-    "started": "2026-12-22T13:55:47.933363+00:00",
-    "ended": "2026-12-22T13:57:31.651923+00:00",
+    "started": "2026-12-23T13:41:31.673993+00:00",
+    "ended": "2026-12-23T13:42:34.583527+00:00",
     "status": "partial"
   },
   "job": {
@@ -7565,40 +7904,40 @@
   },
   "health": [
     {
+      "source": "discovery",
+      "status": "error",
+      "detail": "0 sujets reçus ; 1 échecs. Dernier relevé réussi conservé, jamais remplacé par zéro.",
+      "checked": "2026-12-23T13:42:34.581544+00:00"
+    },
+    {
+      "source": "bluesky",
+      "status": "partial",
+      "detail": "18 sujets reçus ; 6 échecs. Dernier relevé réussi conservé, jamais remplacé par zéro.",
+      "checked": "2026-12-23T13:42:34.581598+00:00"
+    },
+    {
       "source": "mastodon",
       "status": "ok",
       "detail": "24 sujets reçus ; 0 échecs. Dernier relevé réussi conservé, jamais remplacé par zéro.",
-      "checked": "2026-12-22T13:57:31.650250+00:00"
-    },
-    {
-      "source": "science",
-      "status": "ok",
-      "detail": "24 sujets reçus ; 0 échecs. Dernier relevé réussi conservé, jamais remplacé par zéro.",
-      "checked": "2026-12-22T13:57:31.650304+00:00"
+      "checked": "2026-12-23T13:42:34.581608+00:00"
     },
     {
       "source": "wikimedia",
       "status": "ok",
       "detail": "12 sujets reçus ; 0 échecs. Dernier relevé réussi conservé, jamais remplacé par zéro.",
-      "checked": "2026-12-22T13:57:31.650311+00:00"
+      "checked": "2026-12-23T13:42:34.581614+00:00"
     },
     {
-      "source": "discovery",
-      "status": "error",
-      "detail": "0 sujets reçus ; 1 échecs. Dernier relevé réussi conservé, jamais remplacé par zéro.",
-      "checked": "2026-12-22T13:57:31.650316+00:00"
-    },
-    {
-      "source": "bluesky",
-      "status": "partial",
-      "detail": "15 sujets reçus ; 9 échecs. Dernier relevé réussi conservé, jamais remplacé par zéro.",
-      "checked": "2026-12-22T13:57:31.650321+00:00"
+      "source": "science",
+      "status": "ok",
+      "detail": "24 sujets reçus ; 0 échecs. Dernier relevé réussi conservé, jamais remplacé par zéro.",
+      "checked": "2026-12-23T13:42:34.581619+00:00"
     },
     {
       "source": "youtube",
       "status": "disconnected",
       "detail": "Connecteur officiel disponible ; clé à fournir pour les relevés. Aucun score dérivé de YouTube sans autorisation dédiée.",
-      "checked": "2026-12-22T13:57:31.650337+00:00"
+      "checked": "2026-12-23T13:42:34.581636+00:00"
     }
   ],
   "discoveries": [
@@ -7784,10 +8123,10 @@
     }
   ],
   "research": {
-    "documents": 2759,
+    "documents": 3933,
     "method": "BM25 · synthèse extractive sourcée, sans LLM payant"
   },
-  "generated_at": "2026-12-22T13:57:31.724847+00:00",
+  "generated_at": "2026-12-23T13:42:34.689383+00:00",
   "next_check": "Local : toutes les 24 h avec le serveur ouvert, rattrapage au redémarrage. GitHub : collecte programmée chaque jour à 06:15 UTC (déclenchement possiblement retardé), dernier JSON dans le dépôt.",
   "docs": {
     "bluesky": "https://docs.bsky.app/docs/api/app-bsky-feed-search-posts",
